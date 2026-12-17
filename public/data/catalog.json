@@ -1,0 +1,5878 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogName": "Gridfinity Collection",
+  "gridUnitMm": 42,
+  "models": [
+    {
+      "id": "GF-BIN-0001",
+      "name": "Labeled Standard Bin 1×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 41.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_1x1_6u_label.stl"
+      },
+      "sizeBytes": 234584,
+      "sha256": "6674fe7ffa6a7d2a6aca46cce80f8693b045bfe1df6863e1df5f7797b94f6b12",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/1x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0002",
+      "name": "Unlabeled Standard Bin 1×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 41.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_1x1_6u_no-label.stl"
+      },
+      "sizeBytes": 110284,
+      "sha256": "c1f0d5ff9e0ecde25fa3cf151446c7fd3985f33d79b1444378249b0f76c23b36",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_1x1x6.stl"
+    },
+    {
+      "id": "GF-BIN-0003",
+      "name": "Unlabeled Standard Bin 1×1 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 41.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_1x1_8u_no-label.step"
+      },
+      "sizeBytes": 57515,
+      "sha256": "8e5457157b552f873c104dfe0c5e7fc682360cc8bbecba2bc090b87c6688f54b",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/1x1x8.step"
+    },
+    {
+      "id": "GF-BIN-0004",
+      "name": "Labeled Standard Bin 1×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 41.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_1x2_6u_label.stl"
+      },
+      "sizeBytes": 220284,
+      "sha256": "5c2af1be00284344a7b0149ce2b6c45e860f846a514058ebc7397d88061ce5f5",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/1x2x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0005",
+      "name": "Unlabeled Standard Bin 1×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_1x2_6u_no-label.stl"
+      },
+      "sizeBytes": 202884,
+      "sha256": "f95eb649ca1e939ea319fa50d7f76a98bf6bb5b931e490190c9855ce1aa85bbb",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_1x2x6.stl"
+    },
+    {
+      "id": "GF-BIN-0006",
+      "name": "Unlabeled Standard Bin 1×5 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 42.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_1x5_6u_no-label.step"
+      },
+      "sizeBytes": 424319,
+      "sha256": "079a9b991af4669a36fd11011d898ecd5cf330bc148673422bf45d2f689a3385",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-no-label/gridfinity_1x5x6.step"
+    },
+    {
+      "id": "GF-BIN-0007",
+      "name": "Unlabeled Standard Bin 1×6 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 6,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 42.5,
+        "depthMm": 251.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_1x6_6u_no-label.step"
+      },
+      "sizeBytes": 501991,
+      "sha256": "c4b1154e3848768ab62c9fce50027d50669483d9d9ef3d3ff6aea172e70f441b",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-no-label/gridfinity_1x6x6.step"
+    },
+    {
+      "id": "GF-BIN-0008",
+      "name": "Unlabeled Standard Bin 1×7 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 7,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 42.5,
+        "depthMm": 293.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_1x7_6u_no-label.step"
+      },
+      "sizeBytes": 581660,
+      "sha256": "20d9b20b709132f0fefdec1805568f3b2dfc5c4a70d1b58f5690cd5d6cb4cc00",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-no-label/gridfinity_1x7x6.step"
+    },
+    {
+      "id": "GF-BIN-0009",
+      "name": "Unlabeled Standard Bin 1×8 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 1,
+        "depth": 8,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 42.5,
+        "depthMm": 335.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_1x8_6u_no-label.step"
+      },
+      "sizeBytes": 661133,
+      "sha256": "2cfc83ff7f5fc54dfc91d5f0eded669d99a008c88b6b421a724499facd13b1f5",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-no-label/gridfinity_1x8x6.step"
+    },
+    {
+      "id": "GF-BIN-0010",
+      "name": "Labeled Standard Bin 2×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_2x1_6u_label.stl"
+      },
+      "sizeBytes": 219384,
+      "sha256": "5f0755f0b5a4ced29fcb9c0c8910ed584ddec8c54fac5bf7fd7aad7feeb69861",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/2x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0011",
+      "name": "Labeled Standard Bin 2×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_2x2_6u_label.stl"
+      },
+      "sizeBytes": 245284,
+      "sha256": "415c379562365caf956177bff07ad1d5b24e2a409e8cab83acd51d6d5a264e2d",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/2x2x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0012",
+      "name": "Unlabeled Standard Bin 2×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_2x2_6u_no-label.stl"
+      },
+      "sizeBytes": 387984,
+      "sha256": "d8f4ad89b4563afd5a4d936325f34437c468781103ec2af7b0086915b9b2ef75",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_2x2x6.stl"
+    },
+    {
+      "id": "GF-BIN-0013",
+      "name": "Unlabeled Standard Bin 2×2 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 83.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_2x2_8u_no-label.step"
+      },
+      "sizeBytes": 150975,
+      "sha256": "d5746fe646f061daf5b0672dbb3fef8801ad73ef4d688488f4b8824822547404",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/2x2x8.step"
+    },
+    {
+      "id": "GF-BIN-0014",
+      "name": "Unlabeled Standard Bin 2×3 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 2,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_2x3_6u_no-label.stl"
+      },
+      "sizeBytes": 573084,
+      "sha256": "f82e87c3b747e6817111b7e7f8b95c35d29d6794f81b22315923204ead938a3b",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_2x3x6.stl"
+    },
+    {
+      "id": "GF-BIN-0015",
+      "name": "Labeled Standard Bin 3×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_3x1_6u_label.stl"
+      },
+      "sizeBytes": 203984,
+      "sha256": "76017edcb054cc98b9e0133b24e6d1f7571d6f4750c1a93f7e4cc6aae6bd6766",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/3x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0016",
+      "name": "Labeled Standard Bin 3×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_3x2_6u_label.stl"
+      },
+      "sizeBytes": 250984,
+      "sha256": "6327ec774da1ec81847ca5ae613a94d2a73a0f5c86bfaf7cfd1214c60710466e",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/3x2x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0017",
+      "name": "Unlabeled Standard Bin 3×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 125.75,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_3x2_6u_no-label.step"
+      },
+      "sizeBytes": 212367,
+      "sha256": "55d89b5dfbfb9d9e76f0b511932c1da58c48713845177c8faec10512bf80b595",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Stored in original folder 8h-no-label; filename, embedded product name ('Gridfinity bin 3x2x6') and measured 42.0 mm height identify it as 6U. Reclassified to 6U standard bins."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/3x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0018",
+      "name": "Unlabeled Standard Bin 3×2 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 125.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_3x2_8u_no-label.step"
+      },
+      "sizeBytes": 212425,
+      "sha256": "541b4ac86f0a47ad47a1492798a85f973ce84244489e6431660379d5513c7c52",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/3x2x8.step"
+    },
+    {
+      "id": "GF-BIN-0019",
+      "name": "Labeled Standard Bin 3×3 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_3x3_6u_label.stl"
+      },
+      "sizeBytes": 301684,
+      "sha256": "d09f12d4e712284b7e1f1aebf8ba4a114d7ba48e6c1ed06733a0f4d4742c872f",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/3x3x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0020",
+      "name": "Unlabeled Standard Bin 3×3 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_3x3_6u_no-label.stl"
+      },
+      "sizeBytes": 850684,
+      "sha256": "2977c236d2799328c2e6382e55e5fbad15ec42c8e2c83709f17e8ab2bfeba13c",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_3x3x6.stl"
+    },
+    {
+      "id": "GF-BIN-0021",
+      "name": "Unlabeled Standard Bin 3×3 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 125.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_3x3_8u_no-label.step"
+      },
+      "sizeBytes": 300907,
+      "sha256": "64ba15cff2a4184b21566dacb725ce05862652a9e334153ba28e14ef3dbcc124",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/3x3x8.step"
+    },
+    {
+      "id": "GF-BIN-0022",
+      "name": "Labeled Standard Bin 4×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 167.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_4x1_6u_label.stl"
+      },
+      "sizeBytes": 208384,
+      "sha256": "f9aacbae36b2c7665404bfd37ef84df843f3e546f098fbc665dee3f6d3c44450",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/4x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0023",
+      "name": "Labeled Standard Bin 4×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 167.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_4x2_6u_label.stl"
+      },
+      "sizeBytes": 268584,
+      "sha256": "d893926aa028cea5f6d223caa40aac3d1094ceabd0a98013d5bbae23825a1c64",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/4x2x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0024",
+      "name": "Unlabeled Standard Bin 4×2 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 167.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_4x2_8u_no-label.step"
+      },
+      "sizeBytes": 273175,
+      "sha256": "e0be0e34babb47c89f62467d8708e4a6a097465b3169f1382e719377b2dae69e",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/4x2x8.step"
+    },
+    {
+      "id": "GF-BIN-0025",
+      "name": "Unlabeled Standard Bin 4×3 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_4x3_6u_no-label.stl"
+      },
+      "sizeBytes": 1128284,
+      "sha256": "47bfd30968bc4e4fa8423b4ee1ef54ce446b81367237973993ac15a9c3244a3f",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_4x3x6.stl"
+    },
+    {
+      "id": "GF-BIN-0026",
+      "name": "Unlabeled Standard Bin 4×3 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 167.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_4x3_8u_no-label.step"
+      },
+      "sizeBytes": 390241,
+      "sha256": "9461ac43ffd7e5f783adc63a2e3591858524a6eab6175313b755a16c974a4c7d",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/4x3x8.step"
+    },
+    {
+      "id": "GF-BIN-0027",
+      "name": "Labeled Standard Bin 4×4 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 167.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_4x4_6u_label.step"
+      },
+      "sizeBytes": 5358432,
+      "sha256": "e8644df55690298f6e7ac5e0e1ae67bc8bbdd15867c3338588f5141f04862a58",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-label/gf_4x4x6-label.step"
+    },
+    {
+      "id": "GF-BIN-0028",
+      "name": "Unlabeled Standard Bin 4×4 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 167.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_4x4_6u_no-label.stl"
+      },
+      "sizeBytes": 1498384,
+      "sha256": "12ca23043ba576d4fde30b7c092d65b6590047b338e00e73e32ba28defcd4fd7",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_4x4x6.stl"
+    },
+    {
+      "id": "GF-BIN-0029",
+      "name": "Unlabeled Standard Bin 4×5 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 4,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_4x5_6u_no-label.stl"
+      },
+      "sizeBytes": 1868484,
+      "sha256": "301e72a0e1197f56517717f24ec76fcfbbad437428e370bb056cdaa5590afcb1",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_4x5x6.stl"
+    },
+    {
+      "id": "GF-BIN-0030",
+      "name": "Labeled Standard Bin 5×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_5x1_6u_label.stl"
+      },
+      "sizeBytes": 216384,
+      "sha256": "ef95a911c941e8550f89ac1132d306841e6e178e23b646d88bd139449a4797a0",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/5x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0031",
+      "name": "Labeled Standard Bin 5×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_5x2_6u_label.stl"
+      },
+      "sizeBytes": 301884,
+      "sha256": "64865381f5ab5e77e3e7fc9cc277452b25d4aefea91b5339f2f17ccfb676e30e",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/5x2x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0032",
+      "name": "Unlabeled Standard Bin 5×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 209.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_5x2_6u_no-label.stl"
+      },
+      "sizeBytes": 943284,
+      "sha256": "47d66eef87779b94615cc50ab69efd99f492a917c06874b24b26957fe7e814f8",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_5x2x6.stl"
+    },
+    {
+      "id": "GF-BIN-0033",
+      "name": "Unlabeled Standard Bin 5×2 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 209.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_5x2_8u_no-label.step"
+      },
+      "sizeBytes": 334590,
+      "sha256": "efd39ffcca34dac5960e5f68910cc6bd07d0cf3f030499de0d5c9306fa9f7e1e",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/5x2x8.step"
+    },
+    {
+      "id": "GF-BIN-0034",
+      "name": "Unlabeled Standard Bin 5×3 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 3,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 209.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_5x3_8u_no-label.step"
+      },
+      "sizeBytes": 481745,
+      "sha256": "2c51f97b0cbb87070c41520b55ac2629643d93c459b74e9a7e02f91935791454",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/5x3x8.step"
+    },
+    {
+      "id": "GF-BIN-0035",
+      "name": "Unlabeled Standard Bin 5×5 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 5,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 209.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_5x5_6u_no-label.stl"
+      },
+      "sizeBytes": 2331084,
+      "sha256": "1c6ef67e5e819369831bb7f25b0b9a6264fe3fba5abcb14cd79a771757191da1",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_5x5x6.stl"
+    },
+    {
+      "id": "GF-BIN-0036",
+      "name": "Labeled Standard Bin 6×1 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 251.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x1_6u_label.stl"
+      },
+      "sizeBytes": 232184,
+      "sha256": "425679b6010bd58d65a5a12c6dcd95e5110c1d81741814d3b31c449662eaaa0b",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-label/6x1x6-label.stl"
+    },
+    {
+      "id": "GF-BIN-0037",
+      "name": "Unlabeled Standard Bin 6×2 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 83.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x2_6u_no-label.stl"
+      },
+      "sizeBytes": 1128384,
+      "sha256": "f3c9b9f61cf39309d8487a7191ea26b0ae4d6aeff30eac66935af14574ef9e38",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_6x2x6.stl"
+    },
+    {
+      "id": "GF-BIN-0038",
+      "name": "Unlabeled Standard Bin 6×2 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 2,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 251.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_6x2_8u_no-label.step"
+      },
+      "sizeBytes": 395565,
+      "sha256": "d599bfd532778b2083cf4f7beaf57cbf769ae7aa09ee8bacfaf353d8a09f91a6",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/6x2x8.step"
+    },
+    {
+      "id": "GF-BIN-0039",
+      "name": "Unlabeled Standard Bin 6×3 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 125.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x3_6u_no-label.stl"
+      },
+      "sizeBytes": 1683484,
+      "sha256": "75e626bd2eb51cee9df377ede00f603d01287ce338ee2e36ca0d78b0e4e404fe",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_6x3x6.stl"
+    },
+    {
+      "id": "GF-BIN-0040",
+      "name": "Unlabeled Standard Bin 6×3 · 8U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 8U (56 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 3,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 251.75,
+        "heightMm": 56.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_6x3_8u_no-label.step"
+      },
+      "sizeBytes": 575242,
+      "sha256": "c492c346f38da8951ad8900e18aeeb286da56ef394442c4884cbb0391f26bde7",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/8h-no-label/6x3x8.step"
+    },
+    {
+      "id": "GF-BIN-0041",
+      "name": "Unlabeled Standard Bin 6×4 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 4,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 167.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x4_6u_no-label.stl"
+      },
+      "sizeBytes": 2238584,
+      "sha256": "d76bbb13d1f9f93e16a5c13363ec0027643f78ae63707c94a6f298a6d6312138",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_6x4x6.stl"
+    },
+    {
+      "id": "GF-BIN-0042",
+      "name": "Labeled Standard Bin 6×5 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_6x5_6u_label.step"
+      },
+      "sizeBytes": 10052116,
+      "sha256": "9fa13999c45775cedd219f784116d1e88f91e8c77d0a4f424ca61f472624b481",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-label/gridfinity_6x5x6_label.step"
+    },
+    {
+      "id": "GF-BIN-0043",
+      "name": "Unlabeled Standard Bin 6×5 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 209.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x5_6u_no-label.stl"
+      },
+      "sizeBytes": 2793684,
+      "sha256": "ff6725cdadebaba891d19b017d18348e521ae0f48364d0eee5ac01e9ac64ccbf",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_6x5x6.stl"
+    },
+    {
+      "id": "GF-BIN-0044",
+      "name": "Labeled Standard Bin 6×6 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, labeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 6,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 251.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_6x6_6u_label.step"
+      },
+      "sizeBytes": 12006648,
+      "sha256": "517ef70ca7c13a69342e9f38a4d321b431b9610873797bec30df02d2f0e13d07",
+      "tags": [
+        "bin",
+        "standard",
+        "label",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-label/gridfinity_6x6x6_label.step"
+    },
+    {
+      "id": "GF-BIN-0045",
+      "name": "Unlabeled Standard Bin 6×6 · 6U",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity bin, unlabeled, 6U (42 mm).",
+      "grid": {
+        "width": 6,
+        "depth": 6,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 251.5,
+        "heightMm": 42.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/standard/gf_bin_6x6_6u_no-label.stl"
+      },
+      "sizeBytes": 3348784,
+      "sha256": "0e9a04398b041db05d0804fad47f24975ac60acbc7982ecc89172f02ab427316",
+      "tags": [
+        "bin",
+        "standard",
+        "no-label",
+        "6u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/6h-no-label/gridfinity_6x6x6.stl"
+    },
+    {
+      "id": "GF-BIN-0046",
+      "name": "Round Tray 1×2",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 41.5,
+        "heightMm": 20.308,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_1x2_round-tray.stl"
+      },
+      "sizeBytes": 235884,
+      "sha256": "ae69ab6eddbdbaf3b3d94261dc5a4d5d0dcb34539ef510deb8f1d1a67ef3e9aa",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "1x2"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 1x2.stl"
+    },
+    {
+      "id": "GF-BIN-0047",
+      "name": "Round Tray 1×4",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 1,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 41.5,
+        "heightMm": 20.308,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_1x4_round-tray.stl"
+      },
+      "sizeBytes": 410484,
+      "sha256": "8072ed1ca2f92047c30bb6555dbc251703e8be9ef32012e12ed9c43508b2217a",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "1x4"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 1x4.stl"
+    },
+    {
+      "id": "GF-BIN-0048",
+      "name": "Round Tray 2×2",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 83.5,
+        "heightMm": 20.833,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_2x2_round-tray.stl"
+      },
+      "sizeBytes": 319484,
+      "sha256": "fb73bc019a809ca3c0ee2a95cba2cea4d491e1d3ab2f7f6900eafa15bc436fae",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "2x2"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 2x2.stl"
+    },
+    {
+      "id": "GF-BIN-0049",
+      "name": "Round Tray 2×3",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 2,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 83.5,
+        "heightMm": 29.089,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_2x3_round-tray.stl"
+      },
+      "sizeBytes": 558984,
+      "sha256": "5fc34d121a2a01036df9002ffb0a914fc3a56eef3fe5fce58752bc104a473b32",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "2x3"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 2x3.stl"
+    },
+    {
+      "id": "GF-BIN-0050",
+      "name": "Catch-All Bin 2×4 · Beta",
+      "type": "bin",
+      "category": "custom",
+      "description": "Catch-all bin, beta variant.",
+      "grid": {
+        "width": 2,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 167.5,
+        "heightMm": 39.836,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_2x4_catch-all_beta.stl"
+      },
+      "sizeBytes": 172084,
+      "sha256": "294a5c5f7f3b341f0a2d7793424408b818a854ad39aa147bfa5065ecb56e4308",
+      "tags": [
+        "bin",
+        "custom",
+        "catch-all",
+        "beta",
+        "stl",
+        "2x4"
+      ],
+      "version": "beta",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Original 'BETA' status kept as 'beta' in filename. Measured height is 39.836 mm and does not correspond to a whole 7 mm height unit; height unit left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "desk/BETA_2x4_Catch_All.stl"
+    },
+    {
+      "id": "GF-BIN-0051",
+      "name": "Round Tray 2×4 · Closed",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale), closed variant (geschlossen).",
+      "grid": {
+        "width": 2,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 83.5,
+        "heightMm": 21.375,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_2x4_round-tray-closed.stl"
+      },
+      "sizeBytes": 616184,
+      "sha256": "db30a5141db8a2384f30468df3272183b909aee5d4ac4c863844ae4a1c2d6d60",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "closed",
+        "stl",
+        "2x4"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "German 'geschlossen' = closed variant."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 2x4-geschlossen.stl"
+    },
+    {
+      "id": "GF-BIN-0052",
+      "name": "Round Tray 2×4",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 2,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 83.5,
+        "heightMm": 20.833,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_2x4_round-tray.stl"
+      },
+      "sizeBytes": 572684,
+      "sha256": "51164c81a1defce6ab9ab755541398109d71dbacc7b54aa6231aea061aeed60c",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "2x4"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 2x4.stl"
+    },
+    {
+      "id": "GF-BIN-0053",
+      "name": "Round Tray 3×1",
+      "type": "bin",
+      "category": "custom",
+      "description": "Round tray bin (Rundschale).",
+      "grid": {
+        "width": 3,
+        "depth": 1,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 41.5,
+        "heightMm": 20.308,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/custom/gf_bin_3x1x1_round-tray.stl"
+      },
+      "sizeBytes": 320584,
+      "sha256": "92213f44ea959c855cc34c26a4add822b833d2aa53820f6f75f349748280234b",
+      "tags": [
+        "bin",
+        "custom",
+        "round-tray",
+        "open",
+        "stl",
+        "3x1"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Original filename token '3x1x1' kept verbatim; trailing 'x1' meaning is unknown. Measured footprint is 125.5 x 41.5 mm (3 x 1 grid units)."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "bins/rundschale/rundschale 3x1x1.stl"
+    },
+    {
+      "id": "GF-BIN-0054",
+      "name": "Digital Angle Gauge Holder 2×1 · 5U (v1)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for a digital angle gauge (digitaler Winkelmesser), v1.",
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": 5
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 83.75,
+        "heightMm": 35.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_2x1_5u_digital-angle-gauge_v1.step"
+      },
+      "sizeBytes": 93526,
+      "sha256": "496c93731baebbcf8079135b6d06edd2b340c13d7e0cecaf4a6ebd05e9a2d700",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "digital-angle-gauge",
+        "measuring-tool",
+        "5u",
+        "step",
+        "cad"
+      ],
+      "version": "v1",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 2x1 and version v1 taken from embedded product name \"Gridfinity bin 2x1x5\" / \"digitaler-winkelmesser v1\"; 5U matches ~35.0 mm point extent."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "tool-holders/digitaler-winkelmesser.step"
+    },
+    {
+      "id": "GF-BIN-0055",
+      "name": "Laser Distance Meter Holder 3×1 · 5U (v1)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for a laser distance meter (Laser-Entfernungsmesser), v1.",
+      "grid": {
+        "width": 3,
+        "depth": 1,
+        "height": 5
+      },
+      "dimensions": {
+        "widthMm": 41.5,
+        "depthMm": 125.75,
+        "heightMm": 35.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_3x1_5u_laser-distance-meter_v1.step"
+      },
+      "sizeBytes": 126360,
+      "sha256": "f86e14c0a05dd9ac77f809ff4fb59001a0a344e9db6244b484ae3e979786497a",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "laser-distance-meter",
+        "measuring-tool",
+        "5u",
+        "step",
+        "cad"
+      ],
+      "version": "v1",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 3x1 and version v1 taken from embedded product name \"Gridfinity bin 3x1x5\" / \"laser-entfernungsmesser v1\"; 5U matches ~35.0 mm point extent."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "tool-holders/laser-entfernungsmesser.step"
+    },
+    {
+      "id": "GF-BIN-0056",
+      "name": "4-Jaw Chuck Holder",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for a 4-jaw chuck.",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 146.5,
+        "depthMm": 146.5,
+        "heightMm": 20.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_4-jaw-chuck-holder.stl"
+      },
+      "sizeBytes": 349784,
+      "sha256": "f9964ecffe263f48da1059687572a1c07e073fe5c27ae77838c15aca03d80885",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "lathe",
+        "4-jaw-chuck",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Measured footprint 146.5 x 146.5 mm does not match whole-number 42 mm grid cells (n*42-0.5 for integer n), so grid size is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "tool-holders/4jaw-chuck-gridfinity.stl"
+    },
+    {
+      "id": "GF-BIN-0057",
+      "name": "Lathe Gears Holder 4×4",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for lathe gears (Drehbank-Zahnräder).",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 167.5,
+        "heightMm": 50.95,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_4x4_lathe-gears.stl"
+      },
+      "sizeBytes": 549984,
+      "sha256": "a3404e970ca32f051103894cf52d51f99b5344b45f15df5b92f186b0a03b75f8",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "lathe",
+        "gears",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 4x4 from original filename and measured 167.5 x 167.5 mm footprint; measured height 50.95 mm, no height-unit token in original name."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "tool-holders/4x4-drehbank-gears.stl"
+    },
+    {
+      "id": "GF-BIN-0058",
+      "name": "Lathe Accessories Holder 2 · 5×5",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for lathe accessories 2 (Drehbank-Zubehör 2).",
+      "grid": {
+        "width": 5,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 209.5,
+        "depthMm": 209.5,
+        "heightMm": 20.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_5x5_lathe-accessories-2.stl"
+      },
+      "sizeBytes": 308684,
+      "sha256": "cd2226da23ea9ee097aa6a03d7217811058916fd7975fece7629e6f4fabf92ac",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "lathe",
+        "accessories",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 5x5 derived from measured footprint 209.5 x 209.5 mm; no grid token in original name."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "tool-holders/drehbank-zubehör-2.stl"
+    },
+    {
+      "id": "GF-BIN-0059",
+      "name": "Lathe Accessories Holder 1 · 5×6",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for lathe accessories 1 (Drehbank-Zubehör 1).",
+      "grid": {
+        "width": 5,
+        "depth": 6,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 209.5,
+        "depthMm": 251.5,
+        "heightMm": 24.0,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_5x6_lathe-accessories-1.stl"
+      },
+      "sizeBytes": 554384,
+      "sha256": "f0fef3d92fddf57ec02418149dcf0a3badabaa7146e9b70dd492272f3e813b65",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "lathe",
+        "accessories",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 5x6 derived from measured footprint 209.5 x 251.5 mm; no grid token in original name."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "tool-holders/drehbank-zubehör-1.stl"
+    },
+    {
+      "id": "GF-BIN-0060",
+      "name": "Lathe Faceplate Holder 6×6",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Holder bin for a lathe faceplate (Drehbank-Planfläche).",
+      "grid": {
+        "width": 6,
+        "depth": 6,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 251.5,
+        "heightMm": 10.95,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_6x6_lathe-faceplate.stl"
+      },
+      "sizeBytes": 4932684,
+      "sha256": "bdd39e5b5c7eef85e82e0926e8ddd911f87fbdcc21a60cc62eaea4ad41023bd2",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "lathe",
+        "faceplate",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Grid 6x6 from original filename and measured 251.5 x 251.5 mm footprint; measured height 10.95 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "tool-holders/drehbank-faceplate-6x6.stl"
+    },
+    {
+      "id": "GF-BIN-0061",
+      "name": "Screw Organizer 7×7 · 6U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Screw organizer bin (Schraubenorganizer).",
+      "grid": {
+        "width": 7,
+        "depth": 7,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 293.5,
+        "depthMm": 293.5,
+        "heightMm": 42.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_7x7_6u_screw-organizer.step"
+      },
+      "sizeBytes": 15943662,
+      "sha256": "06ec0de192ab566ef57628078bad5459a1deec89d6df8645bb194afd9da43a5b",
+      "tags": [
+        "bin",
+        "specialized",
+        "screw-organizer",
+        "workshop",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Filename explicitly states 7x7x6 screw organizer."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins/6h-no-label/gf_7x7x6-schraubenorganizer.step"
+    },
+    {
+      "id": "GF-BIN-0062",
+      "name": "Pen Holder (v0)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Custom pen holder bin (Stiftehalter), version v0.",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 85.4,
+        "depthMm": 85.4,
+        "heightMm": 107.0,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_pen-holder_v0.step"
+      },
+      "sizeBytes": 343756,
+      "sha256": "10fe4df325ea0faa50acc9a1ffae8310fb37e5868fb84ff4687103815ef24c99",
+      "tags": [
+        "bin",
+        "specialized",
+        "pen-holder",
+        "desk",
+        "v0",
+        "step",
+        "cad"
+      ],
+      "version": "v0",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Conflicting metadata: component name '4x4 - stiftehalter v0' vs embedded template product 'Gridfinity bin 2x2x1'; approximate point extent 85.4 x 85.4 x 107.0 mm. Grid and height are intentionally left unknown in the filename and catalog."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "desk/4x4 - stiftehalter v0.step"
+    },
+    {
+      "id": "GF-BASE-0001",
+      "name": "Standard Baseplate 4×3",
+      "type": "baseplate",
+      "category": "standard",
+      "description": "Standard Gridfinity baseplate 4x3.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 167.5,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/standard/gf_baseplate_4x3_standard.stl"
+      },
+      "sizeBytes": 213084,
+      "sha256": "4595d7b4fcb34410f0b04c07329f55e2ca44a17f2e46bbc41d32a837fe236e0e",
+      "tags": [
+        "baseplate",
+        "standard",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Measured STL bounding box is 125.5 (X) x 167.5 (Y) mm (3 units in X, 4 in Y); original filename token '4x3' preserved."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "desk/Gridfinity baseplate 4x3.stl"
+    },
+    {
+      "id": "GF-BASE-0002",
+      "name": "Standard Baseplate 4×4",
+      "type": "baseplate",
+      "category": "standard",
+      "description": "Standard Gridfinity baseplate 4x4.",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 167.5,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/standard/gf_baseplate_4x4_standard.stl"
+      },
+      "sizeBytes": 274284,
+      "sha256": "aaf58592ffaf5d94b0f71d1a9db02f27f2ef91d5af1b9a58dd94a882d79cf1dd",
+      "tags": [
+        "baseplate",
+        "standard",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STL print mesh",
+      "originalPath": "desk/Gridfinity baseplate 4x4.stl"
+    },
+    {
+      "id": "GF-BASE-0003",
+      "name": "Amazon Metal Cabinets Baseplate · Piece A1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A1 (corner-1; padding 8.5 mm left, 1 mm front) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 176.5,
+        "depthMm": 127.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_a1.step"
+      },
+      "sizeBytes": 427809,
+      "sha256": "fbbacd2a87391c2f6e4feda5064c4a250c150e96e8ca1e874549e35077d6780a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "corner-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "A1",
+        "pieceType": "corner-1",
+        "features": "padding 8.5 mm left, 1 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/A1.step"
+    },
+    {
+      "id": "GF-BASE-0004",
+      "name": "Amazon Metal Cabinets Baseplate · Piece A2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A2 (corner-3; padding 8.5 mm left, 1 mm back) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 176.5,
+        "depthMm": 148.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_a2.step"
+      },
+      "sizeBytes": 564311,
+      "sha256": "323ba538e2101b29f271620b5f3364dffeb89b4305787e8e60d1fc4fc0792398",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "corner-3",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "A2",
+        "pieceType": "corner-3",
+        "features": "padding 8.5 mm left, 1 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/A2.step"
+    },
+    {
+      "id": "GF-BASE-0005",
+      "name": "Amazon Metal Cabinets Baseplate · Piece B1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B1 (edge-y-1; padding 1 mm front) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 127.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_b1.step"
+      },
+      "sizeBytes": 420025,
+      "sha256": "ccbb5df5efc803876948557f10371f3c96cdf1d36b25d1dd6fc83a001dd1c3ef",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "edge-y-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "B1",
+        "pieceType": "edge-y-1",
+        "features": "padding 1 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/B1.step"
+    },
+    {
+      "id": "GF-BASE-0006",
+      "name": "Amazon Metal Cabinets Baseplate · Piece B2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B2 (edge-y-2; padding 1 mm back) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 148.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_b2.step"
+      },
+      "sizeBytes": 556060,
+      "sha256": "4f70548b23b86011e6412d289a744fce92ebbc4788ef0ab532a5374a296e6d4a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "edge-y-2",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "B2",
+        "pieceType": "edge-y-2",
+        "features": "padding 1 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/B2.step"
+    },
+    {
+      "id": "GF-BASE-0007",
+      "name": "Amazon Metal Cabinets Baseplate · Piece C1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C1 (corner-2; padding 8.5 mm right, 1 mm front) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 3.5,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 155.5,
+        "depthMm": 127.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_c1.step"
+      },
+      "sizeBytes": 428286,
+      "sha256": "07e5c7088c60bf9f34d9aa66d41fe1e98ea17f4356f2bdf1abe63ee306fb903b",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "corner-2",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "C1",
+        "pieceType": "corner-2",
+        "features": "padding 8.5 mm right, 1 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/C1.step"
+    },
+    {
+      "id": "GF-BASE-0008",
+      "name": "Amazon Metal Cabinets Baseplate · Piece C2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C2 (corner-4; padding 8.5 mm right, 1 mm back) for the 11.5 × 6.5 assembly.",
+      "grid": {
+        "width": 3.5,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 155.5,
+        "depthMm": 148.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/gf_baseplate_11.5x6.5_padded_c2.step"
+      },
+      "sizeBytes": 564953,
+      "sha256": "4881bb1ef75d7ccca744d8476e701f1c6373d6b8180f256340a1391390edbd5c",
+      "tags": [
+        "baseplate",
+        "modular",
+        "amazon-metal-cabinets",
+        "piece",
+        "corner-4",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "amazon-metal-cabinets",
+        "name": "Amazon Metal Cabinets",
+        "assemblyGrid": {
+          "width": 11.5,
+          "depth": 6.5
+        },
+        "gridUnitMm": 42,
+        "position": "C2",
+        "pieceType": "corner-4",
+        "features": "padding 8.5 mm right, 1 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/amazon-metal-cabinets-11.5x6.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "amazon-metallschränke/C2.step"
+    },
+    {
+      "id": "GF-BASE-0009",
+      "name": "Boxo 14XL Links Baseplate · Piece A1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A1 (corner-1; padding 7.5 mm left, 0.5 mm front) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 175.5,
+        "depthMm": 126.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_a1.step"
+      },
+      "sizeBytes": 428061,
+      "sha256": "0fddcd3605f889f988e13435270ba63f3437b337020e9ec1f4d06fdd1cc0805e",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "corner-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "A1",
+        "pieceType": "corner-1",
+        "features": "padding 7.5 mm left, 0.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/A1.step"
+    },
+    {
+      "id": "GF-BASE-0010",
+      "name": "Boxo 14XL Links Baseplate · Piece A2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A2 (edge-x-1; padding 7.5 mm left) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 175.5,
+        "depthMm": 126.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_a2.step"
+      },
+      "sizeBytes": 420288,
+      "sha256": "463238e06ca1cdd2a2707031ae4609a7037b259f3ce20bb18775b470b94ab744",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-x-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "A2",
+        "pieceType": "edge-x-1",
+        "features": "padding 7.5 mm left"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/A2.step"
+    },
+    {
+      "id": "GF-BASE-0011",
+      "name": "Boxo 14XL Links Baseplate · Piece A3",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A3 (corner-3; padding 7.5 mm left, 0.5 mm back) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 175.5,
+        "depthMm": 147.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_a3.step"
+      },
+      "sizeBytes": 564926,
+      "sha256": "9d023133735fc3350798213f699bcdbee4dbb57f14b9222f51e3b7c72a8bee11",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "corner-3",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "A3",
+        "pieceType": "corner-3",
+        "features": "padding 7.5 mm left, 0.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/A3.step"
+    },
+    {
+      "id": "GF-BASE-0012",
+      "name": "Boxo 14XL Links Baseplate · Piece B1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B1 (edge-y-1; padding 0.5 mm front) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 126.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_b1.step"
+      },
+      "sizeBytes": 420241,
+      "sha256": "f3121cd870ac1484221d4e640084087861deb2a27905121da9a4624dfb5c8a23",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "B1",
+        "pieceType": "edge-y-1",
+        "features": "padding 0.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/B1.step"
+    },
+    {
+      "id": "GF-BASE-0013",
+      "name": "Boxo 14XL Links Baseplate · Piece B2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B2 (center-1) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 126.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_b2.step"
+      },
+      "sizeBytes": 419793,
+      "sha256": "50b74cbd0b958e18d29ba91b110e5056de0af5d418695b11b78bc5cb374e1155",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "center-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "B2",
+        "pieceType": "center-1",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/B2.step"
+    },
+    {
+      "id": "GF-BASE-0014",
+      "name": "Boxo 14XL Links Baseplate · Piece B3",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B3 (edge-y-3; padding 0.5 mm back) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 147.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_b3.step"
+      },
+      "sizeBytes": 556653,
+      "sha256": "67ac7f07e21d7eb5abad6729786512fa5280e8d7413a0f7a5eb04f2af4177d11",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-3",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "B3",
+        "pieceType": "edge-y-3",
+        "features": "padding 0.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/B3.step"
+    },
+    {
+      "id": "GF-BASE-0015",
+      "name": "Boxo 14XL Links Baseplate · Piece C1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C1 (edge-y-2; padding 0.5 mm front) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 126.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_c1.step"
+      },
+      "sizeBytes": 318931,
+      "sha256": "98f293516f7b85c6813b2cbfd0522e162516238ae46dd92cef0472d60948499b",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-2",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "C1",
+        "pieceType": "edge-y-2",
+        "features": "padding 0.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": "boxo-14xl-edge-y-2",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/C1.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0016",
+      "name": "Boxo 14XL Links Baseplate · Piece C2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C2 (center-2) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 126.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_c2.step"
+      },
+      "sizeBytes": 318586,
+      "sha256": "f814d7a41fb6313ef04b16bdc9cdded8dd035bb11aefb27f2fec711e7871843a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "center-2",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "C2",
+        "pieceType": "center-2",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": "boxo-14xl-center-2",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/C2.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0017",
+      "name": "Boxo 14XL Links Baseplate · Piece C3",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C3 (edge-y-4; padding 0.5 mm back) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 147.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_c3.step"
+      },
+      "sizeBytes": 420697,
+      "sha256": "136a7b01f67dee3332b014438edc9e019388ac2c2ef8d4a6db9f31d6ea557322",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-4",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "C3",
+        "pieceType": "edge-y-4",
+        "features": "padding 0.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": "boxo-14xl-edge-y-4",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/C3.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0018",
+      "name": "Boxo 14XL Links Baseplate · Piece D1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece D1 (edge-y-2; padding 0.5 mm front) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 126.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_d1.step"
+      },
+      "sizeBytes": 318931,
+      "sha256": "98f293516f7b85c6813b2cbfd0522e162516238ae46dd92cef0472d60948499b",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-2",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "D1",
+        "pieceType": "edge-y-2",
+        "features": "padding 0.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": "GF-BASE-0015",
+      "duplicateGroup": "boxo-14xl-edge-y-2",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/D1.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0019",
+      "name": "Boxo 14XL Links Baseplate · Piece D2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece D2 (center-2) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 126.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_d2.step"
+      },
+      "sizeBytes": 318586,
+      "sha256": "f814d7a41fb6313ef04b16bdc9cdded8dd035bb11aefb27f2fec711e7871843a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "center-2",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "D2",
+        "pieceType": "center-2",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": "GF-BASE-0016",
+      "duplicateGroup": "boxo-14xl-center-2",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/D2.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0020",
+      "name": "Boxo 14XL Links Baseplate · Piece D3",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece D3 (edge-y-4; padding 0.5 mm back) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 126.0,
+        "depthMm": 147.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_d3.step"
+      },
+      "sizeBytes": 420697,
+      "sha256": "136a7b01f67dee3332b014438edc9e019388ac2c2ef8d4a6db9f31d6ea557322",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-y-4",
+        "padded",
+        "step",
+        "cad",
+        "identical-copy"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "D3",
+        "pieceType": "edge-y-4",
+        "features": "padding 0.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": "GF-BASE-0017",
+      "duplicateGroup": "boxo-14xl-edge-y-4",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/D3.step",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide."
+    },
+    {
+      "id": "GF-BASE-0021",
+      "name": "Boxo 14XL Links Baseplate · Piece E1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece E1 (corner-2; padding 7.5 mm right, 0.5 mm front) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3.5,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 154.5,
+        "depthMm": 126.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_e1.step"
+      },
+      "sizeBytes": 428513,
+      "sha256": "7a3d39e6a95d4320df8c80fefc850f9c39f97a38c661242fca6b76b8f75755b2",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "corner-2",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "E1",
+        "pieceType": "corner-2",
+        "features": "padding 7.5 mm right, 0.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/E1.step"
+    },
+    {
+      "id": "GF-BASE-0022",
+      "name": "Boxo 14XL Links Baseplate · Piece E2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece E2 (edge-x-2; padding 7.5 mm right) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3.5,
+        "depth": 3,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 154.5,
+        "depthMm": 126.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_e2.step"
+      },
+      "sizeBytes": 420784,
+      "sha256": "b665fb76f04cb25859b96e1eb6e1fec8520378635dc3fc8b6266b9781bc16d35",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "edge-x-2",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "E2",
+        "pieceType": "edge-x-2",
+        "features": "padding 7.5 mm right"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/E2.step"
+    },
+    {
+      "id": "GF-BASE-0023",
+      "name": "Boxo 14XL Links Baseplate · Piece E3",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece E3 (corner-4; padding 7.5 mm right, 0.5 mm back) for the 17.5 × 9.5 assembly.",
+      "grid": {
+        "width": 3.5,
+        "depth": 3.5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 154.5,
+        "depthMm": 147.5,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-14xl-links-17.5x9.5/gf_baseplate_17.5x9.5_padded_e3.step"
+      },
+      "sizeBytes": 565542,
+      "sha256": "abb4b26b9ca00b3920413ccf81d2806f4b25cec856d30b749f877954930b380b",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-14xl-links",
+        "piece",
+        "corner-4",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-14xl-links",
+        "name": "Boxo 14XL Links",
+        "assemblyGrid": {
+          "width": 17.5,
+          "depth": 9.5
+        },
+        "gridUnitMm": 42,
+        "position": "E3",
+        "pieceType": "corner-4",
+        "features": "padding 7.5 mm right, 0.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-14xl-links-17.5x9.5/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "boxo-14xl-links/E3.step"
+    },
+    {
+      "id": "GF-BASE-0024",
+      "name": "Boxo 745 mm Baseplate · Piece A1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A1 (corner-1; padding 15.5 mm left, 8.5 mm front) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 183.5,
+        "depthMm": 218.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_a1.stl"
+      },
+      "sizeBytes": 545084,
+      "sha256": "d8f5a3a05c9c25959eae1ca91045b2d60e2b9e23f5f93f5197d2070f6c8bdf1a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "corner-1",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "A1",
+        "pieceType": "corner-1",
+        "features": "padding 15.5 mm left, 8.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "A1 and D1 share bounding box/volume characteristics but are separate parts with different padding sides and different SHA-256 hashes (not exact duplicates).",
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A1.stl"
+    },
+    {
+      "id": "GF-BASE-0025",
+      "name": "Boxo 745 mm Baseplate · Piece A2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A2 (corner-3; padding 15.5 mm left, 8.5 mm back) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 183.5,
+        "depthMm": 176.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_a2.stl"
+      },
+      "sizeBytes": 436884,
+      "sha256": "78f8f922e481e1c0f819029a09e4d6e317340336aaec5035bbc1caed2ec777aa",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "corner-3",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "A2",
+        "pieceType": "corner-3",
+        "features": "padding 15.5 mm left, 8.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "A2 and D2 share bounding box/volume characteristics but are separate parts with different padding sides and different SHA-256 hashes (not exact duplicates).",
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A2.stl"
+    },
+    {
+      "id": "GF-BASE-0026",
+      "name": "Boxo 745 mm Baseplate · Piece B1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B1 (edge-y-1; padding 8.5 mm front) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 5,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 210.0,
+        "depthMm": 218.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_b1.stl"
+      },
+      "sizeBytes": 677684,
+      "sha256": "89b582881f7e057094466fb657f6fdba0f910656fe2c9412047722ba5fed778b",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "edge-y-1",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "B1",
+        "pieceType": "edge-y-1",
+        "features": "padding 8.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B1.stl"
+    },
+    {
+      "id": "GF-BASE-0027",
+      "name": "Boxo 745 mm Baseplate · Piece B2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B2 (edge-y-3; padding 8.5 mm back) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 210.0,
+        "depthMm": 176.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_b2.stl"
+      },
+      "sizeBytes": 542484,
+      "sha256": "1e60a3469e91ec9536128d52b3a21a82df5d8ce9173744fc5900cee6b86262be",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "edge-y-3",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "B2",
+        "pieceType": "edge-y-3",
+        "features": "padding 8.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B2.stl"
+    },
+    {
+      "id": "GF-BASE-0028",
+      "name": "Boxo 745 mm Baseplate · Piece C1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C1 (edge-y-2; padding 8.5 mm front) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 218.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_c1.stl"
+      },
+      "sizeBytes": 542484,
+      "sha256": "9f68494f20cef1e6f3abb024299ee45c10e1ef11fde6d235b40555b253475ac2",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "edge-y-2",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "C1",
+        "pieceType": "edge-y-2",
+        "features": "padding 8.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C1.stl"
+    },
+    {
+      "id": "GF-BASE-0029",
+      "name": "Boxo 745 mm Baseplate · Piece C2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece C2 (edge-y-4; padding 8.5 mm back) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 168.0,
+        "depthMm": 176.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_c2.stl"
+      },
+      "sizeBytes": 434284,
+      "sha256": "fac2182686eff7ae62fd4b44cb8320430ee75c5c3bc4392a8efc4bab9891a290",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "edge-y-4",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "C2",
+        "pieceType": "edge-y-4",
+        "features": "padding 8.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C2.stl"
+    },
+    {
+      "id": "GF-BASE-0030",
+      "name": "Boxo 745 mm Baseplate · Piece D1",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece D1 (corner-2; padding 15.5 mm right, 8.5 mm front) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 183.5,
+        "depthMm": 218.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_d1.stl"
+      },
+      "sizeBytes": 545084,
+      "sha256": "2b55f667f507585842a3d05958684c68b39479991f59de0536dcf9f3115be19d",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "corner-2",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "D1",
+        "pieceType": "corner-2",
+        "features": "padding 15.5 mm right, 8.5 mm front"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "A1 and D1 share bounding box/volume characteristics but are separate parts with different padding sides and different SHA-256 hashes (not exact duplicates).",
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D1.stl"
+    },
+    {
+      "id": "GF-BASE-0031",
+      "name": "Boxo 745 mm Baseplate · Piece D2",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece D2 (corner-4; padding 15.5 mm right, 8.5 mm back) for the 17 × 9 assembly.",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 183.5,
+        "depthMm": 176.5,
+        "heightMm": 4.65,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/modular/boxo-745mm-17x9/gf_baseplate_17x9_padded_d2.stl"
+      },
+      "sizeBytes": 436884,
+      "sha256": "787f313a7f3135ce049abbf81494922f2622446c01331ad434821d1c7096bb67",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-745mm",
+        "piece",
+        "corner-4",
+        "padded",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-745mm",
+        "name": "Boxo 745 mm",
+        "assemblyGrid": {
+          "width": 17,
+          "depth": 9
+        },
+        "gridUnitMm": 42,
+        "position": "D2",
+        "pieceType": "corner-4",
+        "features": "padding 15.5 mm right, 8.5 mm back"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-745mm-17x9/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-745mm-17x9/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-745mm-17x9/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "A2 and D2 share bounding box/volume characteristics but are separate parts with different padding sides and different SHA-256 hashes (not exact duplicates).",
+        "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D2.stl"
+    },
+    {
+      "id": "GF-ACC-0001",
+      "name": "Desk Baseplate Holder",
+      "type": "accessory",
+      "category": "other",
+      "description": "Desk baseplate holder (exact function/usage not further documented).",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 53.5,
+        "depthMm": 83.5,
+        "heightMm": 37.25,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "accessories/other/gf_accessory_baseplate-holder-desk.stl"
+      },
+      "sizeBytes": 89884,
+      "sha256": "03b99776972166ac6aa57dab642f857731fa94275c6399a84c607ddaabb598e7",
+      "tags": [
+        "accessory",
+        "other",
+        "desk",
+        "baseplate-holder",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "notes": [
+        "Exact function/usage is not documented; classified as accessory/other because the filename identifies a desk baseplate holder, not a baseplate or bin."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "desk/baseplate-holder-desk.stl"
+    }
+  ]
+}
