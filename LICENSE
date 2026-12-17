@@ -1,0 +1,29 @@
+License Notice
+==============
+
+No repository-wide license is granted by the maintainers of this repository.
+
+This repository is a collection of Gridfinity model files assembled from an
+existing archive. The original archive did not contain any license files or
+license notices. No author, platform, original URL, or license information
+could be verified for any model.
+
+Each model remains subject to the rights and license terms of its respective
+creator, if any. No license is asserted, transferred, or waived for any model
+by its inclusion in this repository, and no license from one model applies to
+another model.
+
+See:
+
+- sources/external-models.md  (per-model source and license status)
+- sources/README.md           (how to document sources and licenses)
+- README.md                   (License section)
+
+Before using, modifying, or redistributing any model, verify the applicable
+license and obtain permission from the rights holder where required. If you
+are a rights holder and believe a file is included improperly, please open an
+issue or contact the repository maintainer so the matter can be resolved.
+
+The documentation files created during repository organization are provided
+for informational purposes without any warranty; no license is granted for
+the model files by this notice.
