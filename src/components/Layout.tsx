@@ -15,7 +15,7 @@ interface LayoutProps {
   children: ReactNode;
 }
 
-type NavIcon = "dashboard" | "grid" | "bin" | "baseplate" | "insert" | "accessory" | "heart" | "info";
+type NavIcon = "dashboard" | "grid" | "bin" | "baseplate" | "insert" | "accessory" | "heart" | "info" | "upload";
 
 interface NavItem {
   key: string;
@@ -30,6 +30,7 @@ function isActive(item: NavItem, route: RouteState): boolean {
   if (item.key === "dashboard") return route.path === "/";
   if (item.key === "favorites") return route.path === "/favorites";
   if (item.key === "about") return route.path === "/about";
+  if (item.key === "import") return route.path === "/import";
   if (item.type === undefined) {
     return route.path === "/models" && !route.params.get("type");
   }
@@ -83,10 +84,11 @@ export function Layout({ route, stats, theme, onToggleTheme, online, children }:
     { key: "inserts", label: "Inserts", href: "#/models?type=insert", icon: "insert", type: "insert", count: stats.typeCounts.insert ?? 0 },
     { key: "accessories", label: "Accessories", href: "#/models?type=accessory", icon: "accessory", type: "accessory", count: stats.typeCounts.accessory ?? 0 },
     { key: "favorites", label: "Favorites", href: "#/favorites", icon: "heart", count: stats.favoritesCount },
+    { key: "import", label: "Add Model", href: "#/import", icon: "upload" },
     { key: "about", label: "About", href: "#/about", icon: "info" },
   ];
 
-  const mobileMoreActive = ["/about"].includes(route.path) || (
+  const mobileMoreActive = ["/about", "/import"].includes(route.path) || (
     route.path === "/models" &&
     ["baseplate", "insert", "accessory"].includes(route.params.get("type") ?? "")
   );

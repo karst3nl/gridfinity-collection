@@ -29,7 +29,12 @@ interface IconProps {
     | "chevron-down"
     | "reset"
     | "install"
-    | "folder";
+    | "folder"
+    | "upload"
+    | "plus"
+    | "trash"
+    | "lock"
+    | "refresh";
   size?: number;
   className?: string;
   filled?: boolean;
@@ -258,6 +263,38 @@ export function Icon({ name, size = 20, className, filled = false }: IconProps) 
       return (
         <svg {...common}>
           <path d="M3 7a2 2 0 0 1 2-2h4.2l2 2H19a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" />
+        </svg>
+      );
+    case "upload":
+      return (
+        <svg {...common}>
+          <path d="M12 16V4M7.5 8.5 12 4l4.5 4.5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4" />
+        </svg>
+      );
+    case "plus":
+      return (
+        <svg {...common}>
+          <path d="M12 5v14M5 12h14" />
+        </svg>
+      );
+    case "trash":
+      return (
+        <svg {...common}>
+          <path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5" />
+        </svg>
+      );
+    case "lock":
+      return (
+        <svg {...common}>
+          <rect x="5" y="10.5" width="14" height="10.5" rx="2" />
+          <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5" />
+        </svg>
+      );
+    case "refresh":
+      return (
+        <svg {...common}>
+          <path d="M20 5v5h-5M4 19v-5h5" />
+          <path d="M6.1 9A7 7 0 0 1 19 10.5M17.9 15A7 7 0 0 1 5 13.5" />
         </svg>
       );
     default:

@@ -9,6 +9,7 @@ import { computeStats, getModelById } from "./lib/catalog";
 import { AboutPage } from "./pages/AboutPage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { FavoritesPage } from "./pages/FavoritesPage";
+import { ImportPage } from "./pages/ImportPage";
 import { ModelDetailPage } from "./pages/ModelDetailPage";
 import { ModelsPage } from "./pages/ModelsPage";
 import { Icon } from "./components/Icon";
@@ -63,6 +64,7 @@ function AppShell() {
       "/": "Dashboard",
       "/models": "Model Library",
       "/favorites": "Favorites",
+      "/import": "Add Models",
       "/about": "About",
     };
     let pageTitle = titles[route.path];
@@ -92,6 +94,8 @@ function AppShell() {
     content = <ModelsPage models={catalogState.models} route={route} navigate={navigate} />;
   } else if (route.path === "/favorites") {
     content = <FavoritesPage models={catalogState.models} />;
+  } else if (route.path === "/import") {
+    content = <ImportPage catalog={catalogState.catalog} online={online} />;
   } else if (route.path === "/about") {
     content = (
       <AboutPage

@@ -84,7 +84,8 @@ export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
               <Icon name="check" size={15} /> The catalog is read-only; visitors cannot change model data.
             </li>
             <li>
-              <Icon name="check" size={15} /> LocalStorage is only used for favorites and theme preference.
+              <Icon name="check" size={15} /> LocalStorage is only used for favorites, theme preference and
+              optionally a user-entered GitHub token for the maintainer import page.
             </li>
           </ul>
         </section>
@@ -151,8 +152,16 @@ export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
             <Icon name="folder" size={19} /> Repository & adding new models
           </h2>
           <p>
-            To add a model, place the original file in the matching category folder, add its metadata entry to{" "}
-            <code>public/data/catalog.json</code> (or update the catalog), and run:
+            Maintainers can add models directly in the browser on the{" "}
+            <a href="#/import" className="text-link">
+              Add Model page <Icon name="upload" size={13} />
+            </a>
+            : files are scanned, renamed to the repository convention, previewed in isometric view and committed
+            and pushed via the GitHub API using a personal access token (never stored in the repository).
+          </p>
+          <p>
+            Alternatively, add the original file in the matching category folder, update{" "}
+            <code>public/data/catalog.json</code>, and run:
           </p>
           <pre className="code-block">
             <code>

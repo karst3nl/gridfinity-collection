@@ -203,6 +203,13 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
             >
               <Icon name="ruler" size={16} /> Browse largest grids
             </button>
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm"
+              onClick={() => onNavigate("/import")}
+            >
+              <Icon name="upload" size={16} /> Add new model
+            </button>
           </div>
         </section>
 
