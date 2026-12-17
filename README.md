@@ -4,8 +4,11 @@ A curated, clearly organized collection of Gridfinity models: standard and custo
 
 **Contents at a glance:** 94 model files (51 STL, 43 STEP) in 6 category groups, plus original modular-baseplate print guides and assembly maps. All original files are preserved; filenames were standardized and files moved into type-based folders. See [docs/inventory.md](docs/inventory.md) for the complete original-to-new mapping and [docs/organization-report.md](docs/organization-report.md) for the organization report.
 
+**Web App:** a static, mobile-first React/TypeScript/Vite database with search, filters, detail pages, local favorites, dark mode, PWA/offline support and direct original-file downloads lives in this repository. The planned GitHub Pages URL is **https://karst3nl.github.io/gridfinity-collection/** (deployment must still be enabled in GitHub repository settings; see [docs/deployment.md](docs/deployment.md)).
+
 ## Table of Contents
 
+- [Web App](#web-app)
 - [Repository Structure](#repository-structure)
 - [Model Categories](#model-categories)
 - [Model Overview](#model-overview)
@@ -16,14 +19,55 @@ A curated, clearly organized collection of Gridfinity models: standard and custo
 - [Contributions](#contributions)
 - [License](#license)
 
+## Web App
+
+The **Gridfinity Database** web app turns `public/data/catalog.json` into a fast, responsive model library:
+
+- **Dashboard** with dynamically computed statistics, global search, quick-access categories, category distribution and recently added models.
+- **Model library** with live search (name, ID, description, category, tags, formats), combinable filters (type, category, grid width/depth/height, format, origin, favorites, preview, CAD files), sorting and URL-synced filter state.
+- **Detail pages** with dimensions, documented/measured sizes, file list and relative **Download** links to the original repository files, project resources (print guides, assembly maps), source/license fields (marked `Unknown`), copy ID, share and favorite actions.
+- **Favorites** persisted locally in the browser (device-specific, not synchronized).
+- **Dark mode**, mobile-first navigation (sidebar on desktop, top bar + bottom navigation + menu drawer on mobile), PWA manifest and service worker with offline caching.
+- **Static & free:** no backend, no tracking, no API keys. Large STL/STEP files are never loaded automatically; they are downloaded only on explicit click. No preview images were invented — cards show a neutral schematic placeholder.
+
+Local development:
+
+```bash
+npm ci
+npm run validate:catalog
+npm test
+npm run dev      # http://127.0.0.1:5173/
+npm run build
+npm run test:e2e # production build served below /gridfinity-collection/
+```
+
+Documentation: [architecture](docs/webapp-architecture.md) · [JSON schema](docs/json-schema.md) · [deployment](docs/deployment.md) · [user guide](docs/user-guide.md) · [web app report](docs/webapp-report.md).
+
 ## Repository Structure
 
 ```text
 .
 ├── README.md
 ├── AGENT_INSTRUCTIONS.md
+├── WEBAPP_INSTRUCTIONS.md
 ├── LICENSE
 ├── .gitignore
+├── index.html               # Vite entry page (relative manifest/icon paths)
+├── package.json
+├── package-lock.json
+├── vite.config.ts           # Relative base, catalog file copy + service worker versioning
+├── tsconfig.json
+├── vitest.config.ts
+├── src/                     # React + TypeScript web app source
+├── public/
+│   ├── data/catalog.json    # Structured catalog for all 94 models (schema 1.0.0)
+│   ├── manifest.webmanifest # PWA manifest
+│   ├── sw.js                # Service worker (offline caching)
+│   ├── favicon.svg
+│   └── icons/               # PWA/app icons
+├── tests/                   # Vitest unit tests + Playwright E2E tests
+├── .github/
+│   └── workflows/deploy.yml # GitHub Pages deployment workflow
 ├── bins/
 │   ├── standard/            # Standard Gridfinity bins (6U/8U, labeled/unlabeled)
 │   ├── custom/              # Custom-shaped bins (round trays, catch-all)
@@ -54,11 +98,17 @@ A curated, clearly organized collection of Gridfinity models: standard and custo
 │   ├── duplicates.md        # Duplicate analysis
 │   ├── gridfinity-standards.md
 │   ├── print-settings.md
-│   └── organization-report.md
+│   ├── organization-report.md
+│   ├── webapp-architecture.md
+│   ├── json-schema.md
+│   ├── deployment.md
+│   ├── user-guide.md
+│   └── webapp-report.md
 ├── assets/
 │   └── images/              # Reserved for future preview images (currently empty)
 ├── scripts/
-│   └── generate_catalog.py  # Regenerates the Model Overview section below
+│   ├── generate_catalog.py  # Regenerates the Model Overview section below
+│   └── validate_webapp_catalog.py # Validates catalog JSON against repository files
 └── unclassified/
     └── README.md            # Placeholder area for uncertain files (currently empty)
 ```
@@ -275,6 +325,11 @@ Per-model source and license information is documented in [sources/external-mode
 - [docs/gridfinity-standards.md](docs/gridfinity-standards.md) – observed grid/height dimensions and repository naming convention.
 - [docs/print-settings.md](docs/print-settings.md) – print settings status and verified geometric facts.
 - [docs/organization-report.md](docs/organization-report.md) – final organization report.
+- [docs/webapp-architecture.md](docs/webapp-architecture.md) – web app architecture, data flow, PWA/offline strategy.
+- [docs/json-schema.md](docs/json-schema.md) – JSON catalog schema and instructions for adding models.
+- [docs/deployment.md](docs/deployment.md) – GitHub Pages setup, Actions workflow, base-path details.
+- [docs/user-guide.md](docs/user-guide.md) – feature guide for the web app.
+- [docs/webapp-report.md](docs/webapp-report.md) – web app implementation and test report.
 - [projects/README.md](projects/README.md) – index of themed projects.
 - [sources/external-models.md](sources/external-models.md) – per-model source/license table.
 - [unclassified/README.md](unclassified/README.md) – rules for uncertain files.
@@ -288,15 +343,19 @@ When adding a model or editing this repository:
 3. **Never overwrite or delete original files or modify geometry.** Keep existing CAD source files and original guides/maps unchanged. Add new models as new files or new versions.
 4. **Document the source and license** in [sources/external-models.md](sources/external-models.md). If unknown, explicitly write `Unknown`; never invent author, platform, URL, or license. Preserve license files/notices unchanged.
 5. **Update documentation:** add the original/new path and measured details to [docs/inventory.md](docs/inventory.md) if relevant, note duplicates in [docs/duplicates.md](docs/duplicates.md), and add project notes to [projects/README.md](projects/README.md) when a model is part of a multi-part project.
-6. **Regenerate the catalog** after adding/renaming model files:
+6. **Add the model to the web database:** append a new unique, stable entry to [`public/data/catalog.json`](public/data/catalog.json) following [docs/json-schema.md](docs/json-schema.md) (relative file paths, size, SHA-256, verified metadata only, `Unknown`/`null` for unknowns, no invented previews). See [docs/json-schema.md](docs/json-schema.md) for details.
+7. **Validate and regenerate catalogs** after adding/renaming model files:
 
    ```bash
+   python3 scripts/validate_webapp_catalog.py
    python3 scripts/generate_catalog.py
    python3 scripts/generate_catalog.py --check
+   npm test
+   npm run build
    ```
 
-   Only edit content outside the `AUTO-GENERATED-CATALOG` markers manually.
-7. **Keep the repository clean:** do not commit temporary files (`.DS_Store`, `Thumbs.db`, `*.tmp`, `*.bak`, `*.log`, caches) and do not add a repository-wide license that could improperly cover third-party models.
+   Only edit content outside the `AUTO-GENERATED-CATALOG` markers manually. The build copies all files referenced in `public/data/catalog.json` into `dist/` so downloads work below the GitHub Pages subpath.
+8. **Keep the repository clean:** do not commit temporary files (`.DS_Store`, `Thumbs.db`, `*.tmp`, `*.bak`, `*.log`, caches, `node_modules/`, `dist/`) and do not add a repository-wide license that could improperly cover third-party models.
 
 ## License
 

@@ -1,0 +1,197 @@
+# Web App Report — Gridfinity Database
+
+Date: 2026-12-17
+
+## 1. Summary
+
+A complete, static, mobile-first **Gridfinity Database** web app was implemented with React 19, TypeScript, and Vite 8. It uses the repository's real 94 model files and the verified metadata from the existing documentation as its data source. No models, properties, or preview images were invented, no geometry was changed, no existing files were removed, and no paid/external services were introduced.
+
+The app is fully functional locally, builds successfully, passes unit and browser E2E tests (including a simulated GitHub Pages subpath, mobile viewport, dark mode, PWA manifest, service worker and offline flow), and includes a GitHub Actions workflow for GitHub Pages deployment. **GitHub Pages has not been deployed yet** — the workflow was not executed on GitHub and Pages must still be enabled manually. No push was performed.
+
+## 2. Implemented features
+
+### Dashboard
+- Dynamically computed statistics from JSON: total models (94), bins (62), baseplates (31), inserts (0), accessories (1), file format count (2: STL, STEP).
+- Global search with submit navigation to the filtered library.
+- Quick-access cards for Bins, Baseplates, Inserts, Accessories.
+- Popular categories with computed counts/bars from catalog categories (Standard, Modular, Specialized, Custom, Other).
+- Recently added section showing the latest catalog entries as model cards.
+- Quick links to favorites / largest grids, read-only/source/scope note.
+
+### Model library
+- Card view with neutral schematic grid placeholder (no preview images invented), model ID, name, type/category, grid width × depth, height, format badges, tags, file height, favorite button and identical-copy flag.
+- Live search over name, model ID, description, type/category, tags, formats, version, source/license fields, notes and project metadata (diacritic-normalized, multi-token AND semantics).
+- Combinable filters: model type, category, grid width, grid depth, grid height (including Unknown), file format (STL/STEP; future formats derived dynamically, unavailable formats marked), origin (Unknown/Custom/External), favorites only, with preview image, with CAD files (STEP etc.).
+- URL-synced filter/search/sort state (`#/models?...`), active filter chips with individual removal, Reset all filters, result count live region, sorting options, empty state.
+- Mobile filter bottom sheet with live result count and close button.
+- Dedicated navigation entries for Bins/Baseplates/Inserts/Accessories via type filter.
+
+### Model detail pages
+- General info: name, ID, description, type, category, formats, version, clickable tags.
+- Dimensions: grid width/depth/height, documented/measured size in mm with measurement method, unknown handling and catalog notes.
+- Preview: real image if present; otherwise neutral schematic placeholder clearly labelled.
+- Files & downloads: all available files with format, filename, role, size, path, and relative download link pointing to the original repository file; large files never auto-loaded.
+- Modular project section for the 29 baseplate pieces: project name, assembly grid, piece position, piece type, padding features, original assembly map image, and downloadable project resources (`print-guide.txt`, `assembly-map.png`, project `README.md`).
+- Source & license section: author, platform/source, original URL, license, own changes, source note — all `Unknown`/explicitly marked where no archive information existed.
+- Duplicate pair indicator and link to identical twin (boxo-14xl baseplate pieces).
+- Actions: favorite/unfavorite, copy model ID with feedback, share (Web Share API or clipboard fallback) with feedback, back to overview.
+
+### Favorites
+- Add/remove on cards and detail page, favorites-only library filter, favorites page with grid, local device notice.
+- Persisted in LocalStorage (`gridfinity.favorites.v1`), survives reloads, syncs across tabs via `storage` event, safe with malformed/missing storage. Explicitly marked as device-local, not synchronized.
+
+### Design, navigation, dark mode
+- Hand-written design system with CSS variables, calm technical teal/blue palette, rounded cards, tabular numbers, monospace IDs, consistent spacing, accessible focus states and reduced-motion support.
+- Mobile-first responsive layout: <1024 px top bar + 5-item bottom navigation + full navigation drawer; ≥1024 px persistent left sidebar. All 8 required navigation destinations present in both.
+- Light/dark theme toggle (sidebar on desktop, top bar on mobile), system-default fallback, pre-paint initialization to avoid flash, persistence via LocalStorage (`gridfinity.theme.v1`), dynamic `theme-color`.
+- 360 px mobile viewport tested without horizontal overflow on dashboard, library and detail pages.
+
+### PWA and offline
+- `public/manifest.webmanifest`: app name/short name, description, standalone display, relative `start_url`/`scope`, theme/background colors, 192/512/maskable PNG icons (+ apple touch icon, favicon SVG).
+- `public/sw.js`: precaches app shell/index/JS/CSS/manifest/icons/catalog JSON on install; network-first navigation and JSON with cache fallback; stale-while-revalidate static assets/images; does not intercept/cache STL/STEP model files or TXT/MD resources; cache version injected per build; old caches deleted on activate; skipWaiting + clients.claim.
+- Online/offline indicator in navigation/drawer; offline detail pages mark downloads as **Unavailable offline** and show warning; cached catalog, dashboard, filters and previously loaded assembly maps work offline; stale data is avoided via network-first JSON and navigation + content-hash cache versioning.
+
+### Data, safety and security
+- Canonical JSON catalog `public/data/catalog.json` (schema 1.0.0) with 94 models, stable unique IDs (`GF-BIN-#####`, `GF-BASE-#####`, `GF-ACC-#####`), formats/files, dimensions, tags, source/license, project resources, duplicate references, notes, SHA-256 and original path.
+- Runtime validation in `src/lib/catalog.ts` skips malformed records with warnings instead of crashing; validator script `scripts/validate_webapp_catalog.py` verifies schema, file existence, relative paths, sizes, hashes, unique IDs and complete repository coverage.
+- No backend, registration, login, upload, tracking, API keys, cookies or paid services. LocalStorage only for favorites and theme. Read-only public catalog.
+- Relative paths everywhere: Vite `base: "./"`, hash routing, relative manifest/icons/JSON, `resolveAssetUrl()` against `document.baseURI`; build plugin copies referenced repository files into `dist/` preserving paths. Tested under `/gridfinity-collection/` subpath.
+
+## 3. Technologies used
+
+| Component | Technology |
+|---|---|
+| Runtime | React 19.3.1, React DOM 19.3.1 |
+| Language | TypeScript 5.9.3 (strict) |
+| Build/dev server | Vite 8.4.4, `@vitejs/plugin-react` 5.2.0 |
+| Styling | Hand-written CSS (design tokens, light/dark themes, mobile-first) |
+| Routing | Custom hash router (no dependency) |
+| PWA | Hand-written manifest + service worker + generated PNG icons |
+| Data validation | Python 3 standard library script + TypeScript runtime validator |
+| Unit tests | Vitest 4.1.12 |
+| E2E tests | Playwright-core 1.66.0 with local Chromium + local subpath static server |
+| CI | GitHub Actions (Node 22, `npm ci`, validation, unit tests, build, official Pages actions) |
+
+Production dependencies: only `react` and `react-dom`.
+
+## 4. Repository structure (web app additions)
+
+```text
+index.html, package.json, package-lock.json, vite.config.ts, tsconfig.json, vitest.config.ts
+src/
+  main.tsx, App.tsx, styles.css, vite-env.d.ts
+  lib/        types.ts, catalog.ts, catalogLoader.ts, favorites.ts, url.ts
+  hooks/      useCatalog.ts, useHashRoute.ts, useFavorites.tsx, useTheme.ts,
+              useOnlineStatus.ts, useInstallPrompt.ts
+  components/ Layout.tsx, ModelCard.tsx, ModelPreview.tsx, SearchBar.tsx, Icon.tsx
+  pages/      DashboardPage.tsx, ModelsPage.tsx, ModelDetailPage.tsx,
+              FavoritesPage.tsx, AboutPage.tsx
+public/
+  data/catalog.json, manifest.webmanifest, sw.js, favicon.svg, icons/*.png
+tests/
+  catalog.test.ts (Vitest), e2e.mjs (Playwright E2E)
+scripts/
+  validate_webapp_catalog.py (new), generate_catalog.py (existing, still passing)
+.github/workflows/deploy.yml
+docs/
+  webapp-architecture.md, json-schema.md, deployment.md, user-guide.md, webapp-report.md
+```
+
+Existing model folders (`bins/`, `baseplates/`, `accessories/`, etc.), original files, `AGENT_INSTRUCTIONS.md`, `WEBAPP_INSTRUCTIONS.md` and all prior Git history are preserved. `node_modules/`, `dist/`, test artifacts and existing ignored system metadata are excluded via `.gitignore`.
+
+## 5. Integrated models
+
+**94 model files integrated** (exactly all files in the categorized model folders; **91 unique geometries by SHA-256**):
+
+| Type | Count | Details |
+|---|---:|---|
+| Bins | 62 | 45 standard (27 STL + 18 STEP), 8 custom (round trays + catch-all), 9 specialized (screw organizer, measuring tool holders, pen holder, lathe holders) |
+| Baseplates | 31 | 2 standard STL + 29 modular pieces (21 STEP + 8 STL across 3 projects) |
+| Inserts | 0 | No insert models exist in the repository; filter/navigation accurately show 0 |
+| Accessories | 1 | Desk baseplate holder STL |
+| **Total** | **94** | 51 STL, 43 STEP; 2 distinct formats |
+
+- All 3 exact duplicate pairs in `boxo-14xl-links` are integrated with duplicate relations and notes; no file was deleted.
+- All 3 existing assembly maps and print guides + 3 project READMEs are linked as project resources and copied to the deployment artifact.
+- All 94 models have `source.author`, `source.platform`, `source.license` = `Unknown`, `source.url` = `null`, matching the archive documentation; no source/license/author information was invented.
+- No model preview images exist; all `preview` fields are `null` and the UI shows a neutral schematic placeholder instead. No preview image paths are broken.
+
+## 6. Build and test results
+
+All commands were run locally in `/home/karsten/coding/gridfinity-collection` on 2026-12-17.
+
+| Check | Command | Result |
+|---|---|---|
+| JSON catalog validation | `npm run validate:catalog` (`python3 scripts/validate_webapp_catalog.py`) | **PASS** — 94 models (accessory 1, baseplate 31, bin 62); formats step 43, stl 51; 94 unique files verified with sizes and SHA-256; all repository model files covered |
+| Unit tests | `npm test` | **PASS** — 1 test file, **21/21 tests passed** (data integrity, 94 files coverage, sources unknown, stable IDs, duplicate pairs, malformed-data resilience, search/filters/sorting, URL filter roundtrip, subpath URL resolution, favorites storage helpers) |
+| TypeScript check | included in `npm run build` (`tsc --noEmit`) | **PASS** — no errors |
+| Production build | `npm run build` | **PASS** — Vite 8.4.4 build completed; `dist/` ~94 MB including copied original files; all 94 model files + 3 guides + 3 maps + 3 READMEs copied; service worker build version injected |
+| Local dev server | `npm run dev` on local port + HTTP checks | **PASS** — index HTTP 200, `/data/catalog.json` HTTP 200, model download endpoint HTTP 200 (`model/stl`, correct content length) |
+| E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **280/280 checks passed**, including all 94 dist model files with matching SHA-256 |
+| README catalog check | `npm run check:catalog` | **PASS** |
+| Visual inspection | Desktop + 360 px mobile screenshots of dashboard, library and detail pages | **PASS** — layout, dark/light styles, placeholder previews, navigation, assembly maps rendered correctly; no horizontal overflow |
+
+E2E coverage highlights (280 checks):
+
+- Dashboard loads and shows computed values 94 / 62 / 31 / 0 / 1 / 2; six stat cards; categories; recent models.
+- Global search navigates to filtered library; search by name/ID/tags/description/format works.
+- Combined filters type+width+depth+format return expected 3 models; CAD filter returns 43; preview filter returns empty state; origin filters work; active chips, reset, URL query sync, sorting.
+- Favorites: write to LocalStorage, favorites-only filter, favorites page device-local label, survives reload, removal updates view.
+- Detail pages: Screw Organizer (GF-BIN-0061) name/ID/dimensions/description/source; copy ID and share feedback; back link; download link resolves to `http://…/gridfinity-collection/bins/specialized/gf_bin_7x7_6u_screw-organizer.step`, HTTP 200 and correct 15,943,662 byte size.
+- Modular piece (GF-BASE-0024): project name, 17 × 9 assembly grid, piece A1, assembly map image is loaded (`naturalWidth > 0`) from the relative subpath, print guide downloadable with intact original text, baseplate STL download exists (545,084 bytes).
+- Duplicate pair GF-BASE-0018 links to identical twin GF-BASE-0015.
+- Dark mode toggle changes theme/styles and persists after reload; About page documents data source/privacy/LocalStorage.
+- Mobile 360 × 760 viewport: bottom nav visible, sidebar hidden, top header visible, no horizontal overflow on dashboard/library/detail; filter sheet opens/updates/closes; full drawer contains all 8 required navigation destinations; mobile Bins navigation returns 62 models.
+- PWA: manifest valid with relative start_url/scope and existing icons; service worker registered below `/gridfinity-collection/` and controls page; build version injected; app shell + JS + `data/catalog.json` cached; no `.stl`/`.step` files cached/preloaded; assembly map image cached after load.
+- Offline: offline indicator appears; detail downloads disabled/marked unavailable; offline reload renders cached app/catalog; dashboard and filtered library work offline with cached JSON; cached assembly map works offline; reconnect restores online state.
+- No uncaught page errors and no unexpected console errors.
+
+## 7. GitHub Actions configuration
+
+Workflow file: `.github/workflows/deploy.yml`
+
+- Trigger: push to `main`, manual `workflow_dispatch`.
+- Permissions: `contents: read`, `pages: write`, `id-token: write`.
+- Concurrency group `pages`, `cancel-in-progress: false`.
+- Build job: checkout, Node 22 setup with npm cache, `npm ci`, `npm run validate:catalog`, `npm test`, `npm run build`, `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3` (`path: dist`).
+- Deploy job: `needs: build`, environment `github-pages`, `actions/deploy-pages@v4`.
+
+**Status:** workflow is configured but has **not been executed on GitHub** yet. It cannot be verified remotely until changes are pushed and Pages is enabled.
+
+## 8. GitHub Pages configuration
+
+- Vite `base: "./"`, hash routing and relative data/download/manifest paths were verified locally under a simulated `/gridfinity-collection/` subpath. All built asset/JSON/download/related-file URLs resolved correctly.
+- Manual setup still required in GitHub (see `docs/deployment.md`):
+  1. Push local commits to `main` (not done — awaiting explicit push approval).
+  2. Repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+  3. Confirm `github-pages` environment allows deployments from `main`.
+  4. Check visibility/plan: repository is currently **private**; GitHub Pages on private repositories requires a supporting GitHub plan. Otherwise make the repository public (review unknown license status first) or use an eligible plan.
+  5. Trigger/observe **Actions → Deploy to GitHub Pages**.
+
+**Deployment status:** not deployed; **do not claim the GitHub Pages URL is live**. Planned URL once enabled and deployed successfully: **https://karst3nl.github.io/gridfinity-collection/**
+
+## 9. Known limitations
+
+- GitHub Pages deployment and the Actions workflow have not been run on GitHub; only local build and simulated subpath tests were performed.
+- No model preview images exist in the archive; all cards/details show a labeled neutral schematic grid placeholder. Three existing modular assembly maps are shown as project resources.
+- All model authors, platforms, URLs and licenses are `Unknown` (no archive evidence); no license was invented.
+- Favorites are LocalStorage-only, device-specific and not synchronized.
+- Offline downloads of model files are unavailable; only app shell/JSON/previously loaded images are cached. STL/STEP files are intentionally never preloaded/cached automatically.
+- Service worker/PWA installation behavior is production-build only; browser support and install prompts vary by browser/OS.
+- 0 insert models exist; filters/categories display 0 honestly.
+- No backend/editing/upload/QR/drawer assignment features (explicitly out of scope for this first read-only version; architecture is extensible).
+- E2E test script relies on a local Chromium executable (uses cached Playwright Chromium or `PLAYWRIGHT_CHROMIUM_EXECUTABLE`); it is not part of the GitHub Actions workflow (workflow runs validation, unit tests and build).
+
+## 10. Necessary manual steps
+
+1. Review and commit/push the changes to GitHub (`git push origin main`) after approval — no push has been made.
+2. Enable GitHub Pages with Source = GitHub Actions and confirm environment/plan requirements (see section 8).
+3. Run/watch the deployment workflow; verify the live URL works, including a model detail download and reload on a subpath.
+4. Optionally verify PWA install prompt and offline behavior on a real smartphone over HTTPS.
+5. Add verified author/source/license metadata if known and consider real preview images in the future (only from verified sources).
+
+## 11. Application URL
+
+- **Planned URL (not yet verified live):** https://karst3nl.github.io/gridfinity-collection/
+- **Local dev URL:** http://127.0.0.1:5173/ (`npm run dev`)
+- **Local preview:** `npm run preview` (default http://127.0.0.1:4173/)

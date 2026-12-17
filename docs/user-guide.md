@@ -1,0 +1,87 @@
+# User Guide
+
+The Gridfinity Collection Database is a mobile-first web app for browsing the Gridfinity models in this repository, checking documentation and downloading original files.
+
+## Opening the app
+
+- **Published URL (planned):** `https://karst3nl.github.io/gridfinity-collection/` once GitHub Pages deployment is enabled and completed.
+- **Local:** run `npm install`, then `npm run dev` and open `http://127.0.0.1:5173/`.
+- Add it to your phone's home screen via the browser menu (“Add to Home Screen” / “Install app”) in production builds. On the About page an **Install app** button appears when the browser supports the install prompt.
+
+## Navigation
+
+- **Desktop/tablet (≥1024 px):** persistent sidebar with Dashboard, All Models, Bins, Baseplates, Inserts, Accessories, Favorites and About.
+- **Smartphone/tablet (<1024 px):** top bar with search link, online indicator and dark-mode toggle; bottom bar with Home, Models, Bins, Favorites and More. **More** opens a drawer with the complete navigation list.
+
+## Dashboard
+
+- Shows collection statistics computed live from `public/data/catalog.json`: total models (94), bins (62), baseplates (31), inserts (0), accessories (1) and number of file formats (2: STL, STEP).
+- **Global search** searches names, IDs, descriptions, categories, tags and formats; submitting jumps to the filtered model library.
+- **Quick access by type** links to Bins, Baseplates, Inserts and Accessories.
+- **Popular categories** shows model counts per catalog category (Standard, Modular, Specialized, Custom, Other).
+- **Recently added** shows the latest catalog entries with model cards.
+
+## Model library, search and filters
+
+Open **All Models** (or a type page) to browse cards showing: no-preview/schematic thumbnail (or real preview image when available), model ID, name, type/category, grid width × depth, height, available file formats, tags, file height/size and favorite button.
+
+Search fields:
+
+- model name, model ID, description, category, tags, file formats, source/license fields, notes, project information.
+
+Filters (all combinable with AND):
+
+- **Model type:** Bins, Baseplates, Inserts, Accessories
+- **Category:** Standard, Custom, Specialized, Modular, Other (derived from catalog)
+- **Grid size:** Width, Depth, Height (including Unknown where documented values are missing)
+- **File format:** available formats (STL, STEP); unavailable formats are marked “not in collection”
+- **Origin:** Unknown, Custom construction, External model
+- **More filters:** Favorites only, With preview image, With CAD files (STEP etc.)
+
+Additional behavior:
+
+- Results and URL update without page reload; active filters appear as removable chips and filter state is kept in the URL query.
+- **Reset all filters** restores the full library.
+- On smartphones/tablets the filter panel opens as a bottom sheet; use **Show N results** to close it.
+- Sorting options: Catalog ID ascending/descending, Name A–Z/Z–A, Largest grid first, Tallest first.
+- Filters can validly return 0 results (e.g. Inserts, With preview image, Custom/External origin); an explanatory empty state with reset button is shown.
+
+## Model detail page
+
+Click any card to open its detail view:
+
+- **General information:** name, model ID, description, type, category, formats, version, tags (clickable tags search the library).
+- **Dimensions:** grid width/depth, height in U (or Unknown), measured/documented size in mm with measurement method, and catalog notes.
+- **Preview:** existing preview image or a neutral schematic placeholder based on grid size (no fake model images).
+- **Files & downloads:** every file with format badge, filename, role, size, path and a **Download** button resolving to the original repository file via relative path. Large STL/STEP files are only downloaded when you click the button — never loaded automatically.
+- **Modular project (for baseplate pieces):** project name, assembly grid, piece position, type, padding features, the original assembly map image and project resources (print guide, assembly map, README).
+- **Source & license:** author, platform/source, original URL, license, own changes and source notes. All fields are explicitly marked **Unknown** because no author/license metadata exists in the archive. Verify rights with the creator before reuse.
+- **Identical copies:** duplicate baseplate piece pairs (boxo-14xl set) are flagged with a note and a link to the twin.
+- **Actions:** favorite/unfavorite, **Copy ID**, **Share** (Web Share API or copy link fallback), **Back to all models**.
+
+## Favorites (device-local)
+
+- Tap the heart on any model card or detail page to add/remove a favorite.
+- Favorites are stored in the browser's LocalStorage (`gridfinity.favorites.v1`), survive page reloads on the same device/browser, and can be viewed in **Favorites** or filtered in the library.
+- **Favorites are device-specific and are not synchronized** between phones, tablets, browsers or computers. Clearing site data removes them.
+
+## Dark mode
+
+- Use the sun/moon toggle in the sidebar (desktop) or top bar (mobile).
+- Defaults to the system color scheme if no preference is stored; the selected theme is saved locally (`gridfinity.theme.v1`).
+
+## Offline and PWA
+
+- In production builds a service worker caches the app shell, JSON catalog and previously loaded images.
+- After loading the app online, you can reload and browse the dashboard, search/filter library, favorites and detail pages offline using cached data.
+- Model download buttons for STL/STEP files are **not** stored locally; when offline they change to **Unavailable offline** with an explanatory warning. Related `.txt`/`.md` resources also require a connection.
+- Previously loaded assembly map images remain available offline.
+- Online navigation, catalog JSON and static asset requests use network-first or cache refresh strategies so updated deployments replace stale data; the cache name is versioned per build.
+
+## Data notes / limitations
+
+- 94 model files are cataloged: 62 bins, 31 baseplates (2 standard + 29 modular pieces), 1 accessory, 0 inserts.
+- There are no model preview images in the archive; assembly maps exist only for the three modular baseplate projects.
+- All source/author/license fields are `Unknown`; do not assume reuse rights.
+- Some dimensions/height units are documented as `Unknown` (e.g. pen holder, 4-jaw chuck holder, round trays); measured values are provided where available.
+- The app is read-only: there is no login, upload, editing or cloud sync.
