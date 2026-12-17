@@ -12,7 +12,7 @@ Final report for the organization of the Gridfinity archive into a structured, d
 - 1 instruction document (`AGENT_INSTRUCTIONS.md`)
 - 3 macOS metadata files (`.DS_Store`)
 
-Excluding the three `.DS_Store` system files, 101 original files were imported; `AGENT_INSTRUCTIONS.md` remains unchanged at the repository root, while the 100 archive data files (94 models + 3 guides + 3 maps) were moved/renamed. The three `.DS_Store` files were not deleted; during final root cleanup they were moved to the hidden `.system-metadata/` folder (mirroring their original paths) and are excluded from Git via `.gitignore`.
+Excluding the three `.DS_Store` system files, 101 original files were imported; `AGENT_INSTRUCTIONS.md` remains unchanged, while the 100 archive data files (94 models + 3 guides + 3 maps) were moved/renamed. The three `.DS_Store` files were not deleted; during final root cleanup they were moved to the hidden `.system-metadata/` folder (mirroring their original paths) and are excluded from Git via `.gitignore`. During a later repository cleanup, `AGENT_INSTRUCTIONS.md` and `WEBAPP_INSTRUCTIONS.md` were moved unchanged from the repository root to `docs/agent-instructions.md` and `docs/webapp-instructions.md`.
 
 ## 2. Organized models
 

@@ -4,7 +4,7 @@ The Gridfinity Collection Database is a mobile-first web app for browsing the Gr
 
 ## Opening the app
 
-- **Published URL (planned):** `https://karst3nl.github.io/gridfinity-collection/` once GitHub Pages deployment is enabled and completed.
+- **Published URL:** `https://karst3nl.github.io/gridfinity-collection/` (deployed via GitHub Pages; see [deployment.md](deployment.md)).
 - **Local:** run `npm install`, then `npm run dev` and open `http://127.0.0.1:5173/`.
 - Add it to your phone's home screen via the browser menu (“Add to Home Screen” / “Install app”) in production builds. On the About page an **Install app** button appears when the browser supports the install prompt.
 

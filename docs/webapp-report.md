@@ -112,7 +112,7 @@ docs/
   webapp-architecture.md, json-schema.md, deployment.md, user-guide.md, webapp-report.md
 ```
 
-Existing model folders (`bins/`, `baseplates/`, `accessories/`, etc.), original files, `AGENT_INSTRUCTIONS.md`, `WEBAPP_INSTRUCTIONS.md` and all prior Git history are preserved. `node_modules/`, `dist/`, test artifacts and existing ignored system metadata are excluded via `.gitignore`.
+Existing model folders (`bins/`, `baseplates/`, `accessories/`, etc.), original files, `docs/agent-instructions.md` (formerly `AGENT_INSTRUCTIONS.md`), `docs/webapp-instructions.md` (formerly `WEBAPP_INSTRUCTIONS.md`) and all prior Git history are preserved. `node_modules/`, `dist/`, test artifacts and existing ignored system metadata are excluded via `.gitignore`.
 
 ## 5. Integrated models
 
