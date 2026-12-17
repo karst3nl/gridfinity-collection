@@ -21,9 +21,10 @@ A documented collection of **94 Gridfinity models** (51 STL, 43 STEP) organized 
 
 - **Bins (62):** standard 6U/8U labeled and unlabeled bins, custom round trays and catch-all, specialized tool and part holders.
 - **Baseplates (31):** standard single-piece plates plus three modular, padded multi-piece sets with their original print guides and assembly maps.
-- **Accessories (1):** desk baseplate holder. Folders for inserts, magnets, clips and labels are prepared for future additions.
+- **Inserts (0):** dividers, organizers and custom inserts (folders are prepared for future additions).
+- **Accessories (1):** desk baseplate holder. Folders for magnets, clips and labels are prepared for future additions.
 
-The web app adds live search, combinable filters, detail pages with measured dimensions, generated isometric previews for all 94 models, local favorites, dark mode, PWA/offline caching and direct downloads of the original files. No backend, no tracking, no committed keys. Maintainers can add models, previews and catalog entries from the browser via the Add Model page (`#/import`).
+The web app adds live search, combinable filters, detail pages with measured dimensions, generated isometric previews from the real geometry, local favorites, dark mode, PWA/offline caching and direct downloads of the original files. No backend, no tracking, no committed keys. Maintainers can add models, previews and catalog entries from the browser via the Add Model page (`#/import`).
 
 All original model files are preserved byte-identical and were only renamed and reorganized.
 
@@ -216,8 +217,9 @@ projects/        Index of themed multi-part collections
 sources/         Per-model origin and license status
 public/data/     catalog.json — single source of truth for the web app
 src/             React + TypeScript web app
-assets/images/   Generated isometric previews (94 PNGs)
-scripts/         Catalog generator/validator and preview generator
+assets/images/   Generated isometric previews
+scripts/         Import workflow, catalog generator/validator, preview generator
+inbox/           Drop zone for new model files (git-ignored)
 tests/           Vitest unit tests and Playwright E2E tests
 docs/            Inventory, standards, architecture, guides, reports
 ```
@@ -227,6 +229,17 @@ docs/            Inventory, standards, architecture, guides, reports
 - Modular baseplate projects keep their original `print-guide.txt`, `assembly-map.png` and a folder README mapping original filenames to the normalized ones.
 
 ## Adding a model
+
+**Agent-assisted (recommended):** copy new `.stl` / `.step` (or other supported CAD) files into `inbox/` — or directly into a category folder — and ask your agent to import them. The repository skill [`.opencode/skills/model-import/SKILL.md`](.opencode/skills/model-import/SKILL.md) runs `scripts/import_models.mjs` to scan every file, normalize the filename, derive metadata, create a preview, update `public/data/catalog.json`, [sources/external-models.md](sources/external-models.md) and this README, then asks for explicit approval before committing and pushing. Unclear metadata is left for you to confirm; nothing is invented.
+
+```bash
+node scripts/import_models.mjs scan     # analyze new files and write .cache/import-plan.json
+node scripts/import_models.mjs apply    # rename, preview, catalog + docs (no commit yet)
+node scripts/import_models.mjs abort    # discard an uncommitted apply
+node scripts/import_models.mjs commit --approve  # checks, commit and push after approval
+```
+
+**Manual workflow:**
 
 1. Put the file in the matching category folder (use `unclassified/` if unsure) and keep original files untouched.
 2. Normalize the filename and record source/license status in [sources/external-models.md](sources/external-models.md) — write `Unknown` instead of guessing.

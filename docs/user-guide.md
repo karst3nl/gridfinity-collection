@@ -15,7 +15,7 @@ The Gridfinity Collection Database is a mobile-first web app for browsing the Gr
 
 ## Dashboard
 
-- Shows collection statistics computed live from `public/data/catalog.json`: total models (94), bins (62), baseplates (31), inserts (0), accessories (1) and number of file formats (2: STL, STEP).
+- Shows collection statistics computed live from `public/data/catalog.json`: total models, counts by type (bins, baseplates, inserts, accessories) and number of file formats.
 - **Global search** searches names, IDs, descriptions, categories, tags and formats; submitting jumps to the filtered model library.
 - **Quick access by type** links to Bins, Baseplates, Inserts and Accessories.
 - **Popular categories** shows model counts per catalog category (Standard, Modular, Specialized, Custom, Other).
@@ -44,7 +44,7 @@ Additional behavior:
 - **Reset all filters** restores the full library.
 - On smartphones/tablets the filter panel opens as a bottom sheet; use **Show N results** to close it.
 - Sorting options: Catalog ID ascending/descending, Name A–Z/Z–A, Largest grid first, Tallest first.
-- Filters can validly return 0 results (e.g. Inserts, Custom/External origin); an explanatory empty state with reset button is shown. All 94 current models have generated isometric previews, so the preview filter returns all 94.
+- Filters can validly return 0 results (e.g. empty categories or origins); an explanatory empty state with reset button is shown. Models with generated previews are returned by the preview filter (all STL/STEP models normally have one).
 
 ## Model detail page
 
@@ -80,8 +80,8 @@ Click any card to open its detail view:
 
 ## Data notes / limitations
 
-- 94 model files are cataloged: 62 bins, 31 baseplates (2 standard + 29 modular pieces), 1 accessory, 0 inserts.
-- The original archive contained no preview images; the 94 web preview images are isometric renders generated from the real STL/STEP geometry. Assembly maps exist only for the three modular baseplate projects and are shown separately as project resources.
+- Model files are cataloged by type: bins, baseplates, inserts and accessories; current counts are computed live on the dashboard and listed in the root `README.md`.
+- The original archive contained no preview images; the web preview images are isometric renders generated from the real STL/STEP geometry. Assembly maps exist only for the three modular baseplate projects and are shown separately as project resources.
 - All source/author/license fields are `Unknown`; do not assume reuse rights.
 - Some dimensions/height units are documented as `Unknown` (e.g. pen holder, 4-jaw chuck holder, round trays); measured values are provided where available.
 - Public browsing is read-only. Maintainers can add new models via the **Add Model** page (`#/import`) with a GitHub personal access token; existing models cannot be edited or deleted in the app.

@@ -12,7 +12,11 @@
     "test:e2e": "node tests/e2e.mjs",
     "validate:catalog": "python3 scripts/validate_webapp_catalog.py",
     "check:catalog": "python3 scripts/generate_catalog.py --check",
-    "generate:previews": "node scripts/generate_previews.mjs"
+    "generate:previews": "node scripts/generate_previews.mjs",
+    "import:scan": "node scripts/import_models.mjs scan",
+    "import:apply": "node scripts/import_models.mjs apply",
+    "import:abort": "node scripts/import_models.mjs abort",
+    "import:commit": "node scripts/import_models.mjs commit"
   },
   "dependencies": {
     "react": "^19.2.0",

@@ -11,6 +11,9 @@ __pycache__/
 temp/
 .system-metadata/
 
+inbox/*
+!inbox/README.md
+
 node_modules/
 dist/
 coverage/

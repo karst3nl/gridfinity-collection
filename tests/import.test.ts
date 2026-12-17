@@ -32,6 +32,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = validateCatalog(
   JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "catalog.json"), "utf8")),
 ).catalog;
+const nextFreeBinId = () => nextModelId("bin", catalog.models.map((model) => model.id));
 
 function makeBoxStl(width: number, depth: number, height: number): ArrayBuffer {
   const triangles: number[][] = [];
@@ -227,28 +228,36 @@ describe("standardized names, paths and validation", () => {
 
   it("assigns the next stable ID per type", () => {
     const ids = catalog.models.map((model) => model.id);
-    expect(nextModelId("bin", ids)).toBe("GF-BIN-0063");
-    expect(nextModelId("baseplate", ids)).toBe("GF-BASE-0032");
-    expect(nextModelId("accessory", ids)).toBe("GF-ACC-0002");
-    expect(nextModelId("insert", ids)).toBe("GF-INS-0001");
+    const nextIdForPrefix = (prefix: string) => {
+      const numbers = ids
+        .filter((id) => id.startsWith(`${prefix}-`))
+        .map((id) => Number(id.slice(prefix.length + 1)));
+      const next = numbers.length > 0 ? Math.max(...numbers) + 1 : 1;
+      return `${prefix}-${String(next).padStart(4, "0")}`;
+    };
+    expect(nextModelId("bin", ids)).toBe(nextIdForPrefix("GF-BIN"));
+    expect(nextModelId("baseplate", ids)).toBe(nextIdForPrefix("GF-BASE"));
+    expect(nextModelId("accessory", ids)).toBe(nextIdForPrefix("GF-ACC"));
+    expect(nextModelId("insert", ids)).toBe(nextIdForPrefix("GF-INS"));
   });
 
   it("validates duplicate hashes, existing paths and metadata", () => {
     const draft = makeDraft();
+    const id = nextFreeBinId();
     const validation = validateDraft({
       draft,
-      id: "GF-BIN-0063",
+      id,
       catalog,
       existingPaths: new Set(["bins/custom/gf_bin_2x3_6u_custom-test-box.stl"]),
     });
     expect(validation.errors).toContain("Target path already exists in the repository: bins/custom/gf_bin_2x3_6u_custom-test-box.stl");
 
     const duplicate = makeDraft({ sha256: catalog.models[0].sha256! });
-    const dupValidation = validateDraft({ draft: duplicate, id: "GF-BIN-0063", catalog, existingPaths: new Set() });
+    const dupValidation = validateDraft({ draft: duplicate, id, catalog, existingPaths: new Set() });
     expect(dupValidation.errors.join(" ")).toContain("Exact duplicate of existing model GF-BIN-0001");
 
     const badUrl = makeDraft({ metadata: { ...draft.metadata, url: "ftp://example.com/file" } });
-    const urlValidation = validateDraft({ draft: badUrl, id: "GF-BIN-0063", catalog, existingPaths: new Set() });
+    const urlValidation = validateDraft({ draft: badUrl, id, catalog, existingPaths: new Set() });
     expect(urlValidation.errors.join(" ")).toContain("Original URL must start with http:// or https://");
   });
 
@@ -257,20 +266,22 @@ describe("standardized names, paths and validation", () => {
     const buffer = await draft.file.arrayBuffer();
     draft.sizeBytes = buffer.byteLength;
     draft.sha256 = await sha256Hex(buffer);
+    const expectedId = nextFreeBinId();
+    const expectedPreview = `assets/images/previews/${expectedId}.png`;
     const plan = prepareCommitPlan([draft], catalog, new Set());
     expect(plan.errors).toEqual([]);
     expect(plan.entries).toHaveLength(1);
-    expect(plan.entries[0].id).toBe("GF-BIN-0063");
+    expect(plan.entries[0].id).toBe(expectedId);
     expect(plan.entries[0].files.stl).toBe("bins/custom/gf_bin_2x3_6u_custom-test-box.stl");
-    expect(plan.entries[0].preview).toBe("assets/images/previews/GF-BIN-0063.png");
+    expect(plan.entries[0].preview).toBe(expectedPreview);
     expect(plan.entries[0].sizeBytes).toBe(buffer.byteLength);
     expect(plan.entries[0].sha256).toBe(draft.sha256);
     expect(plan.entries[0].tags).toContain("custom");
     expect(plan.modelUploads).toHaveLength(1);
-    expect(plan.previewUploads).toEqual([{ path: "assets/images/previews/GF-BIN-0063.png", bytes: draft.previewBytes }]);
+    expect(plan.previewUploads).toEqual([{ path: expectedPreview, bytes: draft.previewBytes }]);
     const parsed: Catalog = JSON.parse(plan.catalogJson);
-    expect(parsed.models).toHaveLength(95);
-    expect(parsed.models[parsed.models.length - 1].id).toBe("GF-BIN-0063");
+    expect(parsed.models).toHaveLength(catalog.models.length + 1);
+    expect(parsed.models[parsed.models.length - 1].id).toBe(expectedId);
 
     const duplicatePlan = prepareCommitPlan([draft, { ...draft, clientId: "test-2" }], catalog, new Set());
     expect(duplicatePlan.errors.join(" ")).toContain("same SHA-256");
@@ -282,7 +293,7 @@ describe("standardized names, paths and validation", () => {
     const bytes = new Uint8Array([0, 1, 2, 250, 255]);
     expect(Array.from(base64ToBytes(bytesToBase64(bytes)))).toEqual(Array.from(bytes));
     const huge = makeDraft({ sizeBytes: 96 * 1024 * 1024 });
-    const validation = validateDraft({ draft: huge, id: "GF-BIN-0063", catalog, existingPaths: new Set() });
+    const validation = validateDraft({ draft: huge, id: nextFreeBinId(), catalog, existingPaths: new Set() });
     expect(validation.errors.join(" ")).toContain("File exceeds 95 MB");
   });
 });

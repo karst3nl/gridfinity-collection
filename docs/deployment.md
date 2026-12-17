@@ -88,7 +88,7 @@ npm run preview
 npm run test:e2e
 ```
 
-`npm run test:e2e` starts a local HTTP server that serves `dist/` only below `/gridfinity-collection/` (mimicking GitHub Pages), verifies all 94 model files were copied with correct SHA-256, and tests dashboard, search/filters, detail pages, downloads, favorites persistence, dark mode, mobile layout, PWA manifest/service worker and offline behavior with Playwright. It requires a Chromium executable (`PLAYWRIGHT_CHROMIUM_EXECUTABLE` or a cached Playwright Chromium).
+`npm run test:e2e` starts a local HTTP server that serves `dist/` only below `/gridfinity-collection/` (mimicking GitHub Pages), verifies all model files were copied with correct SHA-256, and tests dashboard, search/filters, detail pages, downloads, favorites persistence, dark mode, mobile layout, PWA manifest/service worker and offline behavior with Playwright. It requires a Chromium executable (`PLAYWRIGHT_CHROMIUM_EXECUTABLE` or a cached Playwright Chromium).
 
 ## Troubleshooting
 

@@ -83,7 +83,7 @@ Schema version: **1.0.0**
 | `tags` | string[] | yes | Searchable tags (lowercase) |
 | `version` | string \| null | optional | Only when documented (e.g. `v0`, `v1`, `beta`) |
 | `source` | object | yes | `type` (`custom` \| `external` \| `unknown`), `author`, `platform`, `url` (string or null), `license`, `changes`, optional `note`. Unknown values are explicit strings `"Unknown"` or `null`. |
-| `preview` | string \| null | optional | Repository-relative path to a model preview image. All 94 models currently have generated isometric previews at `assets/images/previews/<ID>.png`; `null` allowed if no preview exists (UI fallback placeholder). |
+| `preview` | string \| null | optional | Repository-relative path to a model preview image, normally `assets/images/previews/<ID>.png`; `null` allowed if no preview exists (UI fallback placeholder). |
 | `project` | object \| null | optional | For modular baseplate pieces: `id`, `name`, `assemblyGrid {width, depth}`, `gridUnitMm`, `position`, `pieceType`, `features` |
 | `relatedFiles` | array | optional | Project resources: `{ label, path, format, kind? }`; paths must exist (e.g. `print-guide.txt`, `assembly-map.png`, project README) |
 | `duplicateOf` | string \| null | optional | ID of the canonical model when this entry is a byte-identical duplicate |
@@ -96,16 +96,16 @@ Schema version: **1.0.0**
 ### Rules and conventions
 
 - **Unique IDs:** enforced by validation; existing IDs are stable and sorted by type/category/path when first assigned.
-- **Unique file paths:** each model file appears exactly once in the catalog; all 94 model files in `bins/`, `baseplates/`, `inserts/`, `accessories/`, `unclassified/` must be covered.
+- **Unique file paths:** each model file appears exactly once in the catalog; all model files in `bins/`, `baseplates/`, `inserts/`, `accessories/`, `unclassified/` must be covered.
 - **Relative paths only:** no leading `/`, no `http(s)://`, no `..`. This ensures downloads work under a GitHub Pages subpath.
 - **Optional/missing data:** missing optional fields are treated safely at runtime; malformed records are skipped with warnings rather than crashing the app.
 - **Unknown means Unknown:** do not invent dimensions, origin, license, preview images, or version data. Use `null` / `"Unknown"`.
-- **Preview images:** only reference files that actually exist. The 94 current previews are isometric renders derived from the real STL/STEP geometry, generated with `npm run generate:previews` (`scripts/generate_previews.mjs`), stored in `assets/images/previews/<ID>.png` (640×400 transparent PNG). Do not add external or fabricated preview images; if no preview exists, use `null` and the UI shows a neutral schematic placeholder based on grid dimensions.
+- **Preview images:** only reference files that actually exist. Previews are isometric renders derived from the real STL/STEP geometry, generated with `npm run generate:previews` (`scripts/generate_previews.mjs`), stored in `assets/images/previews/<ID>.png` (640×400 transparent PNG). Do not add external or fabricated preview images; if no preview exists, use `null` and the UI shows a neutral schematic placeholder based on grid dimensions.
 - **Related files:** used for real project assets (currently the three modular baseplate print guides, assembly maps and READMEs). They are copied to `dist/` and exposed on detail pages.
 
 ## Adding a model to the catalog
 
-**Recommended: use the web app's Add Model page (`#/import`).** With a maintainer GitHub token it scans the file, suggests the standardized filename/folder/ID, validates duplicates and existing paths, generates the isometric preview in the browser, updates `public/data/catalog.json` and commits/pushes everything atomically via the GitHub API. The manual workflow below remains available for local/offline changes or other formats:
+**Recommended: use the agent-assisted local workflow** — copy new files into `inbox/` (or a category folder) and ask your agent to import them using the repository skill [`.opencode/skills/model-import/SKILL.md`](../.opencode/skills/model-import/SKILL.md), which drives `scripts/import_models.mjs scan|apply|commit|abort` (scan, normalize filename, verify metadata with you, render preview, update catalog/docs/README, then commit/push after explicit approval). Alternatively the web app's **Add Model** page (`#/import`) scans the file, suggests filename/folder/ID, validates duplicates, renders the preview in the browser and commits/pushes via the GitHub API with a maintainer token. The manual workflow below remains available for local/offline changes or other formats:
 
 1. Add the model file(s) following the repository naming/structure rules (see root `README.md` and `docs/gridfinity-standards.md`).
 2. Add a new model entry to `public/data/catalog.json`:
