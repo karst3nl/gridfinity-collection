@@ -17,7 +17,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 41.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -45,7 +45,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0001.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -68,7 +68,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 41.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -96,7 +96,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0002.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -119,7 +119,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 41.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -148,7 +148,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0003.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -171,7 +171,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 41.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -199,7 +199,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0004.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -222,7 +222,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -250,7 +250,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0005.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -273,7 +273,7 @@
       "dimensions": {
         "widthMm": 42.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -302,7 +302,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0006.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -325,7 +325,7 @@
       "dimensions": {
         "widthMm": 42.5,
         "depthMm": 251.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -354,7 +354,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0007.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -377,7 +377,7 @@
       "dimensions": {
         "widthMm": 42.5,
         "depthMm": 293.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -406,7 +406,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0008.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -429,7 +429,7 @@
       "dimensions": {
         "widthMm": 42.5,
         "depthMm": 335.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -458,7 +458,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0009.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -481,7 +481,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -509,7 +509,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0010.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -532,7 +532,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -560,7 +560,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0011.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -583,7 +583,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -611,7 +611,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0012.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -634,7 +634,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 83.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -663,7 +663,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0013.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -686,7 +686,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -714,7 +714,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0014.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -737,7 +737,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -765,7 +765,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0015.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -788,7 +788,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -816,7 +816,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0016.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -839,7 +839,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 125.75,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -868,7 +868,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0017.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -893,7 +893,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 125.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -922,7 +922,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0018.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -945,7 +945,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -973,7 +973,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0019.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -996,7 +996,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1024,7 +1024,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0020.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1047,7 +1047,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 125.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1076,7 +1076,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0021.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1099,7 +1099,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 167.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1127,7 +1127,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0022.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1150,7 +1150,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 167.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1178,7 +1178,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0023.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1201,7 +1201,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 167.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1230,7 +1230,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0024.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1253,7 +1253,7 @@
       "dimensions": {
         "widthMm": 167.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1281,7 +1281,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0025.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1304,7 +1304,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 167.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1333,7 +1333,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0026.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1356,7 +1356,7 @@
       "dimensions": {
         "widthMm": 167.5,
         "depthMm": 167.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1385,7 +1385,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0027.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1408,7 +1408,7 @@
       "dimensions": {
         "widthMm": 167.5,
         "depthMm": 167.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1436,7 +1436,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0028.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1459,7 +1459,7 @@
       "dimensions": {
         "widthMm": 167.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1487,7 +1487,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0029.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1510,7 +1510,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1538,7 +1538,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0030.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1561,7 +1561,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1589,7 +1589,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0031.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1612,7 +1612,7 @@
       "dimensions": {
         "widthMm": 209.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1640,7 +1640,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0032.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1663,7 +1663,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 209.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1692,7 +1692,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0033.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1715,7 +1715,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 209.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1744,7 +1744,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0034.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1767,7 +1767,7 @@
       "dimensions": {
         "widthMm": 209.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1795,7 +1795,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0035.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1818,7 +1818,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 251.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1846,7 +1846,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0036.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1869,7 +1869,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 83.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -1897,7 +1897,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0037.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1920,7 +1920,7 @@
       "dimensions": {
         "widthMm": 83.5,
         "depthMm": 251.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -1949,7 +1949,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0038.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -1972,7 +1972,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 125.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -2000,7 +2000,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0039.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2023,7 +2023,7 @@
       "dimensions": {
         "widthMm": 125.5,
         "depthMm": 251.75,
-        "heightMm": 56.0,
+        "heightMm": 56,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -2052,7 +2052,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0040.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2075,7 +2075,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 167.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -2103,7 +2103,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0041.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2126,7 +2126,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -2155,7 +2155,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0042.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2178,7 +2178,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 209.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -2206,7 +2206,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0043.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2229,7 +2229,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 251.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -2258,7 +2258,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0044.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2281,7 +2281,7 @@
       "dimensions": {
         "widthMm": 251.5,
         "depthMm": 251.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -2309,7 +2309,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0045.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2361,7 +2361,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0046.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2413,7 +2413,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0047.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2465,7 +2465,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0048.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2517,7 +2517,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0049.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2569,7 +2569,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0050.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2623,7 +2623,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0051.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2677,7 +2677,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0052.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2729,7 +2729,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0053.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2754,7 +2754,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 83.75,
-        "heightMm": 35.0,
+        "heightMm": 35,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -2785,7 +2785,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0054.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2810,7 +2810,7 @@
       "dimensions": {
         "widthMm": 41.5,
         "depthMm": 125.75,
-        "heightMm": 35.0,
+        "heightMm": 35,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -2841,7 +2841,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0055.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2866,7 +2866,7 @@
       "dimensions": {
         "widthMm": 146.5,
         "depthMm": 146.5,
-        "heightMm": 20.0,
+        "heightMm": 20,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -2895,7 +2895,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0056.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2949,7 +2949,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0057.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -2974,7 +2974,7 @@
       "dimensions": {
         "widthMm": 209.5,
         "depthMm": 209.5,
-        "heightMm": 20.0,
+        "heightMm": 20,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -3003,7 +3003,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0058.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3028,7 +3028,7 @@
       "dimensions": {
         "widthMm": 209.5,
         "depthMm": 251.5,
-        "heightMm": 24.0,
+        "heightMm": 24,
         "method": "STL mesh bounding box (measured)",
         "source": "stl_mesh"
       },
@@ -3057,7 +3057,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0059.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3111,7 +3111,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0060.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3136,7 +3136,7 @@
       "dimensions": {
         "widthMm": 293.5,
         "depthMm": 293.5,
-        "heightMm": 42.0,
+        "heightMm": 42,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -3166,7 +3166,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0061.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3191,7 +3191,7 @@
       "dimensions": {
         "widthMm": 85.4,
         "depthMm": 85.4,
-        "heightMm": 107.0,
+        "heightMm": 107,
         "method": "Approximate STEP point extent",
         "source": "step_points"
       },
@@ -3221,7 +3221,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BIN-0062.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3272,7 +3272,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0001.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3323,7 +3323,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0002.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
@@ -3345,8 +3345,8 @@
       },
       "dimensions": {
         "widthMm": 176.5,
-        "depthMm": 127.0,
-        "heightMm": 5.0,
+        "depthMm": 127,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3378,7 +3378,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0003.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3430,8 +3430,8 @@
       },
       "dimensions": {
         "widthMm": 176.5,
-        "depthMm": 148.0,
-        "heightMm": 5.0,
+        "depthMm": 148,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3463,7 +3463,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0004.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3514,9 +3514,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
-        "depthMm": 127.0,
-        "heightMm": 5.0,
+        "widthMm": 168,
+        "depthMm": 127,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3548,7 +3548,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0005.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3599,9 +3599,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
-        "depthMm": 148.0,
-        "heightMm": 5.0,
+        "widthMm": 168,
+        "depthMm": 148,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3633,7 +3633,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0006.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3685,8 +3685,8 @@
       },
       "dimensions": {
         "widthMm": 155.5,
-        "depthMm": 127.0,
-        "heightMm": 5.0,
+        "depthMm": 127,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3718,7 +3718,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0007.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3770,8 +3770,8 @@
       },
       "dimensions": {
         "widthMm": 155.5,
-        "depthMm": 148.0,
-        "heightMm": 5.0,
+        "depthMm": 148,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3803,7 +3803,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0008.png",
       "project": {
         "id": "amazon-metal-cabinets",
         "name": "Amazon Metal Cabinets",
@@ -3856,7 +3856,7 @@
       "dimensions": {
         "widthMm": 175.5,
         "depthMm": 126.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3888,7 +3888,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0009.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -3940,8 +3940,8 @@
       },
       "dimensions": {
         "widthMm": 175.5,
-        "depthMm": 126.0,
-        "heightMm": 5.0,
+        "depthMm": 126,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -3973,7 +3973,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0010.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4026,7 +4026,7 @@
       "dimensions": {
         "widthMm": 175.5,
         "depthMm": 147.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4058,7 +4058,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0011.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4109,9 +4109,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
+        "widthMm": 168,
         "depthMm": 126.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4143,7 +4143,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0012.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4194,9 +4194,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
-        "depthMm": 126.0,
-        "heightMm": 5.0,
+        "widthMm": 168,
+        "depthMm": 126,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4228,7 +4228,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0013.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4279,9 +4279,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
+        "widthMm": 168,
         "depthMm": 147.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4313,7 +4313,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0014.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4364,9 +4364,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
+        "widthMm": 126,
         "depthMm": 126.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4399,7 +4399,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0015.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4451,9 +4451,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
-        "depthMm": 126.0,
-        "heightMm": 5.0,
+        "widthMm": 126,
+        "depthMm": 126,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4486,7 +4486,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0016.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4538,9 +4538,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
+        "widthMm": 126,
         "depthMm": 147.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4573,7 +4573,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0017.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4625,9 +4625,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
+        "widthMm": 126,
         "depthMm": 126.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4660,7 +4660,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0018.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4712,9 +4712,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
-        "depthMm": 126.0,
-        "heightMm": 5.0,
+        "widthMm": 126,
+        "depthMm": 126,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4747,7 +4747,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0019.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4799,9 +4799,9 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 126.0,
+        "widthMm": 126,
         "depthMm": 147.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4834,7 +4834,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0020.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4888,7 +4888,7 @@
       "dimensions": {
         "widthMm": 154.5,
         "depthMm": 126.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -4920,7 +4920,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0021.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -4972,8 +4972,8 @@
       },
       "dimensions": {
         "widthMm": 154.5,
-        "depthMm": 126.0,
-        "heightMm": 5.0,
+        "depthMm": 126,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -5005,7 +5005,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0022.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -5058,7 +5058,7 @@
       "dimensions": {
         "widthMm": 154.5,
         "depthMm": 147.5,
-        "heightMm": 5.0,
+        "heightMm": 5,
         "method": "Print guide documented piece size",
         "source": "print_guide"
       },
@@ -5090,7 +5090,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0023.png",
       "project": {
         "id": "boxo-14xl-links",
         "name": "Boxo 14XL Links",
@@ -5174,7 +5174,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0024.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5261,7 +5261,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0025.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5315,7 +5315,7 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 210.0,
+        "widthMm": 210,
         "depthMm": 218.5,
         "heightMm": 4.65,
         "method": "STL mesh bounding box (measured)",
@@ -5348,7 +5348,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0026.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5401,7 +5401,7 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 210.0,
+        "widthMm": 210,
         "depthMm": 176.5,
         "heightMm": 4.65,
         "method": "STL mesh bounding box (measured)",
@@ -5434,7 +5434,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0027.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5487,7 +5487,7 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
+        "widthMm": 168,
         "depthMm": 218.5,
         "heightMm": 4.65,
         "method": "STL mesh bounding box (measured)",
@@ -5520,7 +5520,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0028.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5573,7 +5573,7 @@
         "height": null
       },
       "dimensions": {
-        "widthMm": 168.0,
+        "widthMm": 168,
         "depthMm": 176.5,
         "heightMm": 4.65,
         "method": "STL mesh bounding box (measured)",
@@ -5606,7 +5606,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0029.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5692,7 +5692,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0030.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5779,7 +5779,7 @@
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization.",
         "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-BASE-0031.png",
       "project": {
         "id": "boxo-745mm",
         "name": "Boxo 745 mm",
@@ -5863,7 +5863,7 @@
         "license": "Unknown",
         "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
       },
-      "preview": null,
+      "preview": "assets/images/previews/GF-ACC-0001.png",
       "project": null,
       "relatedFiles": [],
       "duplicateOf": null,
