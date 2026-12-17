@@ -66,7 +66,7 @@ A curated, clearly organized collection of Gridfinity models: standard and custo
 - Folders are grouped by model type at the top level and by subcategory on the second level; modular baseplate projects each have their own folder containing pieces, the original print guide, the assembly map, and a README mapping the normalized filenames back to the guide.
 - Empty structural folders contain a `.gitkeep` placeholder so the structure is preserved in Git.
 - `assets/images/` is intended for future preview images; the three original assembly maps stay with their baseplate projects.
-- The object `.DS_Store` files from the original archive are kept on disk but excluded from Git by `.gitignore`.
+- The original `.DS_Store` system metadata files are preserved in the hidden, git-ignored `.system-metadata/` folder on disk (mirroring their original paths); they are not part of the repository content. The leftover empty source directories were removed from the repository root.
 - `AGENT_INSTRUCTIONS.md` is retained unchanged from the archive as the organizational brief.
 
 ## Model Categories

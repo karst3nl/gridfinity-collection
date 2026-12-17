@@ -12,11 +12,11 @@ Final report for the organization of the Gridfinity archive into a structured, d
 - 1 instruction document (`AGENT_INSTRUCTIONS.md`)
 - 3 macOS metadata files (`.DS_Store`)
 
-Excluding the three `.DS_Store` system files, 101 original files were imported; `AGENT_INSTRUCTIONS.md` remains unchanged at the repository root, while the 100 archive data files (94 models + 3 guides + 3 maps) were moved/renamed. The three `.DS_Store` files were not deleted and remain at their original paths, excluded from Git via `.gitignore`.
+Excluding the three `.DS_Store` system files, 101 original files were imported; `AGENT_INSTRUCTIONS.md` remains unchanged at the repository root, while the 100 archive data files (94 models + 3 guides + 3 maps) were moved/renamed. The three `.DS_Store` files were not deleted; during final root cleanup they were moved to the hidden `.system-metadata/` folder (mirroring their original paths) and are excluded from Git via `.gitignore`.
 
 ## 2. Organized models
 
-**94 model files** were organized (**91 unique geometries by SHA-256**, due to 3 exact duplicate copies kept intentionally in the `boxo-14xl-links` modular baseplate set). No model geometry was changed; every original file was verified byte-identical after organization (101/101 non-`.DS_Store` files matched their original hashes, and the 3 `.DS_Store` files were confirmed untouched).
+**94 model files** were organized (**91 unique geometries by SHA-256**, due to 3 exact duplicate copies kept intentionally in the `boxo-14xl-links` modular baseplate set). No model geometry was changed; every original file was verified byte-identical after organization (101/101 non-`.DS_Store` files matched their original hashes, and the 3 `.DS_Store` files were confirmed untouched after being moved to `.system-metadata/`).
 
 ## 3. Files per category
 
@@ -51,7 +51,7 @@ Breakdown of the 29 modular baseplate files: `amazon-metal-cabinets-11.5x6.5` = 
 
 ## 5. Unclassified files
 
-**0 model files** are unclassified. Every original model file could be assigned to a category based on filename, embedded STEP product metadata, measured geometry, or the original modular-baseplate print guides. Properties that could not be verified (grid size, height unit, author, license) are marked `Unknown` in `docs/inventory.md` and `sources/external-models.md`. The three `.DS_Store` files are system metadata, not models, and are excluded from Git.
+**0 model files** are unclassified. Every original model file could be assigned to a category based on filename, embedded STEP product metadata, measured geometry, or the original modular-baseplate print guides. Properties that could not be verified (grid size, height unit, author, license) are marked `Unknown` in `docs/inventory.md` and `sources/external-models.md`. The three `.DS_Store` files are system metadata, not models; they are preserved in hidden `.system-metadata/` on disk and excluded from Git.
 
 ## 6. File formats detected
 
@@ -64,7 +64,7 @@ Original archive formats:
 | PNG | 3 | Assembly maps only |
 | TXT | 3 | Print guides only |
 | Markdown | 1 | `AGENT_INSTRUCTIONS.md` |
-| Apple `.DS_Store` | 3 | System metadata, ignored by Git |
+| Apple `.DS_Store` | 3 | System metadata, preserved in hidden `.system-metadata/`, ignored by Git |
 
 Not present in the original archive: 3MF, F3D, FCStd, SCAD, OBJ, AMF, PDF, JPG, WEBP, ZIP (no archives to extract), or license files.
 
@@ -74,7 +74,7 @@ Newly created repository formats: Markdown documentation (13 new `.md` files plu
 
 - `README.md` – main English entry page with structure, categories, auto-generated model overview, sources, CAD files, printing, contributions, license.
 - `LICENSE` – explicit notice that no repository-wide license is granted; model licenses remain `Unknown`.
-- `.gitignore` – ignores `.DS_Store`, `Thumbs.db`, `*.tmp`, `*.bak`, `*.log`, `__pycache__/`, `*.pyc`, `.cache/`, `temp/`.
+- `.gitignore` – ignores `.DS_Store`, `Thumbs.db`, `*.tmp`, `*.bak`, `*.log`, `__pycache__/`, `*.pyc`, `.cache/`, `temp/`, `.system-metadata/`.
 - `docs/inventory.md` – complete inventory of all 104 original files, sizes, formats, grid/height tokens, measured dimensions, original → new paths, CAD role, origin/license status, duplicate notes.
 - `docs/duplicates.md` – SHA-256 and geometry duplicate analysis.
 - `docs/gridfinity-standards.md` – verified observed grid/height dimensions and repository naming convention.
@@ -96,12 +96,12 @@ Newly created repository formats: Markdown documentation (13 new `.md` files plu
 - Local repository configuration was set (local only, no global Git configuration changed):
   - `user.name = karst3nl`
   - `user.email = karst3nl@users.noreply.github.com`
-- **No remote** was configured or modified. **No GitHub repository was created and nothing was pushed.**
+- With explicit user push approval, a new **private** GitHub repository `karst3nl/gridfinity-collection` was created and added as remote `origin` (`https://github.com/karst3nl/gridfinity-collection.git`); branch `main` was pushed with upstream tracking. No existing remote configuration was overwritten, and no public repository was created.
 - Git LFS was not used: it is not installed in the environment, and not required for the current sizes (largest file 15,943,662 bytes < 100 MB GitHub limit; repository 93.0 MiB).
 - Commits created (logical history; original archive imported first):
   - `8637430` `chore: import original Gridfinity archive`
   - `8254850` `docs: add archive inventory and duplicate analysis`
-  - subsequent commits: model reorganization/renaming, documentation/sources/license, catalog script/README, final report.
+  - subsequent commits: model reorganization/renaming, documentation/sources/license, catalog script/README, final report, root cleanup and system-metadata archive.
 
 ## 9. Problems and open questions
 
@@ -130,7 +130,8 @@ Newly created repository formats: Markdown documentation (13 new `.md` files plu
 
 ## Quality control summary
 
-- Original files preserved: **104/104** (100 moved/renamed files verified byte-identical; `AGENT_INSTRUCTIONS.md` unchanged; 3 `.DS_Store` untouched on disk).
+- Original files preserved: **104/104** (100 moved/renamed files verified byte-identical; `AGENT_INSTRUCTIONS.md` unchanged; 3 `.DS_Store` preserved byte-identical in hidden `.system-metadata/`).
+- Main folder cleanup: leftover original source directories removed from the repository root; only the documented repository structure remains visible; all original files are preserved (system metadata in hidden `.system-metadata/`, ignored by Git).
 - Model categorization: **94/94** model files categorized; **0** unclassified.
 - Filenames: all 94 model files follow the lowercase `gf_*` convention; naming check found 0 violations.
 - Duplicates: 3 exact pairs documented, none deleted; all other hashes unique.

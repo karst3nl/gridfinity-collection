@@ -9,7 +9,7 @@ This inventory documents the complete original archive before any file was moved
   - 3 print guides (`print-guide.txt`)
   - 3 assembly maps (`assembly-map.png`)
   - 1 instruction document (`AGENT_INSTRUCTIONS.md`)
-  - 3 macOS metadata files (`.DS_Store`) – retained on disk, excluded from Git via `.gitignore`
+  - 3 macOS metadata files (`.DS_Store`) – preserved in hidden `.system-metadata/` (mirroring original paths), excluded from Git via `.gitignore`
 - Original total size: **93.0 MiB** (largest single file: `bins/6h-no-label/gf_7x7x6-schraubenorganizer.step`, 15,943,662 bytes)
 - No ZIP archives, license files, native CAD project files (`.f3d`, `.FCStd`, `.scad`), 3MF, OBJ, AMF, PDF or preview JPG/WEBP/PNG files (other than the 3 assembly maps) were found.
 
@@ -166,9 +166,9 @@ No author, platform, original model URL or license information was present in th
 | `amazon-metallschränke/assembly-map.png` | `baseplates/modular/amazon-metal-cabinets-11.5x6.5/assembly-map.png` | PNG | 30902 | Baseplate assembly map (PNG, 1032 x 676 px) showing piece positions A1–C2. |
 | `boxo-14xl-links/assembly-map.png` | `baseplates/modular/boxo-14xl-links-17.5x9.5/assembly-map.png` | PNG | 48591 | Baseplate assembly map (PNG, 1109 x 697 px) showing piece positions A1–E3. |
 | `boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/assembly-map.png` | `baseplates/modular/boxo-745mm-17x9/assembly-map.png` | PNG | 34335 | Baseplate assembly map (PNG, 1098 x 678 px) showing piece positions A1–D2. |
-| `amazon-metallschränke/.DS_Store` | `amazon-metallschränke/.DS_Store` | DS_STORE | 6148 | macOS metadata; not moved, not deleted, ignored by Git (`.gitignore`). |
-| `bins/.DS_Store` | `bins/.DS_Store` | DS_STORE | 10244 | macOS metadata; not moved, not deleted, ignored by Git (`.gitignore`). |
-| `boxo-14xl-links/.DS_Store` | `boxo-14xl-links/.DS_Store` | DS_STORE | 6148 | macOS metadata; not moved, not deleted, ignored by Git (`.gitignore`). |
+| `amazon-metallschränke/.DS_Store` | `.system-metadata/amazon-metallschränke/.DS_Store` | DS_STORE | 6148 | macOS metadata; moved without deletion to hidden `.system-metadata/` archive, ignored by Git (`.gitignore`). |
+| `bins/.DS_Store` | `.system-metadata/bins/.DS_Store` | DS_STORE | 10244 | macOS metadata; moved without deletion to hidden `.system-metadata/` archive, ignored by Git (`.gitignore`). |
+| `boxo-14xl-links/.DS_Store` | `.system-metadata/boxo-14xl-links/.DS_Store` | DS_STORE | 6148 | macOS metadata; moved without deletion to hidden `.system-metadata/` archive, ignored by Git (`.gitignore`). |
 
 ## Notes on counts
 
@@ -179,4 +179,4 @@ No author, platform, original model URL or license information was present in th
 
 ## Destination mapping completeness
 
-All 100 non-system archive files (94 models + 3 guides + 3 maps) have a unique new path; no destination existed beforehand. `.DS_Store` files remain at their original paths, ignored by Git.
+All 100 non-system archive files (94 models + 3 guides + 3 maps) have a unique new path; no destination existed beforehand. The 3 `.DS_Store` files were preserved without deletion in hidden `.system-metadata/` at paths mirroring their original locations, excluded from Git via `.gitignore`; the leftover empty source directories were removed from the repository root during final cleanup.
