@@ -84,4 +84,16 @@ Click any card to open its detail view:
 - The original archive contained no preview images; the 94 web preview images are isometric renders generated from the real STL/STEP geometry. Assembly maps exist only for the three modular baseplate projects and are shown separately as project resources.
 - All source/author/license fields are `Unknown`; do not assume reuse rights.
 - Some dimensions/height units are documented as `Unknown` (e.g. pen holder, 4-jaw chuck holder, round trays); measured values are provided where available.
-- The app is read-only: there is no login, upload, editing or cloud sync.
+- Public browsing is read-only. Maintainers can add new models via the **Add Model** page (`#/import`) with a GitHub personal access token; existing models cannot be edited or deleted in the app.
+- Insert models are absent (0 entries).
+
+## Adding new models (maintainers)
+
+Open **Add Model** in the sidebar/drawer (or dashboard quick link):
+
+1. **GitHub connection:** enter a fine-grained personal access token for this repository with **Contents: Read and write** and click **Test connection**. Owner/repo/branch are pre-filled from the GitHub Pages URL. The token is sent only to `api.github.com`; it is kept in sessionStorage by default and only saved in LocalStorage if you tick “Remember token” (clear it with **Clear token**).
+2. **Select files:** drop or choose one or more STL/STEP/CAD files (max 95 MB each).
+   - STL files are parsed locally for exact bounding-box dimensions; STEP files are scanned for approximate point extents and product names. Other supported formats get manual metadata.
+3. **Review drafts:** each file gets a suggested standardized filename (`gf_<type>_<width>x<depth>_<height>u_<description>[_v<version>].<ext>`), target folder, next stable catalog ID, tags and a browser-rendered isometric preview. Edit name, type, category, project folder (modular baseplates), description, grid, version, tags, source/license and notes as needed.
+   - Duplicate SHA-256 hashes, existing target paths, invalid grid input, invalid URLs or missing fields are shown in red and block the commit. Remove unwanted drafts with the trash button.
+4. **Commit & push:** review the commit message, confirm the checkbox, and click **Commit & Push to GitHub**. The app fetches the latest branch state, validates again, uploads model file(s), preview PNG(s) and updated `public/data/catalog.json` as one atomic commit and updates the branch without force-push. The UI shows progress and the new commit link; the GitHub Pages workflow then rebuilds the site (wait for it, then reload the app).

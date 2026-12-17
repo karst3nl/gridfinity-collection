@@ -70,6 +70,7 @@ const MIME = {
   ".stl": "model/stl",
   ".step": "model/step",
   ".stp": "model/step",
+  ".wasm": "application/wasm",
 };
 
 function startPagesServer() {
@@ -181,7 +182,13 @@ async function main() {
   const browser = await chromium.launch({
     executablePath,
     headless: true,
-    args: ["--no-sandbox"],
+    args: [
+      "--no-sandbox",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-webgl",
+      "--ignore-gpu-blocklist",
+    ],
   });
   const pageErrors = [];
   const consoleErrors = [];
@@ -475,7 +482,7 @@ async function main() {
     await mobile.locator(".bottom-nav button").last().tap();
     await mobile.waitForSelector(".drawer");
     const drawerText = await mobile.locator(".drawer__nav").textContent();
-    for (const label of ["Dashboard", "All Models", "Bins", "Baseplates", "Inserts", "Accessories", "Favorites", "About"]) {
+    for (const label of ["Dashboard", "All Models", "Bins", "Baseplates", "Inserts", "Accessories", "Favorites", "Add Model", "About"]) {
       check(drawerText?.includes(label), `mobile menu contains ${label}`);
     }
     await mobile.locator('.drawer__nav a[href="#/models?type=bin"]').tap();
@@ -493,6 +500,277 @@ async function main() {
       await mobile.screenshot({ path: path.join(SCREENSHOT_DIR, "detail-mobile.png"), fullPage: true });
     }
     await mobileContext.close();
+
+    // ------------------------------------------------------------
+    // Add Model / Import page (GitHub API mocked, no real commits)
+    // ------------------------------------------------------------
+    const importContext = await browser.newContext({
+      viewport: { width: 1360, height: 950 },
+      colorScheme: "light",
+      permissions: ["clipboard-read", "clipboard-write"],
+    });
+    const importPage = await importContext.newPage();
+    attachErrorListeners(importPage, "import");
+
+    // Build two new test files with unique content/hashes (no collision with repo files).
+    const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "gf-import-e2e-"));
+    const makeBoxStl = (width, depth, height) => {
+      const x1 = width;
+      const y1 = depth;
+      const z1 = height;
+      const quads = [
+        [[0, 0, 0], [x1, 0, 0], [x1, y1, 0], [0, y1, 0]],
+        [[0, 0, z1], [0, y1, z1], [x1, y1, z1], [x1, 0, z1]],
+        [[0, 0, 0], [0, y1, 0], [0, y1, z1], [0, 0, z1]],
+        [[x1, 0, 0], [x1, 0, z1], [x1, y1, z1], [x1, y1, 0]],
+        [[0, 0, 0], [0, 0, z1], [x1, 0, z1], [x1, 0, 0]],
+        [[0, y1, 0], [x1, y1, 0], [x1, y1, z1], [0, y1, z1]],
+      ];
+      const triangles = [];
+      for (const [a, b, c, d] of quads) {
+        triangles.push([...a, ...b, ...c], [...a, ...c, ...d]);
+      }
+      const buffer = Buffer.alloc(84 + triangles.length * 50);
+      buffer.writeUInt32LE(triangles.length, 80);
+      triangles.forEach((tri, index) => {
+        const base = 84 + index * 50 + 12;
+        for (let i = 0; i < 9; i += 1) buffer.writeFloatLE(tri[i], base + i * 4);
+      });
+      return buffer;
+    };
+    const syntheticStlPath = path.join(tempDir, "Custom Test Box 2x3x6.stl");
+    fs.writeFileSync(syntheticStlPath, makeBoxStl(83.5, 125.5, 42));
+    const originalStepText = fs.readFileSync(
+      path.join(ROOT, "bins", "specialized", "gf_bin_2x1_5u_digital-angle-gauge_v1.step"),
+      "utf8",
+    );
+    const modifiedStepText = originalStepText.replace(
+      "/* description */ (''),",
+      "/* description */ ('E2E import test copy'),",
+    );
+    assert.notEqual(modifiedStepText, originalStepText, "STEP test copy must differ from repository file");
+    const syntheticStepPath = path.join(tempDir, "New Gauge Holder 2x1x5.step");
+    fs.writeFileSync(syntheticStepPath, modifiedStepText);
+
+    // Mock GitHub Git Data API
+    const baseCatalogText = fs.readFileSync(path.join(ROOT, "public", "data", "catalog.json"), "utf8");
+    const baseCatalog = JSON.parse(baseCatalogText);
+    let blobCounter = 0;
+    const mockBlobs = new Map();
+    const mockRequests = { blobs: [], tree: null, commit: null, refPatch: null, authHeaders: [] };
+    const corsHeaders = {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Headers": "Authorization, Content-Type, Accept, X-GitHub-Api-Version",
+      "Access-Control-Allow-Methods": "GET, POST, PATCH, OPTIONS",
+      "Content-Type": "application/json",
+    };
+    const baseTreeEntries = [
+      { path: "public/data/catalog.json", mode: "100644", type: "blob", sha: "catalog-blob-base" },
+    ];
+    const seenTreePaths = new Set(["public/data/catalog.json"]);
+    for (const model of baseCatalog.models) {
+      for (const p of Object.values(model.files)) {
+        if (!seenTreePaths.has(p)) {
+          seenTreePaths.add(p);
+          baseTreeEntries.push({ path: p, mode: "100644", type: "blob", sha: `existing-${seenTreePaths.size}` });
+        }
+      }
+      for (const related of model.relatedFiles ?? []) {
+        if (!seenTreePaths.has(related.path)) {
+          seenTreePaths.add(related.path);
+          baseTreeEntries.push({ path: related.path, mode: "100644", type: "blob", sha: `existing-${seenTreePaths.size}` });
+        }
+      }
+      if (model.preview && !seenTreePaths.has(model.preview)) {
+        seenTreePaths.add(model.preview);
+        baseTreeEntries.push({ path: model.preview, mode: "100644", type: "blob", sha: `existing-${seenTreePaths.size}` });
+      }
+    }
+    await importContext.route(/^https:\/\/api\.github\.com\//, async (route) => {
+      const request = route.request();
+      const method = request.method();
+      if (method === "OPTIONS") {
+        await route.fulfill({ status: 204, headers: corsHeaders, body: "" });
+        return;
+      }
+      const url = new URL(request.url());
+      const apiPath = url.pathname;
+      const auth = request.headers()["authorization"];
+      if (auth) mockRequests.authHeaders.push(auth);
+      const json = (status, body) =>
+        route.fulfill({ status, headers: corsHeaders, body: JSON.stringify(body) });
+      if (method === "GET" && apiPath === "/user") {
+        await json(200, { login: "tester" });
+        return;
+      }
+      if (method === "GET" && apiPath === "/repos/karst3nl/gridfinity-collection") {
+        await json(200, { full_name: "karst3nl/gridfinity-collection", default_branch: "main" });
+        return;
+      }
+      if (method === "GET" && apiPath === "/repos/karst3nl/gridfinity-collection/git/ref/heads/main") {
+        await json(200, { ref: "refs/heads/main", object: { sha: "head-base-sha" } });
+        return;
+      }
+      if (method === "GET" && apiPath === "/repos/karst3nl/gridfinity-collection/git/commits/head-base-sha") {
+        await json(200, { sha: "head-base-sha", tree: { sha: "tree-base-sha" } });
+        return;
+      }
+      if (method === "GET" && apiPath === "/repos/karst3nl/gridfinity-collection/git/trees/tree-base-sha") {
+        await json(200, { sha: "tree-base-sha", tree: baseTreeEntries, truncated: false });
+        return;
+      }
+      if (method === "GET" && apiPath === "/repos/karst3nl/gridfinity-collection/git/blobs/catalog-blob-base") {
+        await json(200, {
+          sha: "catalog-blob-base",
+          encoding: "base64",
+          content: Buffer.from(baseCatalogText, "utf8").toString("base64"),
+        });
+        return;
+      }
+      if (method === "POST" && apiPath === "/repos/karst3nl/gridfinity-collection/git/blobs") {
+        const body = JSON.parse(request.postData() ?? "{}");
+        blobCounter += 1;
+        const sha = `new-blob-${blobCounter}`;
+        mockBlobs.set(sha, Buffer.from(body.content ?? "", "base64"));
+        mockRequests.blobs.push({ sha, encoding: body.encoding, bytes: mockBlobs.get(sha).length });
+        await json(201, { sha });
+        return;
+      }
+      if (method === "POST" && apiPath === "/repos/karst3nl/gridfinity-collection/git/trees") {
+        mockRequests.tree = JSON.parse(request.postData() ?? "{}");
+        await json(201, { sha: "tree-new-sha" });
+        return;
+      }
+      if (method === "POST" && apiPath === "/repos/karst3nl/gridfinity-collection/git/commits") {
+        mockRequests.commit = JSON.parse(request.postData() ?? "{}");
+        await json(201, { sha: "commit-new-sha" });
+        return;
+      }
+      if (method === "PATCH" && apiPath === "/repos/karst3nl/gridfinity-collection/git/refs/heads/main") {
+        mockRequests.refPatch = JSON.parse(request.postData() ?? "{}");
+        await json(200, { ref: "refs/heads/main", object: { sha: mockRequests.refPatch.sha } });
+        return;
+      }
+      await json(404, { message: `Unhandled mock route ${method} ${apiPath}` });
+    });
+
+    await importPage.goto(`${baseUrl}#/import`, { waitUntil: "domcontentloaded" });
+    await importPage.waitForSelector(".import-page");
+    check((await importPage.locator(".import-page h1").textContent())?.includes("Add Models"), "Add Model import page is available");
+    check((await importPage.locator('[data-testid="import-token"]').getAttribute("type")) === "password", "GitHub token input is a password field");
+    check((await importPage.locator('[data-testid="import-owner"]').inputValue()) === "karst3nl", "import page pre-fills repository owner from GitHub Pages origin");
+    check((await importPage.locator('[data-testid="import-repo"]').inputValue()) === "gridfinity-collection", "import page pre-fills repository name");
+    check((await importPage.locator('[data-testid="commit-push-button"]').isDisabled()), "commit button is disabled without files/token/confirmation");
+
+    await importPage
+      .locator('[data-testid="import-file-input"]')
+      .setInputFiles([
+        syntheticStlPath,
+        syntheticStepPath,
+        path.join(ROOT, "accessories", "other", "gf_accessory_baseplate-holder-desk.stl"),
+      ]);
+    await waitFor(async () => (await importPage.locator('[data-testid="draft-card"]').count()) === 3, {
+      timeout: 8000,
+      message: "three scanned draft cards",
+    });
+    const stlCard = importPage.locator('[data-testid="draft-card"][data-file-name="Custom Test Box 2x3x6.stl"]');
+    const stepCard = importPage.locator('[data-testid="draft-card"][data-file-name="New Gauge Holder 2x1x5.step"]');
+    const duplicateCard = importPage.locator('[data-testid="draft-card"][data-file-name="gf_accessory_baseplate-holder-desk.stl"]');
+
+    await waitFor(async () => (await stlCard.locator('[data-testid="draft-path"]').textContent())?.includes("bins/custom/gf_bin_2x3_6u_custom-test-box.stl"), {
+      message: "STL standardized path suggestion",
+    });
+    check((await stlCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0063", "new STL draft gets next stable catalog ID GF-BIN-0063");
+    check((await stlCard.locator('[data-testid="draft-measured"]').textContent())?.includes("83.5 × 125.5 × 42 mm"), "STL scan measures exact bounding box");
+    check((await stlCard.locator('[data-testid="draft-filename"]').textContent())?.trim() === "gf_bin_2x3_6u_custom-test-box.stl", "STL file name is normalized to repository convention");
+
+    await waitFor(async () => (await stepCard.locator('[data-testid="draft-path"]').textContent())?.includes("bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step"), {
+      timeout: 12000,
+      message: "STEP standardized path suggestion",
+    });
+    check((await stepCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0064", "new STEP draft gets next stable catalog ID GF-BIN-0064");
+    check((await stepCard.locator('[data-testid="draft-measured"]').textContent())?.includes("Approximate STEP point extent"), "STEP scan reports approximate point extent");
+    check((await duplicateCard.locator('[data-testid="draft-errors"]').textContent())?.includes("Exact duplicate of existing model GF-ACC-0001"), "duplicate SHA-256 is detected and blocked");
+
+    await waitFor(async () => (await stlCard.locator('[data-testid="draft-preview-image"]').count()) === 1, {
+      timeout: 10000,
+      message: "STL isometric preview rendered in browser",
+    });
+    await waitFor(async () => (await stepCard.locator('[data-testid="draft-preview-image"]').count()) === 1, {
+      timeout: 25000,
+      message: "STEP isometric preview rendered in browser via OpenCascade",
+    });
+    await importPage.waitForFunction(() => {
+      const images = Array.from(document.querySelectorAll('[data-testid="draft-preview-image"]'));
+      return images.length === 3 && images.every((img) => img.complete && img.naturalWidth > 0);
+    }, { timeout: 10000 });
+    check(true, "browser generates real isometric previews for both STL and STEP uploads");
+    if (SCREENSHOT_DIR) {
+      fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
+      await importPage.screenshot({ path: path.join(SCREENSHOT_DIR, "import-desktop.png"), fullPage: true });
+    }
+
+    await duplicateCard.locator('[data-testid="draft-remove"]').click();
+    await waitFor(async () => (await importPage.locator('[data-testid="draft-card"]').count()) === 2, {
+      message: "duplicate draft removed",
+    });
+    check((await importPage.locator('[data-testid="draft-card"]').count()) === 2, "removing duplicate leaves two valid drafts");
+
+    await importPage.locator('[data-testid="import-token"]').fill("fake-test-token");
+    await importPage.locator('[data-testid="test-connection-button"]').click();
+    await waitFor(async () => (await importPage.locator('[data-testid="connection-status"]').textContent())?.includes("Connected"), {
+      message: "connection test succeeds against mocked API",
+    });
+    check(
+      (await importPage.locator('[data-testid="connection-status"]').textContent())?.includes("tester"),
+      "connection test shows authenticated user and repository",
+    );
+    check(mockRequests.authHeaders.some((value) => value === "Bearer fake-test-token"), "API requests use Bearer token authentication");
+    const sessionToken = await importPage.evaluate(() => sessionStorage.getItem("gridfinity.github-token.session.v1"));
+    const localToken = await importPage.evaluate(() => localStorage.getItem("gridfinity.github-token.local.v1"));
+    check(sessionToken === "fake-test-token" && localToken === null, "token is kept in sessionStorage only unless remember is checked");
+
+    const summaryText = await importPage.locator('[data-testid="commit-summary"]').textContent();
+    check(summaryText?.includes("bins/custom/gf_bin_2x3_6u_custom-test-box.stl") && summaryText?.includes("bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step"), "commit summary lists standardized target paths");
+    check(summaryText?.includes("2 model files") && summaryText?.includes("2 previews") && summaryText?.includes("5 blobs"), "commit summary counts files, previews and catalog update");
+
+    await importPage.locator('[data-testid="commit-message"]').fill("feat: add E2E test models");
+    await importPage.locator('label[for="commit-confirm"]').click();
+    await waitFor(async () => !(await importPage.locator('[data-testid="commit-push-button"]').isDisabled()), {
+      message: "commit button enabled after confirmation",
+    });
+    await importPage.locator('[data-testid="commit-push-button"]').click();
+    await importPage.waitForSelector('[data-testid="commit-result"]', { timeout: 15000 });
+    check((await importPage.locator('[data-testid="commit-result"]').textContent())?.includes("Commit pushed successfully"), "commit and push success message is shown");
+    check(mockRequests.blobs.length === 5, "five blobs uploaded (2 models, 2 previews, 1 catalog)");
+    check(mockRequests.tree?.base_tree === "tree-base-sha" && mockRequests.tree?.tree?.length === 5, "new git tree uses base_tree and contains exactly 5 new paths");
+    const treePaths = mockRequests.tree.tree.map((entry) => entry.path).sort();
+    const expectedPaths = [
+      "assets/images/previews/GF-BIN-0063.png",
+      "assets/images/previews/GF-BIN-0064.png",
+      "bins/custom/gf_bin_2x3_6u_custom-test-box.stl",
+      "bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step",
+      "public/data/catalog.json",
+    ].sort();
+    check(JSON.stringify(treePaths) === JSON.stringify(expectedPaths), "git tree contains model files, previews and catalog JSON at expected paths");
+    const catalogEntry = mockRequests.tree.tree.find((entry) => entry.path === "public/data/catalog.json");
+    const updatedCatalog = JSON.parse(mockBlobs.get(catalogEntry.sha).toString("utf8"));
+    check(updatedCatalog.models.length === 96, "committed catalog contains 96 models");
+    const newStlEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0063");
+    const newStepEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0064");
+    check(newStlEntry?.files.stl === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl" && newStlEntry?.preview === "assets/images/previews/GF-BIN-0063.png", "new STL catalog entry has correct file and preview path");
+    check(newStlEntry?.grid.width === 2 && newStlEntry?.grid.depth === 3 && newStlEntry?.grid.height === 6 && newStlEntry?.sourceAuthor === undefined && newStlEntry?.source.author === "Unknown", "new STL entry stores scanned grid and unknown source defaults");
+    const stlBlob = mockBlobs.get(mockRequests.tree.tree.find((entry) => entry.path === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl").sha);
+    check(stlBlob.equals(fs.readFileSync(syntheticStlPath)), "uploaded STL blob is byte-identical to selected file");
+    const previewBlob = mockBlobs.get(mockRequests.tree.tree.find((entry) => entry.path === "assets/images/previews/GF-BIN-0063.png").sha);
+    check(previewBlob.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) && previewBlob.length > 1000, "uploaded preview blob is a valid PNG");
+    check(newStepEntry?.formats?.includes("step") && newStepEntry?.files.step === "bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step", "new STEP catalog entry has correct format and path");
+    check(mockRequests.commit?.message === "feat: add E2E test models" && mockRequests.commit?.tree === "tree-new-sha" && mockRequests.commit?.parents?.[0] === "head-base-sha", "commit payload has message, tree and parent");
+    check(mockRequests.refPatch?.sha === "commit-new-sha" && mockRequests.refPatch?.force === false, "branch ref is updated without force push");
+    check((await importPage.locator('[data-testid="commit-result"] a').getAttribute("href")) === "https://github.com/karst3nl/gridfinity-collection/commit/commit-new-sha", "success panel links to the new GitHub commit");
+    check((await importPage.locator('[data-testid="draft-card"]').count()) === 0, "draft list clears after successful commit");
+    await importContext.close();
+    fs.rmSync(tempDir, { recursive: true, force: true });
 
     // ------------------------------------------------------------
     // PWA manifest, service worker and offline tests

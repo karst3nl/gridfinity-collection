@@ -105,6 +105,8 @@ Schema version: **1.0.0**
 
 ## Adding a model to the catalog
 
+**Recommended: use the web app's Add Model page (`#/import`).** With a maintainer GitHub token it scans the file, suggests the standardized filename/folder/ID, validates duplicates and existing paths, generates the isometric preview in the browser, updates `public/data/catalog.json` and commits/pushes everything atomically via the GitHub API. The manual workflow below remains available for local/offline changes or other formats:
+
 1. Add the model file(s) following the repository naming/structure rules (see root `README.md` and `docs/gridfinity-standards.md`).
 2. Add a new model entry to `public/data/catalog.json`:
    - Assign the next free stable ID for its type (e.g. next `GF-BIN-0063` or `GF-BASE-0032`).

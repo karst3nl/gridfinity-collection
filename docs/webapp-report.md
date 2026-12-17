@@ -6,7 +6,7 @@ Date: 2026-12-17
 
 A complete, static, mobile-first **Gridfinity Database** web app was implemented with React 19, TypeScript, and Vite 8. It uses the repository's real 94 model files and the verified metadata from the existing documentation as its data source. No models, properties, or preview images were invented, no geometry was changed, no existing files were removed, and no paid/external services were introduced.
 
-The app is fully functional locally, builds successfully, passes unit and browser E2E tests (including a simulated GitHub Pages subpath, mobile viewport, dark mode, PWA manifest, service worker and offline flow), and is **live on GitHub Pages**: workflow run `50156017976` completed successfully (build + deploy) and the deployed app, JSON catalog, manifest, service worker and model downloads were verified at the live URL.
+The app is fully functional locally, builds successfully, passes unit and browser E2E tests (including a simulated GitHub Pages subpath, mobile viewport, dark mode, PWA manifest, service worker and offline flow), and is **live on GitHub Pages**. The maintainer **Add Model** page additionally supports scanning, renaming, browser preview rendering and atomic commit/push of new model files via the GitHub API with a user-supplied token.
 
 ## 2. Implemented features
 
@@ -35,6 +35,16 @@ The app is fully functional locally, builds successfully, passes unit and browse
 - Source & license section: author, platform/source, original URL, license, own changes, source note — all `Unknown`/explicitly marked where no archive information existed.
 - Duplicate pair indicator and link to identical twin (boxo-14xl baseplate pieces).
 - Actions: favorite/unfavorite, copy model ID with feedback, share (Web Share API or clipboard fallback) with feedback, back to overview.
+
+### Maintainer Add Model importer
+- New route `#/import` ("Add Model" in sidebar/drawer and dashboard quick link) for adding new files without a local toolchain.
+- **GitHub connection card:** owner/repo/branch pre-filled from GitHub Pages origin (editable), password-masked personal access token, optional “Remember token” (sessionStorage by default, LocalStorage opt-in, clear button), **Test connection** via GitHub API with status/login/short SHA display. Token never committed or logged; sent only to `api.github.com` as Bearer header.
+- **File drop/picker:** multiple STL/STEP/CAD files; max 95 MB; local scanning: SHA-256, size, normalized format; exact STL mesh bounding box (binary + ASCII support), approximate STEP point extent + embedded product-name hints, or manual metadata for other formats.
+- **Automatic scan/normalize suggestions:** grid width/depth/height from filename tokens and/or measured mm, version token, German→English description translation, type/category detection, standardized filename `gf_<type>_<w>x<d>_<height>u_<description>[_v<version>].<ext>`, target folder (`bins|baseplates|inserts|accessories/<category>/`, modular project folder support), next stable ID, tags and default Unknown source/license fields.
+- **Validation:** duplicate SHA-256 against current catalog and within batch, existing target paths, required fields, width/depth pairing, URL validation, filename characters/length, 95 MB limit; errors block commit and are shown per draft and in summary.
+- **Browser preview:** actual isometric PNG generated locally for STL/STEP uploads using the same Three.js scene/lighting/orthographic camera as the repo script (lazy Three.js chunk; lazy OpenCascade WASM from `public/vendor/occt/` for STEP); automatic regeneration on type change; fallback placeholder with warning if preview fails or format unsupported.
+- **Editable metadata form:** name, type, category, project folder, description, grid, version, tags, origin/source fields, changes, notes; live standardized filename/path/ID/preview path display.
+- **Atomic commit & push:** fetches latest ref/commit/tree/catalog blob from GitHub (re-validates IDs/paths/duplicates against latest remote state), creates blobs for model file(s), preview PNG(s), updated catalog JSON, creates tree with `base_tree`, creates commit with current head as parent, updates branch ref with `force:false`; progress stages, success commit link, draft clearing and reload button. Commit triggers existing GitHub Pages workflow.
 
 ### Favorites
 - Add/remove on cards and detail page, favorites-only library filter, favorites page with grid, local device notice.
@@ -70,7 +80,8 @@ The app is fully functional locally, builds successfully, passes unit and browse
 | Data validation | Python 3 standard library script + TypeScript runtime validator |
 | Unit tests | Vitest 4.1.12 |
 | E2E tests | Playwright-core 1.66.0 with local Chromium + local subpath static server |
-| Preview rendering (dev only) | Three.js + occt-import-js (OpenCascade WASM STEP tessellation) in headless Chromium |
+| Preview rendering | Three.js (lazy chunk in app, dev script in headless Chromium) + occt-import-js (Node script + lazy browser WASM in `public/vendor/occt/`) |
+| GitHub writes (Add Model page) | GitHub REST Git Data API called directly from browser `fetch` with user-supplied fine-grained PAT |
 | CI | GitHub Actions (Node 22, `npm ci`, validation, unit tests, build, official Pages actions) |
 
 Production dependencies: only `react` and `react-dom`.
@@ -81,15 +92,17 @@ Production dependencies: only `react` and `react-dom`.
 index.html, package.json, package-lock.json, vite.config.ts, tsconfig.json, vitest.config.ts
 src/
   main.tsx, App.tsx, styles.css, vite-env.d.ts
-  lib/        types.ts, catalog.ts, catalogLoader.ts, favorites.ts, url.ts
+  lib/        types.ts, catalog.ts, catalogLoader.ts, favorites.ts, url.ts,
+              modelImport.ts, previewRenderer.ts, githubClient.ts
   hooks/      useCatalog.ts, useHashRoute.ts, useFavorites.tsx, useTheme.ts,
               useOnlineStatus.ts, useInstallPrompt.ts
   components/ Layout.tsx, ModelCard.tsx, ModelPreview.tsx, SearchBar.tsx, Icon.tsx
   pages/      DashboardPage.tsx, ModelsPage.tsx, ModelDetailPage.tsx,
-              FavoritesPage.tsx, AboutPage.tsx
+              FavoritesPage.tsx, ImportPage.tsx, AboutPage.tsx
 assets/images/previews/<ID>.png (94 generated isometric previews, 640×400)
 public/
-  data/catalog.json, manifest.webmanifest, sw.js, favicon.svg, icons/*.png
+  data/catalog.json, manifest.webmanifest, sw.js, favicon.svg, icons/*.png,
+  vendor/occt/ (occt-import-js JS/WASM + license texts)
 tests/
   catalog.test.ts (Vitest), e2e.mjs (Playwright E2E)
 scripts/
@@ -125,12 +138,12 @@ All commands were run locally in `/home/karsten/coding/gridfinity-collection` on
 | Check | Command | Result |
 |---|---|---|
 | JSON catalog validation | `npm run validate:catalog` (`python3 scripts/validate_webapp_catalog.py`) | **PASS** — 94 models (accessory 1, baseplate 31, bin 62); formats step 43, stl 51; 94 unique files verified with sizes and SHA-256; all repository model files covered |
-| Unit tests | `npm test` | **PASS** — 1 test file, **22/22 tests passed** (data integrity, 94 files coverage, sources unknown, 94 generated previews/PNG signatures, stable IDs, duplicate pairs, malformed-data resilience, search/filters/sorting, URL filter roundtrip, subpath URL resolution, favorites storage helpers) |
+| Unit tests | `npm test` | **PASS** — 2 test files, **39/39 tests passed** (catalog integrity/previews/search/filters/favorites + import scanning, German translation, STL binary/ASCII parsing, STEP scanning, filename/path/ID building, duplicate/path/URL/size validation, commit plan construction, base64 helpers, GitHub client mocked connection/error handling) |
 | TypeScript check | included in `npm run build` (`tsc --noEmit`) | **PASS** — no errors |
-| Production build | `npm run build` | **PASS** — Vite 8.4.4 build completed; `dist/` ~98 MB including copied original files and 94 preview PNGs; all 94 model files + 94 previews + 3 guides + 3 maps + 3 READMEs copied; service worker build version injected |
+| Production build | `npm run build` | **PASS** — Vite 8.4.4 build completed; `dist/` ~106 MB including copied original files, 94 preview PNGs and lazy OpenCascade vendor files; all 94 model files + 94 previews + 3 guides + 3 maps + 3 READMEs copied; Three.js emitted as separate lazy chunk (~741 KB, only loaded for preview rendering); service worker build version injected |
 | Local dev server | `npm run dev` on local port + HTTP checks | **PASS** — index HTTP 200, `/data/catalog.json` HTTP 200, model download endpoint HTTP 200 (`model/stl`, correct content length) |
 | Preview generation | `npm run generate:previews` (`scripts/generate_previews.mjs`) | **PASS** — **94/94** isometric previews generated (51 STL, 43 STEP; 0 failures) into `assets/images/previews/`, 4.1 MB total; catalog preview paths updated; visual contact-sheet inspection of all 94 previews passed |
-| E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **379/379 checks passed**, including all 94 dist model files with matching SHA-256 and all 94 preview files |
+| E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **412/412 checks passed**, including all 94 dist model files with matching SHA-256, all 94 preview files, and Add Model workflow with mocked GitHub API |
 | README catalog check | `npm run check:catalog` | **PASS** |
 | Visual inspection | Desktop + 360 px mobile screenshots of dashboard, library and detail pages + contact sheet of all 94 previews | **PASS** — layout, dark/light styles, real isometric model previews, navigation, assembly maps rendered correctly; no horizontal overflow |
 | GitHub Actions deployment | Push to `main`, run `50156017976` | **PASS** — build job (validation, unit tests, build, artifact upload) and deploy job succeeded; live URL verified |
@@ -149,6 +162,7 @@ E2E coverage highlights (280 checks):
 - Mobile 360 × 760 viewport: bottom nav visible, sidebar hidden, top header visible, no horizontal overflow on dashboard/library/detail; filter sheet opens/updates/closes; full drawer contains all 8 required navigation destinations; mobile Bins navigation returns 62 models.
 - PWA: manifest valid with relative start_url/scope and existing icons; service worker registered below `/gridfinity-collection/` and controls page; build version injected; app shell + JS + `data/catalog.json` cached; no `.stl`/`.step` files cached/preloaded; loaded model preview images and assembly map images cached after load.
 - Offline: offline indicator appears; detail downloads disabled/marked unavailable; offline reload renders cached app/catalog; dashboard and filtered library work offline with cached JSON; cached assembly map and cached generated preview image work offline; reconnect restores online state.
+- Add Model import page: navigation/labels/security; token field is password; default repo prefill; scan of synthetic STL (exact 83.5 × 125.5 × 42 mm, subtractive filename normalization, ID GF-BIN-0063, target bins/custom path) and modified STEP copy (approx point extent, new-gauge-holder filename, specialized path, ID GF-BIN-0064); duplicate SHA-256 of existing GF-ACC-0001 blocked and removable; browser-built isometric previews generated for both STL and STEP; token stored in sessionStorage only; connection test mocked as tester; commit summary counts 5 blobs; mocked GitHub API commit creates blobs for 2 model files + 2 previews + catalog JSON, tree with base_tree and exact paths, commit with parent/message, non-force ref update; committed catalog contains 96 models with correct new entries; uploaded STL byte-identical; preview PNG valid; success commit link shown; drafts clear after success.
 - No uncaught page errors and no unexpected console errors.
 
 ## 7. GitHub Actions configuration
@@ -171,14 +185,15 @@ Workflow file: `.github/workflows/deploy.yml`
 
 ## 9. Known limitations
 
-- GitHub Pages deployment and the Actions workflow have not been run on GitHub; only local build and simulated subpath tests were performed.
 - Preview images are generated isometric renders of the actual STL/STEP geometry (orthographic view, uniform lighting, type colours; STEP tessellation is a display approximation). A neutral schematic grid placeholder is kept as fallback; three existing modular assembly maps are shown as separate project resources.
 - All model authors, platforms, URLs and licenses are `Unknown` (no archive evidence); no license was invented.
 - Favorites are LocalStorage-only, device-specific and not synchronized.
 - Offline downloads of model files are unavailable; only app shell/JSON/previously loaded images are cached. STL/STEP files are intentionally never preloaded/cached automatically.
 - Service worker/PWA installation behavior is production-build only; browser support and install prompts vary by browser/OS.
 - 0 insert models exist; filters/categories display 0 honestly.
-- No backend/editing/upload/QR/drawer assignment features (explicitly out of scope for this first read-only version; architecture is extensible).
+- No backend; public browsing is read-only. The Add Model page provides direct commit/push for new files only (no editing/deleting existing models, no PR creation, no QR/drawer assignment yet).
+- The Add Model page requires a fine-grained GitHub PAT (Contents read/write) and internet; tokens are stored in sessionStorage by default or LocalStorage only with explicit opt-in. Actual remote write calls were verified with a mocked GitHub API in E2E tests; no real commit was pushed by the test suite. GitHub API write calls require the token to have Contents read/write on this repository.
+- Add Model scanning: STL exact; STEP extents approximate point extents plus OpenCascade tessellation for preview; other formats require manual metadata and show placeholder preview. Files >95 MB are rejected (GitHub API limits). Direct pushes to the configured branch trigger the Pages workflow; concurrent remote changes fail safely on ref update (no force-push).
 - E2E test script relies on a local Chromium executable (uses cached Playwright Chromium or `PLAYWRIGHT_CHROMIUM_EXECUTABLE`); it is not part of the GitHub Actions workflow (workflow runs validation, unit tests and build).
 
 ## 10. Necessary manual steps
@@ -187,9 +202,10 @@ Workflow file: `.github/workflows/deploy.yml`
 2. Optionally verify the PWA install prompt and offline behavior on a real smartphone over HTTPS (local and automated browser offline tests passed; physical-device install prompt depends on browser/OS).
 3. Optionally update the GitHub Actions to newer major versions to remove Node 20 deprecation notices.
 4. Add verified author/source/license metadata if known. Preview images are now rendered from the real model geometry; replace them only with verified user-provided photos if desired.
+5. To use the Add Model page, create a fine-grained GitHub personal access token for `karst3nl/gridfinity-collection` with **Contents: Read and write** (and Metadata: Read). Real GitHub write calls were not executed by the automated tests; the first live import should be reviewed on GitHub before relying on it.
 
 ## 11. Application URL
 
-- **Live URL (verified):** https://karst3nl.github.io/gridfinity-collection/
+- **Live URL (verified):** https://karst3nl.github.io/gridfinity-collection/ (redeployed after the Add Model feature; see final workflow run)
 - **Local dev URL:** http://127.0.0.1:5173/ (`npm run dev`)
 - **Local preview:** `npm run preview` (default http://127.0.0.1:4173/)

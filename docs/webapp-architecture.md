@@ -4,7 +4,7 @@
 
 The Gridfinity Database web app is a fully static, client-side single-page application built with **React 19**, **TypeScript**, and **Vite 8**. It loads the complete model catalog from a structured JSON file at runtime (`public/data/catalog.json`) and links directly to the original repository files using relative paths.
 
-There is no backend, no authentication, no database service, no API key, and no external tracking. The production build is a static folder (`dist/`) suitable for GitHub Pages, including deployments below a repository subpath.
+There is no backend, no database service, no committed API key, and no external tracking. Public browsing is read-only. An additional maintainer-only **Add Model** page performs writes directly from the browser to `api.github.com` using a personal access token entered by the maintainer (never committed; sessionStorage by default). The production build is a static folder (`dist/`) suitable for GitHub Pages, including deployments below a repository subpath.
 
 ```text
 public/data/catalog.json  ──fetch──▶  validateCatalog()  ──▶  React app
@@ -21,7 +21,7 @@ public/data/catalog.json  ──fetch──▶  validateCatalog()  ──▶  Re
 
 | Area | Choice | Notes |
 |---|---|---|
-| UI | React 19 + React DOM | Only runtime dependencies; no component/UI library |
+| UI | React 19 + React DOM | No component/UI library |
 | Language | TypeScript 5.9 (strict) | `noUnusedLocals`, `noUnusedParameters`, strict null checks |
 | Build tool | Vite 8 | `base: "./"` for relative asset paths |
 | Routing | Small custom hash router (`src/lib/url.ts`, `src/hooks/useHashRoute.ts`) | No router dependency; deep links work on static hosting without server rewrites |
@@ -29,7 +29,8 @@ public/data/catalog.json  ──fetch──▶  validateCatalog()  ──▶  Re
 | Icons | Inline SVG component (`src/components/Icon.tsx`) | No icon font or icon package |
 | Testing | Vitest (unit) + Playwright-core (E2E) | Dev dependencies only |
 | PWA | Hand-written `public/manifest.webmanifest`, `public/sw.js`, generated PNG icons | No PWA framework dependency |
-| Preview rendering | `three` + `occt-import-js` (dev dependencies) via `scripts/generate_previews.mjs` | STL parsed directly; STEP tessellated with OpenCascade and rendered in headless Chromium |
+| Preview rendering | `three` (lazy-loaded chunk) + `occt-import-js` (Node script + lazy WASM in `public/vendor/occt/`) | STL parsed directly; STEP tessellated with OpenCascade; same renderer style in Node script and browser Add Model page |
+| GitHub writes | GitHub REST Git Data API via browser `fetch` | No backend; user-supplied fine-grained PAT with Contents read/write |
 
 ## Source structure
 
@@ -44,7 +45,10 @@ src/
 │   ├── catalog.ts             Runtime validation, search/filter/sort, stats, path resolution
 │   ├── catalogLoader.ts       Fetch JSON relative to document.baseURI
 │   ├── favorites.ts           LocalStorage parse/serialize/toggle helpers
-│   └── url.ts                 Hash route parse/build helpers
+│   ├── url.ts                 Hash route parse/build helpers
+│   ├── modelImport.ts         Scanning, filename normalization, validation, commit plan builder
+│   ├── previewRenderer.ts     Browser isometric preview renderer (lazy Three.js + occt WASM)
+│   └── githubClient.ts        GitHub Git Data API client (connection test, state, atomic commit/push)
 ├── hooks/
 │   ├── useCatalog.ts          Load/retry catalog data
 │   ├── useHashRoute.ts        Hash navigation + query params
@@ -63,6 +67,7 @@ src/
     ├── ModelsPage.tsx         Library with URL-synced filters, mobile filter sheet, empty state
     ├── ModelDetailPage.tsx    Detail view, files/downloads, source/license, project resources
     ├── FavoritesPage.tsx      Device-local favorites overview
+    ├── ImportPage.tsx         Maintainer Add Model workflow (scan, normalize, preview, commit/push)
     └── AboutPage.tsx          Data source, privacy, PWA/install info, adding models
 
 assets/images/previews/        94 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
@@ -71,7 +76,8 @@ public/
 ├── manifest.webmanifest       PWA manifest
 ├── sw.js                      Service worker (build version injected by Vite plugin)
 ├── favicon.svg
-└── icons/                     Generated app icons (192/512/maskable/apple-touch)
+├── icons/                     Generated app icons (192/512/maskable/apple-touch)
+└── vendor/occt/               Lazy-loaded occt-import-js JS/WASM + license files (STEP previews)
 ```
 
 ## Data flow and resilience
@@ -115,6 +121,22 @@ public/
     - STL/STEP/3MF/OBJ/SCAD/F3D/FCStd downloads and TXT/MD resources are not intercepted or cached automatically.
   - Service worker registration happens only in production builds (`import.meta.env.PROD`) and uses paths relative to `document.baseURI`.
 
+## Maintainer import workflow (`#/import`)
+
+The **Add Model** page is accessible from the sidebar/drawer and dashboard for maintainers. Public visitors can open it but cannot commit without a token.
+
+1. **GitHub connection:** owner/repository/branch are pre-filled from the GitHub Pages origin (`karst3nl`, `gridfinity-collection`, `main`; editable for forks/local dev). The maintainer enters a personal access token (fine-grained, repository-scoped, `Contents: Read and write`). **Test connection** verifies `GET /repos/{owner}/{repo}` and the branch ref. The token is sent only to `api.github.com` as an `Authorization: Bearer` header. By default it is kept in `sessionStorage` (cleared when the tab closes); an explicit “Remember” checkbox stores it in LocalStorage until “Clear token” is clicked. It is never written to the repository or application files.
+2. **File selection:** drag & drop or file picker accepts `.stl`, `.step`, `.stp`, `.3mf`, `.obj`, `.scad`, `.f3d`, `.fcstd`, `.amf` (max 95 MB per file).
+3. **Scanning (all local):**
+   - SHA-256 via WebCrypto, size and normalized format/extension.
+   - STL: binary/ASCII parsing gives exact bounding box and triangle count.
+   - STEP: regex scan of `CARTESIAN_POINT`/`PRODUCT` entries gives approximate point extents and embedded product-name hints.
+   - Filename heuristics extract grid tokens (`2x3x6`, `4x4`, `6u`), version (`v1`) and description (with German→English vocabulary) and combine them with measured dimensions to suggest grid width/depth/height.
+   - Duplicate SHA-256 values against the catalog and within the batch are flagged and block commit.
+4. **Renaming / validation:** editable metadata (name, type, category, project folder for modular baseplates, description, grid, version, tags, source/license fields, notes) drives the standardized filename `gf_<type>_<width>x<depth>_<height>u_<description>[_v<version>].<ext>` and target folder (`bins|baseplates|inserts|accessories/<category>/`). The next free stable ID (`GF-BIN-####`, `GF-BASE-####`, `GF-INS-####`, `GF-ACC-####`) is computed live. Validation checks required fields, width/depth pairing, URL syntax, filename characters/length, target path collisions and duplicate hashes.
+5. **Browser preview:** STL/STEP drafts are rendered locally as 640×400 transparent isometric PNGs using the same Three.js scene/lighting/orthographic camera setup as the repository script. Three.js is a lazy JS chunk; OpenCascade WASM is loaded lazily from `public/vendor/occt/` only for STEP previews. Other formats show a placeholder; preview failures become warnings and allow commit with the fallback placeholder.
+6. **Atomic commit & push:** on confirmation the client fetches the latest branch head, commit, tree and `public/data/catalog.json` blob; re-runs the commit plan against the latest remote catalog/tree (IDs/paths/conflicts re-validated); uploads blobs for model files, preview PNGs and updated catalog JSON; creates a new tree with `base_tree`, creates a commit with the current head as parent, and updates the branch ref with `force: false`. This is one atomic commit that triggers the existing GitHub Pages workflow. The UI shows progress stages and the resulting commit link.
+
 ## Preview image generation
 
 `npm run generate:previews` (`scripts/generate_previews.mjs`) creates one transparent 640×400 PNG per model in `assets/images/previews/<MODEL_ID>.png` and writes the relative path into each catalog entry's `preview` field:
@@ -127,17 +149,19 @@ public/
 
 ## Security and privacy
 
-- No API keys, tokens, credentials, cookies, analytics or external runtime services.
-- No form uploads or write endpoints; visitors cannot change repository data.
-- LocalStorage stores only favorites and the theme choice.
+- No API keys, tokens, credentials, cookies, analytics or external runtime services are committed or embedded.
+- Public browsing is read-only; there is no backend write endpoint. Only a maintainer who explicitly enters a GitHub personal access token can create commits, and that token goes only to `api.github.com`.
+- LocalStorage stores favorites, the theme choice, and optionally the user-entered import token if “Remember” is selected; sessionStorage is the default. Tokens can be cleared with one click.
+- Import validation prevents overwriting existing files (`target path exists`, duplicate SHA-256, `force: false` ref update). No server-side code receives uploaded files.
+- Third-party preview dependencies keep their license files in `public/vendor/occt/` (`occt-import-js` and OpenCascade license texts).
 - External links open with `rel="noreferrer"`; only the repository link on the About page and source URLs (currently none) are external.
 - Runtime data validation prevents malformed catalog records from crashing the UI.
 
 ## Extensibility roadmap
 
-The current version is intentionally read-only. The architecture keeps data/UI separated so future features can be added without a rewrite:
+Public browsing remains read-only while maintainers can add new models directly from mobile or desktop via the Add Model page (GitHub API commit/push). The architecture keeps data/UI separated for further extensions:
 
-- Model creation/editing from mobile would require a backend or GitHub-based workflow; the catalog JSON schema and validation layer can be reused.
+- Editing/deleting existing models could reuse the same GitHub client with explicit confirmation and diff preview.
 - Favorites syncing/collections could replace the `FavoritesProvider` storage adapter.
 - QR scanning / drawer/baseplate assignment could map scanned IDs to `ModelRecord` IDs and project/assembly grid metadata.
 - Additional formats/types are supported by adding files to `public/data/catalog.json`; filter options are derived dynamically from the catalog.
@@ -150,3 +174,4 @@ The current version is intentionally read-only. The architecture keeps data/UI s
 - Source, author, platform, URL and license data are `Unknown` for all models because the original archive contained none.
 - Insert models are not present in the collection; the Inserts filter/page exists and correctly shows 0 results.
 - Service worker/PWA features are active in production builds (not in `npm run dev`).
+- The Add Model page needs a fine-grained GitHub PAT (Contents read/write), an online connection and for STEP previews WebGL + lazy OpenCascade WASM (~7 MB). It can only add new files, not edit/delete existing models; commits go directly to the configured branch (default `main`) and are limited to 95 MB per file. Concurrent remote changes are detected when fetching the latest tree/ref; a ref update conflict fails safely without force-push.
