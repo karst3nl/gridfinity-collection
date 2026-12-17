@@ -29,6 +29,7 @@ public/data/catalog.json  ──fetch──▶  validateCatalog()  ──▶  Re
 | Icons | Inline SVG component (`src/components/Icon.tsx`) | No icon font or icon package |
 | Testing | Vitest (unit) + Playwright-core (E2E) | Dev dependencies only |
 | PWA | Hand-written `public/manifest.webmanifest`, `public/sw.js`, generated PNG icons | No PWA framework dependency |
+| Preview rendering | `three` + `occt-import-js` (dev dependencies) via `scripts/generate_previews.mjs` | STL parsed directly; STEP tessellated with OpenCascade and rendered in headless Chromium |
 
 ## Source structure
 
@@ -54,7 +55,7 @@ src/
 ├── components/
 │   ├── Layout.tsx             Desktop sidebar, mobile header, bottom nav, drawer
 │   ├── ModelCard.tsx          Model card with favorite button
-│   ├── ModelPreview.tsx       Lazy image or neutral schematic grid placeholder
+│   ├── ModelPreview.tsx       Lazy isometric preview image with schematic fallback
 │   ├── SearchBar.tsx          Accessible search input
 │   └── Icon.tsx               Inline SVG icon set
 └── pages/
@@ -64,6 +65,7 @@ src/
     ├── FavoritesPage.tsx      Device-local favorites overview
     └── AboutPage.tsx          Data source, privacy, PWA/install info, adding models
 
+assets/images/previews/        94 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
 public/
 ├── data/catalog.json          Canonical structured model database (schema 1.0.0)
 ├── manifest.webmanifest       PWA manifest
@@ -87,8 +89,8 @@ public/
 - **Responsive navigation:** desktop (≥1024 px) shows a persistent left sidebar; mobile/tablet uses a fixed top bar, a 5-item bottom navigation bar and a full navigation drawer. All required destinations (Dashboard, All Models, Bins, Baseplates, Inserts, Accessories, Favorites, About) are always reachable.
 - **Design tokens:** light and dark palettes are defined as CSS custom properties in `:root` / `[data-theme="dark"]`; spacing, radii, shadows, type sizes and category/format color accents are consistent across pages.
 - **Theme:** initialized before first paint via an inline script reading LocalStorage/system preference; toggle persists to LocalStorage and updates `theme-color`.
-- **Cards:** model cards show a neutral schematic placeholder (derived only from documented grid dimensions) because no model preview images exist, plus ID, name, type/category, grid/height chips, format badges, tags and favorite button.
-- **Detail view:** general info, dimensions (grid + documented/measured mm), files with verified relative download links, neutral placeholder/preview, project resources (including the three existing assembly maps), source & license fields (all `Unknown` where not recorded), duplicate-pair links, catalog notes, SHA-256 and original path.
+- **Cards:** model cards show a real isometric preview rendered from the model's actual STL/STEP geometry (lazy-loaded; transparent PNG colour-coded by type) with a neutral schematic grid placeholder as fallback if an image is missing or fails to load, plus ID, name, type/category, grid/height chips, format badges, tags and favorite button.
+- **Detail view:** general info, dimensions (grid + documented/measured mm), files with verified relative download links, large isometric preview image (same fallback), project resources (including the three existing assembly maps), source & license fields (all `Unknown` where not recorded), duplicate-pair links, catalog notes, SHA-256 and original path.
 - **Accessibility:** semantic landmarks, skip link, focus-visible outlines, aria labels/pressed states, dialog semantics for drawer/filter sheet, Escape handling, live regions for copy/share feedback and result counts, reduced-motion support.
 
 ## Build and asset pipeline (`vite.config.ts`)
@@ -96,7 +98,7 @@ public/
 - `base: "./"` makes all built HTML asset references relative (`./assets/...`).
 - A custom Vite plugin (`gridfinity-catalog-assets`):
   - In dev mode, serves catalog-referenced model and related files from the repository root through middleware so download links work during `npm run dev`.
-  - In build mode (`closeBundle`), reads `public/data/catalog.json` and copies every referenced model file, related file and preview into `dist/` at its repository-relative path. Missing files fail the build. No model files are duplicated in Git.
+  - In build mode (`closeBundle`), reads `public/data/catalog.json` and copies every referenced model file, related file and preview into `dist/` at its repository-relative path. Missing files fail the build. No model files or generated previews are duplicated in Git (`assets/images/previews/` is their single committed location).
   - Injects a content-based `BUILD_VERSION` into `dist/sw.js` so each deployment uses new cache names and removes stale caches.
 - `dist/` contains the app shell, `data/catalog.json`, icons/manifest/service worker and original files (54 MB+). Large STL/STEP files are static download targets only.
 
@@ -112,6 +114,16 @@ public/
     - Static assets/images → stale-while-revalidate, so previously loaded preview/assembly-map images work offline.
     - STL/STEP/3MF/OBJ/SCAD/F3D/FCStd downloads and TXT/MD resources are not intercepted or cached automatically.
   - Service worker registration happens only in production builds (`import.meta.env.PROD`) and uses paths relative to `document.baseURI`.
+
+## Preview image generation
+
+`npm run generate:previews` (`scripts/generate_previews.mjs`) creates one transparent 640×400 PNG per model in `assets/images/previews/<MODEL_ID>.png` and writes the relative path into each catalog entry's `preview` field:
+
+- **STL (51 files):** binary STL parsed directly into triangles; vertex normals recomputed by Three.js.
+- **STEP (43 files):** tessellated with OpenCascade via `occt-import-js` (millimetres, bounding-box ratio deflection 0.001, angular deflection 0.35) to preserve real B-rep geometry.
+- **Rendering:** headless Chromium + Three.js WebGL; orthographic true-isometric view direction `(1, 1, 1)`, model rotated Z-up→Y-up, automatically centred and framed with 16% padding; hemisphere + key/fill/rim directional lights; soft ground shadow on transparent background; type-based material colour (bins teal, baseplates blue, inserts violet, accessories rose).
+- **No invented imagery:** previews contain only geometry from the original files. For missing/failed images the UI falls back to the labelled schematic grid placeholder. Existing assembly maps remain separate project resources.
+- Regeneration is deterministic for the same geometry, renderer version and script. Requires the dev dependencies and a local Chromium executable (same discovery as E2E tests).
 
 ## Security and privacy
 
@@ -132,7 +144,7 @@ The current version is intentionally read-only. The architecture keeps data/UI s
 
 ## Known limitations
 
-- No model preview images exist in the archive; neutral schematic placeholders are shown. Existing assembly maps are shown as project resources on modular baseplate detail pages.
+- Preview images are generated isometric renders of the actual model geometry (orthographic, uniform lighting/scale per card, STEP tessellation is a display approximation). They are not photographs or external assets; existing assembly maps are shown separately as project resources on modular baseplate detail pages.
 - Favorites are device-local and not synchronized.
 - Offline model downloads are unavailable unless files happen to be in the browser cache; the UI marks them unavailable offline. The app does not proactively download 3D files.
 - Source, author, platform, URL and license data are `Unknown` for all models because the original archive contained none.

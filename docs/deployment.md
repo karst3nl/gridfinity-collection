@@ -57,7 +57,7 @@ No manual local build artifacts are committed: `dist/` is git-ignored and genera
 - Vite config uses `base: "./"`, so generated script/CSS/font URLs in `dist/index.html` are relative (`./assets/...`).
 - Routing uses hash URLs (`#/models`, `#/model/GF-BIN-0001`), which require no server-side rewrite and work under any subpath.
 - The app loads JSON via `new URL("data/catalog.json", document.baseURI)` and creates download/related-file URLs via `resolveAssetUrl()` relative to the current document base. Under `/gridfinity-collection/` every path resolves to `/gridfinity-collection/...`.
-- `vite.config.ts` copies every file referenced in `public/data/catalog.json` (`files`, `relatedFiles`, `preview`) from the repository into `dist/` preserving relative paths. Missing files cause the build to fail.
+- `vite.config.ts` copies every file referenced in `public/data/catalog.json` (`files`, `relatedFiles`, `preview`) from the repository into `dist/` preserving relative paths. This includes the 94 generated isometric previews from `assets/images/previews/` (~4 MB total). Missing files cause the build to fail.
 - Manifest links in `index.html` (`./manifest.webmanifest`, `./favicon.svg`, `./icons/...`) and manifest `start_url`/`scope` (`./`) are relative as well.
 - Service worker registration uses `new URL("./sw.js", document.baseURI)` with scope `new URL("./", document.baseURI)`.
 
@@ -66,6 +66,9 @@ No manual local build artifacts are committed: `dist/` is git-ignored and genera
 ```bash
 # Install dependencies
 npm ci
+
+# Regenerate isometric previews from real STL/STEP geometry (optional; committed previews already exist)
+npm run generate:previews
 
 # Validate data and run unit tests
 npm run validate:catalog
@@ -92,4 +95,4 @@ npm run test:e2e
 - **Pages deployment rejected:** verify Pages source is set to **GitHub Actions** and the `github-pages` environment + permissions match the workflow.
 - **Stale data offline:** the service worker cache name includes a content hash injected at build; a new deployment activates a new worker and deletes old caches. Online requests for `data/catalog.json` and navigation are network-first, so stale model data is not permanently shown.
 - **Workflow file:** `.github/workflows/deploy.yml` lives on `main`; if it is only on a feature branch, merge/push it first.
-- **Large deployment artifact:** `dist/` includes the 94 original model files (~94 MB) so direct downloads work from Pages. GitHub Pages site limits apply (currently well below the 1 GB recommended limit); individual files are below 16 MB.
+- **Large deployment artifact:** `dist/` includes the 94 original model files plus 94 preview PNGs (~98 MB total) so direct downloads work from Pages. GitHub Pages site limits apply (currently well below the 1 GB recommended limit); individual files are below 16 MB.

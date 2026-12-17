@@ -19,7 +19,7 @@ The app is fully functional locally, builds successfully, passes unit and browse
 - Quick links to favorites / largest grids, read-only/source/scope note.
 
 ### Model library
-- Card view with neutral schematic grid placeholder (no preview images invented), model ID, name, type/category, grid width × depth, height, format badges, tags, file height, favorite button and identical-copy flag.
+- Card view with real isometric preview image rendered from the actual STL/STEP geometry (lazy-loaded, transparent PNG, colour-coded by type; schematic grid placeholder only as fallback), model ID, name, type/category, grid width × depth, height, format badges, tags, file height, favorite button and identical-copy flag.
 - Live search over name, model ID, description, type/category, tags, formats, version, source/license fields, notes and project metadata (diacritic-normalized, multi-token AND semantics).
 - Combinable filters: model type, category, grid width, grid depth, grid height (including Unknown), file format (STL/STEP; future formats derived dynamically, unavailable formats marked), origin (Unknown/Custom/External), favorites only, with preview image, with CAD files (STEP etc.).
 - URL-synced filter/search/sort state (`#/models?...`), active filter chips with individual removal, Reset all filters, result count live region, sorting options, empty state.
@@ -29,7 +29,7 @@ The app is fully functional locally, builds successfully, passes unit and browse
 ### Model detail pages
 - General info: name, ID, description, type, category, formats, version, clickable tags.
 - Dimensions: grid width/depth/height, documented/measured size in mm with measurement method, unknown handling and catalog notes.
-- Preview: real image if present; otherwise neutral schematic placeholder clearly labelled.
+- Preview: generated isometric render of the actual model geometry; neutral schematic placeholder only if the image is missing or fails to load.
 - Files & downloads: all available files with format, filename, role, size, path, and relative download link pointing to the original repository file; large files never auto-loaded.
 - Modular project section for the 29 baseplate pieces: project name, assembly grid, piece position, piece type, padding features, original assembly map image, and downloadable project resources (`print-guide.txt`, `assembly-map.png`, project `README.md`).
 - Source & license section: author, platform/source, original URL, license, own changes, source note — all `Unknown`/explicitly marked where no archive information existed.
@@ -70,6 +70,7 @@ The app is fully functional locally, builds successfully, passes unit and browse
 | Data validation | Python 3 standard library script + TypeScript runtime validator |
 | Unit tests | Vitest 4.1.12 |
 | E2E tests | Playwright-core 1.66.0 with local Chromium + local subpath static server |
+| Preview rendering (dev only) | Three.js + occt-import-js (OpenCascade WASM STEP tessellation) in headless Chromium |
 | CI | GitHub Actions (Node 22, `npm ci`, validation, unit tests, build, official Pages actions) |
 
 Production dependencies: only `react` and `react-dom`.
@@ -86,12 +87,13 @@ src/
   components/ Layout.tsx, ModelCard.tsx, ModelPreview.tsx, SearchBar.tsx, Icon.tsx
   pages/      DashboardPage.tsx, ModelsPage.tsx, ModelDetailPage.tsx,
               FavoritesPage.tsx, AboutPage.tsx
+assets/images/previews/<ID>.png (94 generated isometric previews, 640×400)
 public/
   data/catalog.json, manifest.webmanifest, sw.js, favicon.svg, icons/*.png
 tests/
   catalog.test.ts (Vitest), e2e.mjs (Playwright E2E)
 scripts/
-  validate_webapp_catalog.py (new), generate_catalog.py (existing, still passing)
+  validate_webapp_catalog.py (new), generate_previews.mjs (new), generate_catalog.py (existing, still passing)
 .github/workflows/deploy.yml
 docs/
   webapp-architecture.md, json-schema.md, deployment.md, user-guide.md, webapp-report.md
@@ -114,7 +116,7 @@ Existing model folders (`bins/`, `baseplates/`, `accessories/`, etc.), original 
 - All 3 exact duplicate pairs in `boxo-14xl-links` are integrated with duplicate relations and notes; no file was deleted.
 - All 3 existing assembly maps and print guides + 3 project READMEs are linked as project resources and copied to the deployment artifact.
 - All 94 models have `source.author`, `source.platform`, `source.license` = `Unknown`, `source.url` = `null`, matching the archive documentation; no source/license/author information was invented.
-- No model preview images exist; all `preview` fields are `null` and the UI shows a neutral schematic placeholder instead. No preview image paths are broken.
+- Every model has a **real isometric preview image** generated directly from its original STL/STEP geometry (`assets/images/previews/<ID>.png`, 640×400 transparent PNG, ~4.1 MB total): 51 STL files parsed directly, 43 STEP files tessellated with OpenCascade (`occt-import-js`) and rendered with Three.js in headless Chromium (orthographic view direction (1,1,1), soft shadow, type colours). No external or fabricated images were used; a neutral schematic placeholder remains as fallback. All 94 preview paths exist and load; existing assembly maps remain separate project resources.
 
 ## 6. Build and test results
 
@@ -123,13 +125,14 @@ All commands were run locally in `/home/karsten/coding/gridfinity-collection` on
 | Check | Command | Result |
 |---|---|---|
 | JSON catalog validation | `npm run validate:catalog` (`python3 scripts/validate_webapp_catalog.py`) | **PASS** — 94 models (accessory 1, baseplate 31, bin 62); formats step 43, stl 51; 94 unique files verified with sizes and SHA-256; all repository model files covered |
-| Unit tests | `npm test` | **PASS** — 1 test file, **21/21 tests passed** (data integrity, 94 files coverage, sources unknown, stable IDs, duplicate pairs, malformed-data resilience, search/filters/sorting, URL filter roundtrip, subpath URL resolution, favorites storage helpers) |
+| Unit tests | `npm test` | **PASS** — 1 test file, **22/22 tests passed** (data integrity, 94 files coverage, sources unknown, 94 generated previews/PNG signatures, stable IDs, duplicate pairs, malformed-data resilience, search/filters/sorting, URL filter roundtrip, subpath URL resolution, favorites storage helpers) |
 | TypeScript check | included in `npm run build` (`tsc --noEmit`) | **PASS** — no errors |
-| Production build | `npm run build` | **PASS** — Vite 8.4.4 build completed; `dist/` ~94 MB including copied original files; all 94 model files + 3 guides + 3 maps + 3 READMEs copied; service worker build version injected |
+| Production build | `npm run build` | **PASS** — Vite 8.4.4 build completed; `dist/` ~98 MB including copied original files and 94 preview PNGs; all 94 model files + 94 previews + 3 guides + 3 maps + 3 READMEs copied; service worker build version injected |
 | Local dev server | `npm run dev` on local port + HTTP checks | **PASS** — index HTTP 200, `/data/catalog.json` HTTP 200, model download endpoint HTTP 200 (`model/stl`, correct content length) |
-| E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **280/280 checks passed**, including all 94 dist model files with matching SHA-256 |
+| Preview generation | `npm run generate:previews` (`scripts/generate_previews.mjs`) | **PASS** — **94/94** isometric previews generated (51 STL, 43 STEP; 0 failures) into `assets/images/previews/`, 4.1 MB total; catalog preview paths updated; visual contact-sheet inspection of all 94 previews passed |
+| E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **379/379 checks passed**, including all 94 dist model files with matching SHA-256 and all 94 preview files |
 | README catalog check | `npm run check:catalog` | **PASS** |
-| Visual inspection | Desktop + 360 px mobile screenshots of dashboard, library and detail pages | **PASS** — layout, dark/light styles, placeholder previews, navigation, assembly maps rendered correctly; no horizontal overflow |
+| Visual inspection | Desktop + 360 px mobile screenshots of dashboard, library and detail pages + contact sheet of all 94 previews | **PASS** — layout, dark/light styles, real isometric model previews, navigation, assembly maps rendered correctly; no horizontal overflow |
 | GitHub Actions deployment | Push to `main`, run `50156017976` | **PASS** — build job (validation, unit tests, build, artifact upload) and deploy job succeeded; live URL verified |
 | Live deployment check | HTTP HEAD/GET + headless browser test on `https://karst3nl.github.io/gridfinity-collection/` | **PASS** — index/JSON/manifest/sw HTTP 200; live mobile dashboard shows 94/62/31/0/1/2; detail download link resolves to live STEP file (HTTP 200, 15,943,662 bytes); service worker scope correct; no console errors |
 
@@ -137,15 +140,15 @@ E2E coverage highlights (280 checks):
 
 - Dashboard loads and shows computed values 94 / 62 / 31 / 0 / 1 / 2; six stat cards; categories; recent models.
 - Global search navigates to filtered library; search by name/ID/tags/description/format works.
-- Combined filters type+width+depth+format return expected 3 models; CAD filter returns 43; preview filter returns empty state; origin filters work; active chips, reset, URL query sync, sorting.
+- Combined filters type+width+depth+format return expected 3 models; CAD filter returns 43; preview filter keeps 94 models with loaded preview images; origin filters work; empty state via Custom/External origin; active chips, reset, URL query sync, sorting.
 - Favorites: write to LocalStorage, favorites-only filter, favorites page device-local label, survives reload, removal updates view.
-- Detail pages: Screw Organizer (GF-BIN-0061) name/ID/dimensions/description/source; copy ID and share feedback; back link; download link resolves to `http://…/gridfinity-collection/bins/specialized/gf_bin_7x7_6u_screw-organizer.step`, HTTP 200 and correct 15,943,662 byte size.
+- Detail pages: Screw Organizer (GF-BIN-0061) name/ID/dimensions/description/source; generated isometric preview image loaded from `/gridfinity-collection/assets/images/previews/GF-BIN-0061.png` (HTTP 200); copy ID and share feedback; back link; download link resolves to `http://…/gridfinity-collection/bins/specialized/gf_bin_7x7_6u_screw-organizer.step`, HTTP 200 and correct 15,943,662 byte size.
 - Modular piece (GF-BASE-0024): project name, 17 × 9 assembly grid, piece A1, assembly map image is loaded (`naturalWidth > 0`) from the relative subpath, print guide downloadable with intact original text, baseplate STL download exists (545,084 bytes).
 - Duplicate pair GF-BASE-0018 links to identical twin GF-BASE-0015.
 - Dark mode toggle changes theme/styles and persists after reload; About page documents data source/privacy/LocalStorage.
 - Mobile 360 × 760 viewport: bottom nav visible, sidebar hidden, top header visible, no horizontal overflow on dashboard/library/detail; filter sheet opens/updates/closes; full drawer contains all 8 required navigation destinations; mobile Bins navigation returns 62 models.
-- PWA: manifest valid with relative start_url/scope and existing icons; service worker registered below `/gridfinity-collection/` and controls page; build version injected; app shell + JS + `data/catalog.json` cached; no `.stl`/`.step` files cached/preloaded; assembly map image cached after load.
-- Offline: offline indicator appears; detail downloads disabled/marked unavailable; offline reload renders cached app/catalog; dashboard and filtered library work offline with cached JSON; cached assembly map works offline; reconnect restores online state.
+- PWA: manifest valid with relative start_url/scope and existing icons; service worker registered below `/gridfinity-collection/` and controls page; build version injected; app shell + JS + `data/catalog.json` cached; no `.stl`/`.step` files cached/preloaded; loaded model preview images and assembly map images cached after load.
+- Offline: offline indicator appears; detail downloads disabled/marked unavailable; offline reload renders cached app/catalog; dashboard and filtered library work offline with cached JSON; cached assembly map and cached generated preview image work offline; reconnect restores online state.
 - No uncaught page errors and no unexpected console errors.
 
 ## 7. GitHub Actions configuration
@@ -169,7 +172,7 @@ Workflow file: `.github/workflows/deploy.yml`
 ## 9. Known limitations
 
 - GitHub Pages deployment and the Actions workflow have not been run on GitHub; only local build and simulated subpath tests were performed.
-- No model preview images exist in the archive; all cards/details show a labeled neutral schematic grid placeholder. Three existing modular assembly maps are shown as project resources.
+- Preview images are generated isometric renders of the actual STL/STEP geometry (orthographic view, uniform lighting, type colours; STEP tessellation is a display approximation). A neutral schematic grid placeholder is kept as fallback; three existing modular assembly maps are shown as separate project resources.
 - All model authors, platforms, URLs and licenses are `Unknown` (no archive evidence); no license was invented.
 - Favorites are LocalStorage-only, device-specific and not synchronized.
 - Offline downloads of model files are unavailable; only app shell/JSON/previously loaded images are cached. STL/STEP files are intentionally never preloaded/cached automatically.
@@ -183,7 +186,7 @@ Workflow file: `.github/workflows/deploy.yml`
 1. ~~Push changes to GitHub and enable GitHub Pages (GitHub Actions)~~ — done; workflow run `50156017976` succeeded.
 2. Optionally verify the PWA install prompt and offline behavior on a real smartphone over HTTPS (local and automated browser offline tests passed; physical-device install prompt depends on browser/OS).
 3. Optionally update the GitHub Actions to newer major versions to remove Node 20 deprecation notices.
-4. Add verified author/source/license metadata if known and consider real preview images in the future (only from verified sources).
+4. Add verified author/source/license metadata if known. Preview images are now rendered from the real model geometry; replace them only with verified user-provided photos if desired.
 
 ## 11. Application URL
 

@@ -130,7 +130,21 @@ describe("catalog data integrity", () => {
       expect(model.source.platform).toBe("Unknown");
       expect(model.source.url).toBeNull();
       expect(model.source.license).toBe("Unknown");
-      expect(model.preview).toBeNull();
+    }
+  });
+
+  it("provides a generated isometric PNG preview for every model", () => {
+    const { catalog } = loadValidated();
+    const previewPaths = catalog.models.map((model) => model.preview);
+    expect(new Set(previewPaths).size).toBe(94);
+    expect(previewPaths).not.toContain(null);
+    for (const model of catalog.models) {
+      expect(model.preview).toBe(`assets/images/previews/${model.id}.png`);
+      const abs = path.join(ROOT, model.preview!);
+      expect(fs.existsSync(abs)).toBe(true);
+      const buffer = fs.readFileSync(abs);
+      expect(buffer.length).toBeGreaterThan(1000);
+      expect(buffer.subarray(0, 8)).toEqual(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
     }
   });
 
@@ -246,7 +260,7 @@ describe("search, filters and sorting", () => {
     expect(filterModels(models, makeFilters({ origin: "custom" }))).toHaveLength(0);
     expect(filterModels(models, makeFilters({ origin: "external" }))).toHaveLength(0);
     expect(filterModels(models, makeFilters({ hasCad: true }))).toHaveLength(43);
-    expect(filterModels(models, makeFilters({ hasPreview: true }))).toHaveLength(0);
+    expect(filterModels(models, makeFilters({ hasPreview: true }))).toHaveLength(94);
   });
 
   it("combines filters with AND semantics and supports favorites", () => {

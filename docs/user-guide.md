@@ -23,7 +23,7 @@ The Gridfinity Collection Database is a mobile-first web app for browsing the Gr
 
 ## Model library, search and filters
 
-Open **All Models** (or a type page) to browse cards showing: no-preview/schematic thumbnail (or real preview image when available), model ID, name, type/category, grid width × depth, height, available file formats, tags, file height/size and favorite button.
+Open **All Models** (or a type page) to browse cards showing a real isometric preview rendered from the model's actual STL/STEP geometry, model ID, name, type/category, grid width × depth, height, available file formats, tags, file height/size and favorite button.
 
 Search fields:
 
@@ -44,7 +44,7 @@ Additional behavior:
 - **Reset all filters** restores the full library.
 - On smartphones/tablets the filter panel opens as a bottom sheet; use **Show N results** to close it.
 - Sorting options: Catalog ID ascending/descending, Name A–Z/Z–A, Largest grid first, Tallest first.
-- Filters can validly return 0 results (e.g. Inserts, With preview image, Custom/External origin); an explanatory empty state with reset button is shown.
+- Filters can validly return 0 results (e.g. Inserts, Custom/External origin); an explanatory empty state with reset button is shown. All 94 current models have generated isometric previews, so the preview filter returns all 94.
 
 ## Model detail page
 
@@ -52,7 +52,7 @@ Click any card to open its detail view:
 
 - **General information:** name, model ID, description, type, category, formats, version, tags (clickable tags search the library).
 - **Dimensions:** grid width/depth, height in U (or Unknown), measured/documented size in mm with measurement method, and catalog notes.
-- **Preview:** existing preview image or a neutral schematic placeholder based on grid size (no fake model images).
+- **Preview:** generated isometric image of the actual model geometry (transparent PNG, colour-coded by type). If an image is missing or fails to load, a neutral schematic placeholder is shown as fallback — no fabricated model images.
 - **Files & downloads:** every file with format badge, filename, role, size, path and a **Download** button resolving to the original repository file via relative path. Large STL/STEP files are only downloaded when you click the button — never loaded automatically.
 - **Modular project (for baseplate pieces):** project name, assembly grid, piece position, type, padding features, the original assembly map image and project resources (print guide, assembly map, README).
 - **Source & license:** author, platform/source, original URL, license, own changes and source notes. All fields are explicitly marked **Unknown** because no author/license metadata exists in the archive. Verify rights with the creator before reuse.
@@ -81,7 +81,7 @@ Click any card to open its detail view:
 ## Data notes / limitations
 
 - 94 model files are cataloged: 62 bins, 31 baseplates (2 standard + 29 modular pieces), 1 accessory, 0 inserts.
-- There are no model preview images in the archive; assembly maps exist only for the three modular baseplate projects.
+- The original archive contained no preview images; the 94 web preview images are isometric renders generated from the real STL/STEP geometry. Assembly maps exist only for the three modular baseplate projects and are shown separately as project resources.
 - All source/author/license fields are `Unknown`; do not assume reuse rights.
 - Some dimensions/height units are documented as `Unknown` (e.g. pen holder, 4-jaw chuck holder, round trays); measured values are provided where available.
 - The app is read-only: there is no login, upload, editing or cloud sync.

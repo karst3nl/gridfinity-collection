@@ -147,6 +147,7 @@ async function statValue(page, label) {
 
 function verifyDistAssets(catalog) {
   let checked = 0;
+  const previewPaths = new Set();
   const imagePaths = new Set();
   for (const model of catalog.models) {
     for (const relPath of Object.values(model.files)) {
@@ -162,9 +163,11 @@ function verifyDistAssets(catalog) {
     }
     if (model.preview) {
       check(fs.existsSync(path.join(DIST, model.preview)), `dist contains preview ${model.preview}`);
+      previewPaths.add(model.preview);
     }
   }
   check(checked === 94, `all 94 model files copied to dist (${checked})`);
+  check(previewPaths.size === 94, `all 94 generated preview images copied to dist (${previewPaths.size})`);
   check(imagePaths.size === 3, `all 3 existing assembly maps copied to dist (${imagePaths.size})`);
 }
 
@@ -264,8 +267,18 @@ async function main() {
     await waitForCardCount(page, 94);
 
     await page.locator('label[for="filter-preview"]').click();
-    await page.waitForSelector('[data-testid="empty-state"]');
-    check((await page.locator('[data-testid="empty-state"]').textContent())?.includes("No models match"), "preview filter yields empty state (no preview images exist)");
+    await waitForCardCount(page, 94);
+    check((await page.locator(".model-card img.model-preview-image").count()) === 94, "all cards render a generated preview image");
+    await page.locator(".model-card img.model-preview-image").first().waitFor({ state: "visible" });
+    await waitFor(
+      async () =>
+        page.evaluate(() => {
+          const image = document.querySelector(".model-card img.model-preview-image");
+          return Boolean(image && image.complete && image.naturalWidth > 0);
+        }),
+      { message: "first preview image loaded" },
+    );
+    check(true, "preview filter keeps all 94 models and preview images load");
     await page.locator('label[for="filter-preview"]').click();
     await waitForCardCount(page, 94);
 
@@ -329,7 +342,14 @@ async function main() {
     );
     check((await page.locator(".detail-description").textContent())?.toLowerCase().includes("screw organizer"), "detail page shows description");
     check((await page.locator(".source-list").first().textContent())?.includes("Unknown"), "detail page marks Unknown source/license");
-    check((await page.locator(".preview-placeholder").count()) >= 1, "missing preview uses neutral placeholder");
+    await page.waitForFunction(() => {
+      const image = document.querySelector(".model-card__preview img.model-preview-image, .preview-card img.model-preview-image");
+      return Boolean(image && image.complete && image.naturalWidth > 0);
+    }, { timeout: 6000 });
+    const detailPreviewHref = await page.locator(".preview-card img.model-preview-image").getAttribute("src");
+    check(detailPreviewHref === `${baseUrl}assets/images/previews/GF-BIN-0061.png`, "detail page shows generated isometric preview image below subpath");
+    const previewResponse = await fetch(detailPreviewHref);
+    check(previewResponse.status === 200 && (await previewResponse.arrayBuffer()).byteLength > 1000, "generated preview file exists and is served");
 
     await page.getByRole("button", { name: "Copy ID" }).click();
     await waitFor(async () => (await page.getByRole("button", { name: "ID copied" }).count()) === 1, { message: "copy ID feedback" });
@@ -580,7 +600,21 @@ async function main() {
         }, mapUrl),
       { timeout: 6000, message: "assembly map image cached after load" },
     );
-    check(true, "loaded project preview image is cached by the service worker");
+    check(true, "loaded project assembly map image is cached by the service worker");
+    const detailPreviewUrl = `${baseUrl}assets/images/previews/GF-BASE-0024.png`;
+    await waitFor(
+      async () =>
+        pwa.evaluate(async (url) => {
+          const keys = await caches.keys();
+          for (const key of keys) {
+            const match = await (await caches.open(key)).match(url);
+            if (match) return true;
+          }
+          return false;
+        }, detailPreviewUrl),
+      { timeout: 6000, message: "loaded model preview image cached after load" },
+    );
+    check(true, "loaded model preview image is cached by the service worker");
 
     // Go offline and reload
     await pwaContext.setOffline(true);
@@ -619,6 +653,11 @@ async function main() {
       return image && image.complete && image.naturalWidth > 0;
     }, { timeout: 6000 });
     check(true, "cached assembly map image is available offline");
+    await pwa.waitForFunction(() => {
+      const image = document.querySelector(".preview-card img.model-preview-image");
+      return Boolean(image && image.complete && image.naturalWidth > 0);
+    }, { timeout: 6000 });
+    check(true, "cached generated model preview image is available offline");
     if (SCREENSHOT_DIR) {
       await pwa.screenshot({ path: path.join(SCREENSHOT_DIR, "offline-detail-desktop.png"), fullPage: true });
     }

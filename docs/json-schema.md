@@ -53,7 +53,7 @@ Schema version: **1.0.0**
     "license": "Unknown",
     "changes": "None — original file preserved byte-identical; moved and renamed during repository organization."
   },
-  "preview": null,
+  "preview": "assets/images/previews/GF-BIN-0061.png",
   "project": null,
   "relatedFiles": [],
   "duplicateOf": null,
@@ -83,7 +83,7 @@ Schema version: **1.0.0**
 | `tags` | string[] | yes | Searchable tags (lowercase) |
 | `version` | string \| null | optional | Only when documented (e.g. `v0`, `v1`, `beta`) |
 | `source` | object | yes | `type` (`custom` \| `external` \| `unknown`), `author`, `platform`, `url` (string or null), `license`, `changes`, optional `note`. Unknown values are explicit strings `"Unknown"` or `null`. |
-| `preview` | string \| null | optional | Repository-relative path to a model preview image; `null` if none exists (currently all models) |
+| `preview` | string \| null | optional | Repository-relative path to a model preview image. All 94 models currently have generated isometric previews at `assets/images/previews/<ID>.png`; `null` allowed if no preview exists (UI fallback placeholder). |
 | `project` | object \| null | optional | For modular baseplate pieces: `id`, `name`, `assemblyGrid {width, depth}`, `gridUnitMm`, `position`, `pieceType`, `features` |
 | `relatedFiles` | array | optional | Project resources: `{ label, path, format, kind? }`; paths must exist (e.g. `print-guide.txt`, `assembly-map.png`, project README) |
 | `duplicateOf` | string \| null | optional | ID of the canonical model when this entry is a byte-identical duplicate |
@@ -100,7 +100,7 @@ Schema version: **1.0.0**
 - **Relative paths only:** no leading `/`, no `http(s)://`, no `..`. This ensures downloads work under a GitHub Pages subpath.
 - **Optional/missing data:** missing optional fields are treated safely at runtime; malformed records are skipped with warnings rather than crashing the app.
 - **Unknown means Unknown:** do not invent dimensions, origin, license, preview images, or version data. Use `null` / `"Unknown"`.
-- **Preview images:** only reference files that actually exist. Currently no model preview images exist, so `preview` is `null` for all models; the UI shows a neutral schematic placeholder based on grid dimensions.
+- **Preview images:** only reference files that actually exist. The 94 current previews are isometric renders derived from the real STL/STEP geometry, generated with `npm run generate:previews` (`scripts/generate_previews.mjs`), stored in `assets/images/previews/<ID>.png` (640×400 transparent PNG). Do not add external or fabricated preview images; if no preview exists, use `null` and the UI shows a neutral schematic placeholder based on grid dimensions.
 - **Related files:** used for real project assets (currently the three modular baseplate print guides, assembly maps and READMEs). They are copied to `dist/` and exposed on detail pages.
 
 ## Adding a model to the catalog
@@ -112,9 +112,10 @@ Schema version: **1.0.0**
    - Fill only verified metadata; keep unknown values `null`/`"Unknown"`.
    - Add factual tags and source information (or `Unknown`).
 3. Update `sources/external-models.md` (and `docs/inventory.md` if appropriate).
-4. Run validation and the build:
+4. Render/update the preview, validate and build:
 
 ```bash
+npm run generate:previews
 python3 scripts/validate_webapp_catalog.py
 python3 scripts/generate_catalog.py
 python3 scripts/generate_catalog.py --check
