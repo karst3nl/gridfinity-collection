@@ -4,7 +4,7 @@ A curated, clearly organized collection of Gridfinity models: standard and custo
 
 **Contents at a glance:** 94 model files (51 STL, 43 STEP) in 6 category groups, plus original modular-baseplate print guides and assembly maps. All original files are preserved; filenames were standardized and files moved into type-based folders. See [docs/inventory.md](docs/inventory.md) for the complete original-to-new mapping and [docs/organization-report.md](docs/organization-report.md) for the organization report.
 
-**Web App:** a static, mobile-first React/TypeScript/Vite database with search, filters, detail pages, local favorites, dark mode, PWA/offline support and direct original-file downloads lives in this repository. The planned GitHub Pages URL is **https://karst3nl.github.io/gridfinity-collection/** (deployment must still be enabled in GitHub repository settings; see [docs/deployment.md](docs/deployment.md)).
+**Web App:** a static, mobile-first React/TypeScript/Vite database with search, filters, detail pages, local favorites, dark mode, PWA/offline support and direct original-file downloads. It is deployed via GitHub Pages at **https://karst3nl.github.io/gridfinity-collection/** (see [docs/deployment.md](docs/deployment.md)).
 
 ## Table of Contents
 
@@ -40,6 +40,8 @@ npm run dev      # http://127.0.0.1:5173/
 npm run build
 npm run test:e2e # production build served below /gridfinity-collection/
 ```
+
+The app is publicly reachable via GitHub Pages after the `Deploy to GitHub Pages` workflow succeeds.
 
 Documentation: [architecture](docs/webapp-architecture.md) · [JSON schema](docs/json-schema.md) · [deployment](docs/deployment.md) · [user guide](docs/user-guide.md) · [web app report](docs/webapp-report.md).
 

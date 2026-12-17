@@ -6,11 +6,11 @@ The web app is a static Vite build that deploys to **GitHub Pages** using the of
 
 Repository: `https://github.com/karst3nl/gridfinity-collection`
 
-Planned GitHub Pages URL (once Pages is enabled and the workflow has run successfully):
+Live GitHub Pages URL:
 
 **https://karst3nl.github.io/gridfinity-collection/**
 
-> Status: the workflow file is configured and the build was tested locally including a simulated `/gridfinity-collection/` subpath, but **the site has not been deployed to GitHub Pages yet** and the workflow has not run on GitHub. Do not treat the URL as live until the manual steps below are completed and the Actions run succeeds.
+> Status: Pages is configured with source **GitHub Actions**; workflow run `50156017976` completed successfully (build + deploy) on 2026-12-17, and the live app, JSON catalog, manifest, service worker and model downloads (HTTP 200) were verified at the URL above.
 
 ## GitHub Actions workflow
 
@@ -43,18 +43,14 @@ Jobs/steps:
 
 Concurrency is grouped by `pages` with `cancel-in-progress: false`.
 
-## Required manual GitHub repository settings
+## GitHub repository settings (configured)
 
-Before the first deployment:
+1. **Settings → Pages → Build and deployment → Source: GitHub Actions** – configured.
+2. `github-pages` environment exists and allows deployment from `main`.
+3. Push to `main` triggers the workflow; run `50156017976` (`docs: add GitHub Pages workflow...`) completed successfully with build and deploy jobs.
+4. The deployment URL is shown in the workflow summary / `github-pages` environment.
 
-1. Open the repository on GitHub → **Settings → Pages**.
-2. Under **Build and deployment → Source**, choose **GitHub Actions** (not "Deploy from a branch").
-3. Under **Settings → Environments**, verify the `github-pages` environment exists (created automatically by the workflow) and that deployment branches allow `main`.
-4. Check repository visibility/plan: the repository is currently **private**. GitHub Pages for private repositories requires a GitHub plan that supports it (e.g. Pro/Team/Enterprise). If Pages is unavailable for the private repository, either make the repository public (consider the unknown model licenses first!) or use a plan that supports private Pages.
-5. Push/merge to `main` or trigger **Actions → Deploy to GitHub Pages → Run workflow**.
-6. Wait for the workflow to finish; the deployment URL is shown in the workflow summary / `github-pages` environment.
-
-No manual local build artifacts need to be committed: `dist/` is git-ignored and generated in CI.
+No manual local build artifacts are committed: `dist/` is git-ignored and generated in CI.
 
 ## Base path and relative paths
 

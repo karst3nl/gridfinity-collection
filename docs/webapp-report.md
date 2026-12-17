@@ -6,7 +6,7 @@ Date: 2026-12-17
 
 A complete, static, mobile-first **Gridfinity Database** web app was implemented with React 19, TypeScript, and Vite 8. It uses the repository's real 94 model files and the verified metadata from the existing documentation as its data source. No models, properties, or preview images were invented, no geometry was changed, no existing files were removed, and no paid/external services were introduced.
 
-The app is fully functional locally, builds successfully, passes unit and browser E2E tests (including a simulated GitHub Pages subpath, mobile viewport, dark mode, PWA manifest, service worker and offline flow), and includes a GitHub Actions workflow for GitHub Pages deployment. **GitHub Pages has not been deployed yet** — the workflow was not executed on GitHub and Pages must still be enabled manually. No push was performed.
+The app is fully functional locally, builds successfully, passes unit and browser E2E tests (including a simulated GitHub Pages subpath, mobile viewport, dark mode, PWA manifest, service worker and offline flow), and is **live on GitHub Pages**: workflow run `50156017976` completed successfully (build + deploy) and the deployed app, JSON catalog, manifest, service worker and model downloads were verified at the live URL.
 
 ## 2. Implemented features
 
@@ -130,6 +130,8 @@ All commands were run locally in `/home/karsten/coding/gridfinity-collection` on
 | E2E browser tests | `npm run test:e2e` (Chromium headless, `dist/` served under `http://127.0.0.1:<port>/gridfinity-collection/`) | **PASS** — **280/280 checks passed**, including all 94 dist model files with matching SHA-256 |
 | README catalog check | `npm run check:catalog` | **PASS** |
 | Visual inspection | Desktop + 360 px mobile screenshots of dashboard, library and detail pages | **PASS** — layout, dark/light styles, placeholder previews, navigation, assembly maps rendered correctly; no horizontal overflow |
+| GitHub Actions deployment | Push to `main`, run `50156017976` | **PASS** — build job (validation, unit tests, build, artifact upload) and deploy job succeeded; live URL verified |
+| Live deployment check | HTTP HEAD/GET + headless browser test on `https://karst3nl.github.io/gridfinity-collection/` | **PASS** — index/JSON/manifest/sw HTTP 200; live mobile dashboard shows 94/62/31/0/1/2; detail download link resolves to live STEP file (HTTP 200, 15,943,662 bytes); service worker scope correct; no console errors |
 
 E2E coverage highlights (280 checks):
 
@@ -156,19 +158,13 @@ Workflow file: `.github/workflows/deploy.yml`
 - Build job: checkout, Node 22 setup with npm cache, `npm ci`, `npm run validate:catalog`, `npm test`, `npm run build`, `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3` (`path: dist`).
 - Deploy job: `needs: build`, environment `github-pages`, `actions/deploy-pages@v4`.
 
-**Status:** workflow is configured but has **not been executed on GitHub** yet. It cannot be verified remotely until changes are pushed and Pages is enabled.
+**Status:** workflow executed successfully on GitHub for commit `1ae1937` — run `50156017976` (`Deploy to GitHub Pages`, 2026-12-17): build job 21 s success, deploy job 9 s success, including catalog validation, unit tests, build, artifact upload and Pages deploy.
 
 ## 8. GitHub Pages configuration
 
-- Vite `base: "./"`, hash routing and relative data/download/manifest paths were verified locally under a simulated `/gridfinity-collection/` subpath. All built asset/JSON/download/related-file URLs resolved correctly.
-- Manual setup still required in GitHub (see `docs/deployment.md`):
-  1. Push local commits to `main` (not done — awaiting explicit push approval).
-  2. Repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-  3. Confirm `github-pages` environment allows deployments from `main`.
-  4. Check visibility/plan: repository is currently **private**; GitHub Pages on private repositories requires a supporting GitHub plan. Otherwise make the repository public (review unknown license status first) or use an eligible plan.
-  5. Trigger/observe **Actions → Deploy to GitHub Pages**.
-
-**Deployment status:** not deployed; **do not claim the GitHub Pages URL is live**. Planned URL once enabled and deployed successfully: **https://karst3nl.github.io/gridfinity-collection/**
+- Vite `base: "./"`, hash routing and relative data/download/manifest paths were verified locally under a simulated `/gridfinity-collection/` subpath and on the live GitHub Pages deployment. All built asset/JSON/download/related-file URLs resolved correctly.
+- GitHub Pages source is **GitHub Actions** and the workflow was triggered by pushing `main` (commit `1ae1937`).
+- **Deployment status:** live and verified at **https://karst3nl.github.io/gridfinity-collection/**.
 
 ## 9. Known limitations
 
@@ -184,14 +180,13 @@ Workflow file: `.github/workflows/deploy.yml`
 
 ## 10. Necessary manual steps
 
-1. Review and commit/push the changes to GitHub (`git push origin main`) after approval — no push has been made.
-2. Enable GitHub Pages with Source = GitHub Actions and confirm environment/plan requirements (see section 8).
-3. Run/watch the deployment workflow; verify the live URL works, including a model detail download and reload on a subpath.
-4. Optionally verify PWA install prompt and offline behavior on a real smartphone over HTTPS.
-5. Add verified author/source/license metadata if known and consider real preview images in the future (only from verified sources).
+1. ~~Push changes to GitHub and enable GitHub Pages (GitHub Actions)~~ — done; workflow run `50156017976` succeeded.
+2. Optionally verify the PWA install prompt and offline behavior on a real smartphone over HTTPS (local and automated browser offline tests passed; physical-device install prompt depends on browser/OS).
+3. Optionally update the GitHub Actions to newer major versions to remove Node 20 deprecation notices.
+4. Add verified author/source/license metadata if known and consider real preview images in the future (only from verified sources).
 
 ## 11. Application URL
 
-- **Planned URL (not yet verified live):** https://karst3nl.github.io/gridfinity-collection/
+- **Live URL (verified):** https://karst3nl.github.io/gridfinity-collection/
 - **Local dev URL:** http://127.0.0.1:5173/ (`npm run dev`)
 - **Local preview:** `npm run preview` (default http://127.0.0.1:4173/)
