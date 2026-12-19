@@ -353,4 +353,48 @@ describe("local model import workflow", () => {
     expect(git(root, ["status", "--porcelain"]).trim()).toBe("");
     expect(fs.existsSync(path.join(root, ".cache", "import-backup"))).toBe(false);
   });
+
+  it("attaches a matching tool photo from inbox and rolls it back on abort", () => {
+    const root = createFixture();
+    fs.writeFileSync(path.join(root, "inbox", "2x3-bin.stl"), makeBoxStl(83.5, 125.5, 42));
+    const photoBytes = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, 0x4a, 0x46, 0x49, 0x46, 0x00, 0xff, 0xd9]);
+    fs.writeFileSync(path.join(root, "inbox", "tool-photo.jpg"), photoBytes);
+
+    const { plan } = scanModels(root);
+    expect(plan.items).toHaveLength(1);
+    const applied = applyPlan(root, {
+      metadata: {
+        "inbox/2x3-bin.stl": {
+          type: "bin",
+          category: "specialized",
+          description: "Fixture tool holder",
+          toolPhoto: "inbox/tool-photo.jpg",
+          toolPhotoLabel: "Fixture tool",
+        },
+      },
+    });
+    expect(applied.errors).toEqual([]);
+    expect(applied.ok).toBe(true);
+
+    const photoRel = "assets/images/tool-photos/GF-BIN-0001.jpg";
+    expect(fs.existsSync(path.join(root, photoRel))).toBe(true);
+    expect(fs.readFileSync(path.join(root, photoRel))).toEqual(photoBytes);
+    expect(fs.existsSync(path.join(root, "inbox", "tool-photo.jpg"))).toBe(false);
+
+    const catalog = JSON.parse(fs.readFileSync(path.join(root, "public", "data", "catalog.json"), "utf8"));
+    expect(catalog.models[0].relatedFiles).toEqual([
+      {
+        label: "Fixture tool",
+        path: photoRel,
+        format: "jpg",
+        kind: "tool-photo",
+      },
+    ]);
+
+    const aborted = abortPlan(root);
+    expect(aborted.ok).toBe(true);
+    expect(fs.existsSync(path.join(root, photoRel))).toBe(false);
+    expect(fs.existsSync(path.join(root, "inbox", "tool-photo.jpg"))).toBe(true);
+    expect(fs.readFileSync(path.join(root, "inbox", "tool-photo.jpg"))).toEqual(photoBytes);
+  });
 });

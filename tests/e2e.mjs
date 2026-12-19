@@ -150,6 +150,7 @@ function verifyDistAssets(catalog) {
   let checked = 0;
   const previewPaths = new Set();
   const imagePaths = new Set();
+  const toolPhotoPaths = new Set();
   for (const model of catalog.models) {
     for (const relPath of Object.values(model.files)) {
       const target = path.join(DIST, relPath);
@@ -161,15 +162,17 @@ function verifyDistAssets(catalog) {
     for (const related of model.relatedFiles ?? []) {
       check(fs.existsSync(path.join(DIST, related.path)), `dist contains related file ${related.path}`);
       if (related.kind === "image") imagePaths.add(related.path);
+      if (related.kind === "tool-photo") toolPhotoPaths.add(related.path);
     }
     if (model.preview) {
       check(fs.existsSync(path.join(DIST, model.preview)), `dist contains preview ${model.preview}`);
       previewPaths.add(model.preview);
     }
   }
-  check(checked === 94, `all 94 model files copied to dist (${checked})`);
-  check(previewPaths.size === 94, `all 94 generated preview images copied to dist (${previewPaths.size})`);
+  check(checked === 99, `all 99 model files copied to dist (${checked})`);
+  check(previewPaths.size === 99, `all 99 generated preview images copied to dist (${previewPaths.size})`);
   check(imagePaths.size === 3, `all 3 existing assembly maps copied to dist (${imagePaths.size})`);
+  check(toolPhotoPaths.size === 5, `all 5 matching tool photos copied to dist (${toolPhotoPaths.size})`);
 }
 
 async function main() {
@@ -218,11 +221,11 @@ async function main() {
 
     await page.goto(baseUrl, { waitUntil: "domcontentloaded" });
     await page.waitForSelector(".hero h1", { timeout: 8000 });
-    await waitFor(async () => (await statValue(page, "Total models")) === "94", { message: "dashboard stats" });
+    await waitFor(async () => (await statValue(page, "Total models")) === "99", { message: "dashboard stats" });
 
     check((await page.locator(".hero h1").textContent())?.includes("Gridfinity Collection"), "dashboard shows catalog title");
-    check((await statValue(page, "Total models")) === "94", "dashboard total models = 94 (computed from JSON)");
-    check((await statValue(page, "Bins")) === "62", "dashboard bins = 62");
+    check((await statValue(page, "Total models")) === "99", "dashboard total models = 99 (computed from JSON)");
+    check((await statValue(page, "Bins")) === "67", "dashboard bins = 67");
     check((await statValue(page, "Baseplates")) === "31", "dashboard baseplates = 31");
     check((await statValue(page, "Inserts")) === "0", "dashboard inserts = 0");
     check((await statValue(page, "Accessories")) === "1", "dashboard accessories = 1");
@@ -246,11 +249,11 @@ async function main() {
     await waitFor(async () => (await cardCount(page)) === 1, { message: "dashboard search result" });
     check(page.url().includes("#/models?q=") && page.url().includes("screw"), "global search navigates to library with query");
     check((await page.locator('[data-testid="model-card"]').first().getAttribute("data-model-id")) === "GF-BIN-0061", "search finds Screw Organizer by name");
-    check((await page.locator(".result-count").textContent())?.includes("Showing 1 of 94"), "result count reflects search");
+    check((await page.locator(".result-count").textContent())?.includes("Showing 1 of 99"), "result count reflects search");
 
     // Reset filters via active filter / reset
     await page.getByRole("button", { name: /Reset all filters/i }).first().click();
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
     check(!page.url().includes("q="), "reset all clears search/filter parameters");
 
     // Filters combined
@@ -261,21 +264,22 @@ async function main() {
     await page.locator("#filter-depth").selectOption("5");
     await page.locator("#filter-format").selectOption("stl");
     await waitForCardCount(page, 3);
-    check((await page.locator(".result-count").textContent())?.includes("Showing 3 of 94"), "combined type+width+depth+format filters yield 3 models");
+    check((await page.locator(".result-count").textContent())?.includes("Showing 3 of 99"), "combined type+width+depth+format filters yield 3 models");
     check(page.url().includes("type=baseplate") && page.url().includes("width=4") && page.url().includes("depth=5"), "filters are represented in URL query");
     check((await page.locator(".active-chip").count()) === 4, "active filter chips are rendered");
     await page.locator("#filters-reset").click();
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
 
     await page.locator('label[for="filter-cad"]').click();
-    await waitForCardCount(page, 43);
-    check(true, "CAD files filter returns 43 STEP models");
+    await waitForCardCount(page, 48);
+    check(true, "CAD files filter returns 48 STEP models");
     await page.locator('label[for="filter-cad"]').click();
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
 
     await page.locator('label[for="filter-preview"]').click();
-    await waitForCardCount(page, 94);
-    check((await page.locator(".model-card img.model-preview-image").count()) === 94, "all cards render a generated preview image");
+    await waitForCardCount(page, 99);
+    check((await page.locator(".model-card img.model-preview-image").count()) === 99, "all cards render a generated preview image");
+    check((await page.locator(".model-card__tool-photo").count()) === 5, "all five tool-holder cards show a matching tool photo thumbnail");
     await page.locator(".model-card img.model-preview-image").first().waitFor({ state: "visible" });
     await waitFor(
       async () =>
@@ -285,23 +289,23 @@ async function main() {
         }),
       { message: "first preview image loaded" },
     );
-    check(true, "preview filter keeps all 94 models and preview images load");
+    check(true, "preview filter keeps all 99 models and preview images load");
     await page.locator('label[for="filter-preview"]').click();
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
 
     await page.locator("#filter-origin").selectOption("unknown");
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
     await page.locator("#filter-origin").selectOption("custom");
     await page.waitForSelector('[data-testid="empty-state"]');
     await page.locator("#filter-origin").selectOption("");
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
     check(true, "origin filter distinguishes Unknown / Custom / External");
 
     await page.getByLabel("Search model library").fill("step");
-    await waitForCardCount(page, 43);
-    check(true, "library search finds 43 models by format/description");
+    await waitForCardCount(page, 48);
+    check(true, "library search finds 48 models by format/description");
     await page.getByLabel("Search model library").fill("");
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
 
     // Favorites persistence
     const firstCard = page.locator('[data-testid="model-card"]').first();
@@ -313,7 +317,7 @@ async function main() {
     await waitForCardCount(page, 1);
     check((await page.locator('[data-testid="model-card"]').getAttribute("data-model-id")) === firstId, "favorites-only filter returns marked model");
     await page.locator('label[for="filter-favorites"]').click();
-    await waitForCardCount(page, 94);
+    await waitForCardCount(page, 99);
 
     await page.getByRole("link", { name: /^Favorites/ }).click();
     await page.waitForSelector('[data-testid="favorites-grid"]');
@@ -371,6 +375,21 @@ async function main() {
     await page.locator(".back-link").click();
     await waitFor(async () => page.url().includes("#/models"), { message: "back to models navigation" });
     check(true, "back link returns to model overview");
+
+    // Tool-holder detail with matching tool photo
+    await page.goto(`${baseUrl}#/model/GF-BIN-0065`, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector('[data-testid="model-detail"][data-model-id="GF-BIN-0065"]');
+    check((await page.locator(".detail-header h1").textContent())?.includes("Jokari"), "tool-holder detail shows model name");
+    check((await page.locator(".tool-photo-card").count()) === 1, "tool-holder detail shows matching tool section");
+    await page.waitForFunction(() => {
+      const image = document.querySelector(".tool-photo-card img");
+      return Boolean(image && image.complete && image.naturalWidth > 0);
+    }, { timeout: 6000 });
+    const toolPhotoSrc = await page.locator(".tool-photo-card img").getAttribute("src");
+    check(
+      toolPhotoSrc === `${baseUrl}assets/images/tool-photos/GF-BIN-0065.jpeg`,
+      "matching tool photo resolves below deployment subpath",
+    );
 
     // Modular baseplate detail with project resources & assembly map
     await page.goto(`${baseUrl}#/model/GF-BASE-0024`, { waitUntil: "domcontentloaded" });
@@ -451,7 +470,7 @@ async function main() {
     attachErrorListeners(mobile, "mobile");
     await mobile.goto(baseUrl, { waitUntil: "domcontentloaded" });
     await mobile.waitForSelector(".hero h1");
-    await waitFor(async () => (await statValue(mobile, "Total models")) === "94", { message: "mobile dashboard", timeout: 8000 });
+    await waitFor(async () => (await statValue(mobile, "Total models")) === "99", { message: "mobile dashboard", timeout: 8000 });
     check(await mobile.locator(".bottom-nav").isVisible(), "mobile bottom navigation is visible");
     check(!(await mobile.locator(".sidebar").isVisible()), "desktop sidebar is hidden on mobile");
     check(await mobile.locator(".mobile-header").isVisible(), "mobile top header is visible");
@@ -463,7 +482,7 @@ async function main() {
 
     await mobile.locator('.bottom-nav a[href="#/models"]').click();
     await mobile.waitForSelector(".models-page");
-    await waitForCardCount(mobile, 94);
+    await waitForCardCount(mobile, 99);
     const overflowLibrary = await mobile.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1);
     check(overflowLibrary, "model library has no horizontal overflow at 360px width");
     await mobile.locator("#filters-toggle").tap();
@@ -473,7 +492,7 @@ async function main() {
     await waitForCardCount(mobile, 31);
     await mobile.locator(".filter-sheet .filter-actions .btn--primary").tap();
     await waitFor(async () => !(await mobile.locator(".filter-sheet").isVisible()), { message: "filter sheet closes" });
-    check((await mobile.locator(".result-count").textContent())?.includes("Showing 31 of 94"), "mobile filters update results live");
+    check((await mobile.locator(".result-count").textContent())?.includes("Showing 31 of 99"), "mobile filters update results live");
     if (SCREENSHOT_DIR) {
       await mobile.screenshot({ path: path.join(SCREENSHOT_DIR, "library-mobile.png"), fullPage: true });
     }
@@ -488,7 +507,7 @@ async function main() {
     await mobile.locator('.drawer__nav a[href="#/models?type=bin"]').tap();
     await mobile.waitForSelector(".models-page");
     await waitFor(async () => (await mobile.locator("h1").textContent())?.trim() === "Bins", { message: "mobile bins nav" });
-    await waitForCardCount(mobile, 62);
+    await waitForCardCount(mobile, 67);
     check(true, "mobile navigation to Bins works");
 
     await mobile.locator('[data-testid="model-card"]').first().locator(".model-card__link").tap();
@@ -680,7 +699,7 @@ async function main() {
     await waitFor(async () => (await stlCard.locator('[data-testid="draft-path"]').textContent())?.includes("bins/custom/gf_bin_2x3_6u_custom-test-box.stl"), {
       message: "STL standardized path suggestion",
     });
-    check((await stlCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0063", "new STL draft gets next stable catalog ID GF-BIN-0063");
+    check((await stlCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0068", "new STL draft gets next stable catalog ID GF-BIN-0068");
     check((await stlCard.locator('[data-testid="draft-measured"]').textContent())?.includes("83.5 × 125.5 × 42 mm"), "STL scan measures exact bounding box");
     check((await stlCard.locator('[data-testid="draft-filename"]').textContent())?.trim() === "gf_bin_2x3_6u_custom-test-box.stl", "STL file name is normalized to repository convention");
 
@@ -688,7 +707,7 @@ async function main() {
       timeout: 12000,
       message: "STEP standardized path suggestion",
     });
-    check((await stepCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0064", "new STEP draft gets next stable catalog ID GF-BIN-0064");
+    check((await stepCard.locator('[data-testid="draft-id"]').textContent())?.trim() === "GF-BIN-0069", "new STEP draft gets next stable catalog ID GF-BIN-0069");
     check((await stepCard.locator('[data-testid="draft-measured"]').textContent())?.includes("Approximate STEP point extent"), "STEP scan reports approximate point extent");
     check((await duplicateCard.locator('[data-testid="draft-errors"]').textContent())?.includes("Exact duplicate of existing model GF-ACC-0001"), "duplicate SHA-256 is detected and blocked");
 
@@ -746,8 +765,8 @@ async function main() {
     check(mockRequests.tree?.base_tree === "tree-base-sha" && mockRequests.tree?.tree?.length === 5, "new git tree uses base_tree and contains exactly 5 new paths");
     const treePaths = mockRequests.tree.tree.map((entry) => entry.path).sort();
     const expectedPaths = [
-      "assets/images/previews/GF-BIN-0063.png",
-      "assets/images/previews/GF-BIN-0064.png",
+      "assets/images/previews/GF-BIN-0068.png",
+      "assets/images/previews/GF-BIN-0069.png",
       "bins/custom/gf_bin_2x3_6u_custom-test-box.stl",
       "bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step",
       "public/data/catalog.json",
@@ -755,14 +774,14 @@ async function main() {
     check(JSON.stringify(treePaths) === JSON.stringify(expectedPaths), "git tree contains model files, previews and catalog JSON at expected paths");
     const catalogEntry = mockRequests.tree.tree.find((entry) => entry.path === "public/data/catalog.json");
     const updatedCatalog = JSON.parse(mockBlobs.get(catalogEntry.sha).toString("utf8"));
-    check(updatedCatalog.models.length === 96, "committed catalog contains 96 models");
-    const newStlEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0063");
-    const newStepEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0064");
-    check(newStlEntry?.files.stl === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl" && newStlEntry?.preview === "assets/images/previews/GF-BIN-0063.png", "new STL catalog entry has correct file and preview path");
+    check(updatedCatalog.models.length === 101, "committed catalog contains 101 models");
+    const newStlEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0068");
+    const newStepEntry = updatedCatalog.models.find((model) => model.id === "GF-BIN-0069");
+    check(newStlEntry?.files.stl === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl" && newStlEntry?.preview === "assets/images/previews/GF-BIN-0068.png", "new STL catalog entry has correct file and preview path");
     check(newStlEntry?.grid.width === 2 && newStlEntry?.grid.depth === 3 && newStlEntry?.grid.height === 6 && newStlEntry?.sourceAuthor === undefined && newStlEntry?.source.author === "Unknown", "new STL entry stores scanned grid and unknown source defaults");
     const stlBlob = mockBlobs.get(mockRequests.tree.tree.find((entry) => entry.path === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl").sha);
     check(stlBlob.equals(fs.readFileSync(syntheticStlPath)), "uploaded STL blob is byte-identical to selected file");
-    const previewBlob = mockBlobs.get(mockRequests.tree.tree.find((entry) => entry.path === "assets/images/previews/GF-BIN-0063.png").sha);
+    const previewBlob = mockBlobs.get(mockRequests.tree.tree.find((entry) => entry.path === "assets/images/previews/GF-BIN-0068.png").sha);
     check(previewBlob.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) && previewBlob.length > 1000, "uploaded preview blob is a valid PNG");
     check(newStepEntry?.formats?.includes("step") && newStepEntry?.files.step === "bins/specialized/gf_bin_2x1_5u_new-gauge-holder.step", "new STEP catalog entry has correct format and path");
     check(mockRequests.commit?.message === "feat: add E2E test models" && mockRequests.commit?.tree === "tree-new-sha" && mockRequests.commit?.parents?.[0] === "head-base-sha", "commit payload has message, tree and parent");
@@ -783,7 +802,7 @@ async function main() {
     attachErrorListeners(pwa, "pwa");
     await pwa.goto(baseUrl, { waitUntil: "domcontentloaded" });
     await pwa.waitForSelector(".hero h1");
-    await waitFor(async () => (await statValue(pwa, "Total models")) === "94", { message: "PWA initial load" });
+    await waitFor(async () => (await statValue(pwa, "Total models")) === "99", { message: "PWA initial load" });
 
     const manifestInfo = await pwa.evaluate(async () => {
       const link = document.querySelector('link[rel="manifest"]');
@@ -914,12 +933,12 @@ async function main() {
       window.location.hash = "#/";
     });
     await pwa.waitForSelector(".hero h1", { timeout: 6000 });
-    check((await statValue(pwa, "Total models")) === "94", "dashboard works offline with cached catalog data");
+    check((await statValue(pwa, "Total models")) === "99", "dashboard works offline with cached catalog data");
     check((await pwa.locator(".hero .search-bar").count()) === 1, "search UI available offline");
     await pwa.evaluate(() => {
       window.location.hash = "#/models?type=bin";
     });
-    await waitFor(async () => (await cardCount(pwa)) === 62, { message: "offline model library" });
+    await waitFor(async () => (await cardCount(pwa)) === 67, { message: "offline model library" });
     check(true, "filtered model library works offline");
 
     await pwa.evaluate(() => {

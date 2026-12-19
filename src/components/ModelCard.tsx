@@ -4,6 +4,7 @@ import {
   formatNumber,
   gridDimensionsLabel,
   heightLabel,
+  resolveAssetUrl,
 } from "../lib/catalog";
 import type { ModelRecord } from "../lib/types";
 import { useFavorites } from "../hooks/useFavorites";
@@ -18,6 +19,7 @@ export function ModelCard({ model }: ModelCardProps) {
   const { isFavorite, toggleFavorite } = useFavorites();
   const favorite = isFavorite(model.id);
   const visibleTags = model.tags.slice(0, 3);
+  const toolPhoto = model.relatedFiles.find((file) => file.kind === "tool-photo");
 
   return (
     <article className="model-card" data-testid="model-card" data-model-id={model.id}>
@@ -28,6 +30,16 @@ export function ModelCard({ model }: ModelCardProps) {
       >
         <div className="model-card__preview">
           <ModelPreview model={model} variant="card" />
+          {toolPhoto && (
+            <img
+              className="model-card__tool-photo"
+              src={resolveAssetUrl(toolPhoto.path)}
+              alt={`Matching tool for ${model.name}: ${toolPhoto.label}`}
+              title={toolPhoto.label}
+              loading="lazy"
+              decoding="async"
+            />
+          )}
           <span className={`type-pill type-pill--${model.type}`}>{categoryDisplay(model)}</span>
           {model.duplicateGroup && (
             <span className="flag-pill flag-pill--duplicate" title={model.duplicateNote ?? "Identical copy in assembly set"}>

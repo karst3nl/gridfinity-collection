@@ -49,6 +49,8 @@ const MODEL_DIRS = ["bins", "baseplates", "inserts", "accessories", "unclassifie
 const MODEL_EXTENSIONS = new Set(Object.keys(SUPPORTED_IMPORT_FORMATS).map((ext) => `.${ext}`));
 const PREVIEW_FORMATS = new Set(["stl", "step"]);
 const MAX_FILE_SIZE = 95 * 1024 * 1024;
+const TOOL_PHOTO_DIR = "assets/images/tool-photos";
+const TOOL_PHOTO_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 
 const METADATA_FIELDS = [
   "name",
@@ -68,6 +70,8 @@ const METADATA_FIELDS = [
   "license",
   "changes",
   "notes",
+  "toolPhoto",
+  "toolPhotoLabel",
 ];
 const ALLOWED_SOURCE_TYPES = new Set(["custom", "external", "unknown"]);
 const BACKUP_FILES = [CATALOG_REL, SOURCES_REL, README_REL];
@@ -845,6 +849,36 @@ function prepareFinalItems(rootDir, plan, opts) {
       itemErrors.push(`Invalid sourceType "${meta.sourceType}" (allowed: custom, external, unknown).`);
     }
 
+    let toolPhoto = null;
+    const toolPhotoInput = (meta.toolPhoto ?? "").trim();
+    if (toolPhotoInput) {
+      const photoAbs = path.isAbsolute(toolPhotoInput)
+        ? path.resolve(toolPhotoInput)
+        : path.resolve(rootDir, toolPhotoInput);
+      const photoRel = relativeIfInside(rootDir, photoAbs);
+      if (!photoRel) {
+        itemErrors.push(`Tool photo must be inside the repository: ${toolPhotoInput}`);
+      } else if (!fs.existsSync(photoAbs) || !fs.statSync(photoAbs).isFile()) {
+        itemErrors.push(`Tool photo not found: ${toolPhotoInput}`);
+      } else {
+        const photoExt = path.extname(photoAbs).toLowerCase();
+        if (!TOOL_PHOTO_EXTENSIONS.has(photoExt)) {
+          itemErrors.push(
+            `Unsupported tool photo extension for ${toolPhotoInput} (allowed: ${[...TOOL_PHOTO_EXTENSIONS].join(", ")}).`,
+          );
+        } else {
+          toolPhoto = {
+            sourceAbs: photoAbs,
+            sourcePath: photoRel,
+            extension: photoExt,
+            label: (meta.toolPhotoLabel ?? "").trim() || "Matching tool",
+          };
+        }
+      }
+    } else if ((meta.toolPhotoLabel ?? "").trim()) {
+      itemErrors.push("toolPhotoLabel requires toolPhoto.");
+    }
+
     const existingDuplicate = existingHashes.get(sha256);
     if (existingDuplicate) {
       itemErrors.push(`Exact duplicate of existing model ${existingDuplicate.id} (${existingDuplicate.name}) — identical SHA-256.`);
@@ -873,6 +907,14 @@ function prepareFinalItems(rootDir, plan, opts) {
 
     const offset = typeOffsets[meta.type] ?? 0;
     const id = nextModelId(meta.type, existingIds, offset);
+    if (toolPhoto) {
+      const photoDestPath = `${TOOL_PHOTO_DIR}/${id}${toolPhoto.extension}`;
+      if (existingPaths.has(photoDestPath) || fs.existsSync(path.join(rootDir, photoDestPath))) {
+        errors.push(`${label}: tool photo target path already exists in the repository: ${photoDestPath}`);
+        continue;
+      }
+      toolPhoto.destPath = photoDestPath;
+    }
     typeOffsets[meta.type] = offset + 1;
     batchHashes.set(sha256, label);
 
@@ -912,6 +954,7 @@ function prepareFinalItems(rootDir, plan, opts) {
       sha256,
       measured: item.measured,
       previewSupported,
+      toolPhoto,
       draft,
     });
   }
@@ -1156,6 +1199,19 @@ function rollbackApplied(rootDir, plan) {
       }
       const previewAbs = path.join(rootDir, "assets", "images", "previews", `${applied.id}.png`);
       if (fs.existsSync(previewAbs)) fs.rmSync(previewAbs, { force: true });
+      if (applied.toolPhotoPath) {
+        const photoAbs = path.join(rootDir, applied.toolPhotoPath);
+        if (fs.existsSync(photoAbs)) {
+          if (applied.toolPhotoMoved && applied.toolPhotoSourcePath) {
+            const photoSourceAbs = path.join(rootDir, applied.toolPhotoSourcePath);
+            ensureDir(path.dirname(photoSourceAbs));
+            moveFile(photoAbs, photoSourceAbs);
+          } else {
+            fs.rmSync(photoAbs, { force: true });
+          }
+          removeDirIfEmpty(path.dirname(photoAbs));
+        }
+      }
       delete item.applied;
     } catch (error) {
       errors.push(`rollback ${applied.targetPath}: ${error instanceof Error ? error.message : error}`);
@@ -1234,6 +1290,22 @@ export function applyPlan(rootDir, opts = {}) {
         previewPath: null,
         moved: entry.item.sourceInsideRepo,
       };
+      if (entry.toolPhoto) {
+        const photoTargetAbs = path.join(root, entry.toolPhoto.destPath);
+        if (fs.existsSync(photoTargetAbs)) {
+          throw new Error(`Tool photo target path already exists: ${entry.toolPhoto.destPath}`);
+        }
+        const movePhoto = entry.toolPhoto.sourcePath.startsWith("inbox/");
+        if (movePhoto) {
+          moveFile(entry.toolPhoto.sourceAbs, photoTargetAbs);
+        } else {
+          ensureDir(path.dirname(photoTargetAbs));
+          fs.copyFileSync(entry.toolPhoto.sourceAbs, photoTargetAbs);
+        }
+        entry.item.applied.toolPhotoPath = entry.toolPhoto.destPath;
+        entry.item.applied.toolPhotoSourcePath = entry.toolPhoto.sourcePath;
+        entry.item.applied.toolPhotoMoved = movePhoto;
+      }
       entry.item.final = {
         id: entry.id,
         targetPath: entry.targetPath,
@@ -1244,14 +1316,25 @@ export function applyPlan(rootDir, opts = {}) {
 
     // 2. Append catalog entries.
     const catalog = readCatalog(root);
-    const newEntries = finalized.map((entry) =>
-      buildCatalogEntry({
+    const newEntries = finalized.map((entry) => {
+      const record = buildCatalogEntry({
         id: entry.id,
         draft: entry.draft,
         filePath: entry.targetPath,
         previewPath: null,
-      }),
-    );
+      });
+      if (entry.toolPhoto) {
+        record.relatedFiles = [
+          {
+            label: entry.toolPhoto.label,
+            path: entry.toolPhoto.destPath,
+            format: entry.toolPhoto.extension.replace(/^\./, ""),
+            kind: "tool-photo",
+          },
+        ];
+      }
+      return record;
+    });
     catalog.models = [...catalog.models, ...newEntries];
     writeCatalog(root, catalog);
 
@@ -1329,6 +1412,7 @@ export function applyPlan(rootDir, opts = {}) {
     for (const entry of finalized) {
       changed.add(entry.targetPath);
       if (entry.item.applied.previewPath) changed.add(entry.item.applied.previewPath);
+      if (entry.item.applied.toolPhotoPath) changed.add(entry.item.applied.toolPhotoPath);
       if (entry.item.sourceInsideRepo && isGitTracked(root, entry.item.sourcePath)) changed.add(entry.item.sourcePath);
     }
     plan.changedFiles = [...changed].sort();
@@ -1339,8 +1423,9 @@ export function applyPlan(rootDir, opts = {}) {
 
     for (const entry of finalized) {
       const preview = entry.item.applied.previewPath ? ` · preview ${entry.item.applied.previewPath}` : " · no preview";
+      const toolPhoto = entry.item.applied.toolPhotoPath ? ` · tool photo ${entry.item.applied.toolPhotoPath}` : "";
       summary.push(
-        `${entry.sourcePath} → ${entry.targetPath} (${entry.id})${preview} · "${entry.meta.name}"`,
+        `${entry.sourcePath} → ${entry.targetPath} (${entry.id})${preview}${toolPhoto} · "${entry.meta.name}"`,
       );
     }
     summary.push(`Updated: ${plan.changedFiles.join(", ")}`);

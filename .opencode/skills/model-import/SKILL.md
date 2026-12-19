@@ -65,7 +65,7 @@ Wait for the user's answer. Do not call `apply` in the same turn where you asked
   node scripts/import_models.mjs apply --accept-suggested
   ```
 
-- If the user provided corrections, write a JSON file (e.g. `.cache/import-metadata.json`, git-ignored) keyed by each item's `sourcePath` (or `sourceName`), containing only the fields to change. Allowed fields: `name`, `type`, `category`, `projectFolder`, `description`, `gridWidth`, `gridDepth`, `gridHeight`, `version`, `tags`, `sourceType`, `author`, `platform`, `url`, `license`, `changes`, `notes`. Example:
+- If the user provided corrections, write a JSON file (e.g. `.cache/import-metadata.json`, git-ignored) keyed by each item's `sourcePath` (or `sourceName`), containing only the fields to change. Allowed fields: `name`, `type`, `category`, `projectFolder`, `description`, `gridWidth`, `gridDepth`, `gridHeight`, `version`, `tags`, `sourceType`, `author`, `platform`, `url`, `license`, `changes`, `notes`, `toolPhoto`, `toolPhotoLabel` (a matching tool photo from inbox/ is copied to `assets/images/tool-photos/` and attached as a `relatedFiles` entry with `kind: "tool-photo"`). Example:
 
   ```json
   {

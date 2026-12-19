@@ -106,6 +106,7 @@ export function ModelDetailPage({ model, modelId, models, online }: ModelDetailP
   const duplicatePeer = copyTarget ? getModelById(models, copyTarget) : undefined;
   const primaryFileEntries = Object.entries(model.files);
   const assemblyMap = model.relatedFiles.find((file) => file.kind === "image");
+  const toolPhotos = model.relatedFiles.filter((file) => file.kind === "tool-photo");
 
   const handleCopyId = async () => {
     if (feedbackTimer.current !== null) window.clearTimeout(feedbackTimer.current);
@@ -251,6 +252,28 @@ export function ModelDetailPage({ model, modelId, models, online }: ModelDetailP
               </p>
             )}
           </section>
+
+          {toolPhotos.length > 0 && (
+            <section className="card tool-photo-card" aria-labelledby="tool-photo-title">
+              <h2 id="tool-photo-title" className="card-title">
+                <Icon name="info" size={18} /> Matching tool
+              </h2>
+              <p className="card-note">Tool photo showing which tool this bin is designed to hold.</p>
+              <div className="tool-photo-grid">
+                {toolPhotos.map((photo) => (
+                  <figure key={photo.path} className="tool-photo">
+                    <img
+                      src={resolveAssetUrl(photo.path)}
+                      alt={`Matching tool for ${model.name}: ${photo.label}`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption>{photo.label}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
 
           <section className="card" aria-labelledby="about-model-title">
             <h2 id="about-model-title" className="card-title">

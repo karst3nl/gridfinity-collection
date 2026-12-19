@@ -20,7 +20,7 @@ Schema version: **1.0.0**
 | `schemaVersion` | string | yes | Schema version, currently `"1.0.0"` |
 | `catalogName` | string | yes | Display name on the dashboard |
 | `gridUnitMm` | number | yes | Grid unit from the repository print guides (`42`) |
-| `models` | array | yes | Array of model records (94 entries currently) |
+| `models` | array | yes | Array of model records (99 entries currently) |
 
 ## Model record
 
@@ -85,7 +85,7 @@ Schema version: **1.0.0**
 | `source` | object | yes | `type` (`custom` \| `external` \| `unknown`), `author`, `platform`, `url` (string or null), `license`, `changes`, optional `note`. Unknown values are explicit strings `"Unknown"` or `null`. |
 | `preview` | string \| null | optional | Repository-relative path to a model preview image, normally `assets/images/previews/<ID>.png`; `null` allowed if no preview exists (UI fallback placeholder). |
 | `project` | object \| null | optional | For modular baseplate pieces: `id`, `name`, `assemblyGrid {width, depth}`, `gridUnitMm`, `position`, `pieceType`, `features` |
-| `relatedFiles` | array | optional | Project resources: `{ label, path, format, kind? }`; paths must exist (e.g. `print-guide.txt`, `assembly-map.png`, project README) |
+| `relatedFiles` | array | optional | Project resources and matching tool photos: `{ label, path, format, kind? }`; paths must exist (e.g. `print-guide.txt`, `assembly-map.png`, project README, or a `kind: "tool-photo"` image under `assets/images/tool-photos/` showing the tool a specialized bin is made for) |
 | `duplicateOf` | string \| null | optional | ID of the canonical model when this entry is a byte-identical duplicate |
 | `duplicateGroup` | string \| null | optional | Group identifier shared by identical copies |
 | `duplicateNote` | string \| null | optional | Explanation of why both copies are retained |
@@ -101,6 +101,7 @@ Schema version: **1.0.0**
 - **Optional/missing data:** missing optional fields are treated safely at runtime; malformed records are skipped with warnings rather than crashing the app.
 - **Unknown means Unknown:** do not invent dimensions, origin, license, preview images, or version data. Use `null` / `"Unknown"`.
 - **Preview images:** only reference files that actually exist. Previews are isometric renders derived from the real STL/STEP geometry, generated with `npm run generate:previews` (`scripts/generate_previews.mjs`), stored in `assets/images/previews/<ID>.png` (640×400 transparent PNG). Do not add external or fabricated preview images; if no preview exists, use `null` and the UI shows a neutral schematic placeholder based on grid dimensions.
+- **Tool photos:** photos of the matching physical tool are stored as `relatedFiles` entries with `kind: "tool-photo"` and `format` set to the image extension, under `assets/images/tool-photos/<ID>.<ext>`. They are shown as a small thumbnail on model cards and as a "Matching tool" section on the detail page; they never replace the generated isometric model preview.
 - **Related files:** used for real project assets (currently the three modular baseplate print guides, assembly maps and READMEs). They are copied to `dist/` and exposed on detail pages.
 
 ## Adding a model to the catalog

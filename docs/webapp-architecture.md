@@ -70,7 +70,8 @@ src/
     ├── ImportPage.tsx         Maintainer Add Model workflow (scan, normalize, preview, commit/push)
     └── AboutPage.tsx          Data source, privacy, PWA/install info, adding models
 
-assets/images/previews/        94 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
+assets/images/previews/        99 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
+assets/images/tool-photos/     5 matching tool photos referenced as relatedFiles (kind: "tool-photo")
 public/
 ├── data/catalog.json          Canonical structured model database (schema 1.0.0)
 ├── manifest.webmanifest       PWA manifest
@@ -84,7 +85,7 @@ public/
 
 1. `useCatalog` fetches `data/catalog.json` relative to `document.baseURI` (`loadCatalog`).
 2. `validateCatalog` validates the raw JSON at runtime. Invalid individual records, duplicate IDs or missing fields are skipped with warnings rather than crashing the app; missing optional fields are normalized to safe defaults.
-3. Filters are represented in the URL hash query (`#/models?type=bin&width=4&format=step&q=screw`), so search/filter states are shareable and the back/forward history works. Filtering is synchronous client-side over 94 records.
+3. Filters are represented in the URL hash query (`#/models?type=bin&width=4&format=step&q=screw`), so search/filter states are shareable and the back/forward history works. Filtering is synchronous client-side over 99 records.
 4. Search runs over name, ID, type, category, description, tags, formats, version, source/license fields, notes, project metadata and grid tokens. Multiple words are combined with AND semantics after diacritic normalization.
 5. Download URLs are built with `resolveAssetUrl(relativePath)`, which resolves each repository-relative path against `document.baseURI` (working at `/` and below `/gridfinity-collection/`). Model files are never fetched by the app itself — only when the user clicks a download link.
 6. Favorites are persisted in `LocalStorage` (`gridfinity.favorites.v1`); theme preference uses `gridfinity.theme.v1`. Both are local-only and guarded against storage errors.
@@ -95,8 +96,8 @@ public/
 - **Responsive navigation:** desktop (≥1024 px) shows a persistent left sidebar; mobile/tablet uses a fixed top bar, a 5-item bottom navigation bar and a full navigation drawer. All required destinations (Dashboard, All Models, Bins, Baseplates, Inserts, Accessories, Favorites, About) are always reachable.
 - **Design tokens:** light and dark palettes are defined as CSS custom properties in `:root` / `[data-theme="dark"]`; spacing, radii, shadows, type sizes and category/format color accents are consistent across pages.
 - **Theme:** initialized before first paint via an inline script reading LocalStorage/system preference; toggle persists to LocalStorage and updates `theme-color`.
-- **Cards:** model cards show a real isometric preview rendered from the model's actual STL/STEP geometry (lazy-loaded; transparent PNG colour-coded by type) with a neutral schematic grid placeholder as fallback if an image is missing or fails to load, plus ID, name, type/category, grid/height chips, format badges, tags and favorite button.
-- **Detail view:** general info, dimensions (grid + documented/measured mm), files with verified relative download links, large isometric preview image (same fallback), project resources (including the three existing assembly maps), source & license fields (all `Unknown` where not recorded), duplicate-pair links, catalog notes, SHA-256 and original path.
+- **Cards:** model cards show a real isometric preview rendered from the model's actual STL/STEP geometry (lazy-loaded; transparent PNG colour-coded by type) with a neutral schematic grid placeholder as fallback if an image is missing or fails to load, plus a small matching-tool photo thumbnail where recorded, ID, name, type/category, grid/height chips, format badges, tags and favorite button.
+- **Detail view:** general info, dimensions (grid + documented/measured mm), files with verified relative download links, large isometric preview image (same fallback), matching tool photo section where recorded, project resources (including the three existing assembly maps), source & license fields (all `Unknown` where not recorded), duplicate-pair links, catalog notes, SHA-256 and original path.
 - **Accessibility:** semantic landmarks, skip link, focus-visible outlines, aria labels/pressed states, dialog semantics for drawer/filter sheet, Escape handling, live regions for copy/share feedback and result counts, reduced-motion support.
 
 ## Build and asset pipeline (`vite.config.ts`)
