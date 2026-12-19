@@ -11,7 +11,6 @@ import {
   filtersToSearchParams,
   formatLabel,
   getDistinctFilterOptions,
-  gridUnitLabel,
   ORIGIN_LABELS,
   SORT_OPTIONS,
   typeLabel,
@@ -83,25 +82,6 @@ function FilterControls({
           {options.categories.map((category) => (
             <option key={category} value={category}>
               {categoryLabel(category)}
-            </option>
-          ))}
-        </select>
-      </div>
-
-      <div className="filter-group">
-        <label className="field-label" htmlFor="filter-grid-unit">
-          Grid unit
-        </label>
-        <select
-          id="filter-grid-unit"
-          className="select"
-          value={filters.gridUnit}
-          onChange={(event) => update({ gridUnit: event.target.value })}
-        >
-          <option value="">All grid units</option>
-          {options.gridUnits.map((unit) => (
-            <option key={unit} value={String(unit)}>
-              {gridUnitLabel(unit)}
             </option>
           ))}
         </select>
@@ -318,7 +298,6 @@ export function ModelsPage({ models, route, navigate }: ModelsPageProps) {
   if (filters.q.trim()) chips.push({ key: "q", label: `Search: “${filters.q.trim()}”`, clear: () => update({ q: "" }) });
   if (filters.type) chips.push({ key: "type", label: `Type: ${typeLabel(filters.type)}`, clear: () => update({ type: "" }) });
   if (filters.category) chips.push({ key: "category", label: `Category: ${categoryLabel(filters.category)}`, clear: () => update({ category: "" }) });
-  if (filters.gridUnit) chips.push({ key: "gridUnit", label: `Grid unit: ${filters.gridUnit} mm`, clear: () => update({ gridUnit: "" }) });
   if (filters.width) chips.push({ key: "width", label: `Width: ${filters.width === "unknown" ? "Unknown" : filters.width}`, clear: () => update({ width: "" }) });
   if (filters.depth) chips.push({ key: "depth", label: `Depth: ${filters.depth === "unknown" ? "Unknown" : filters.depth}`, clear: () => update({ depth: "" }) });
   if (filters.height) chips.push({ key: "height", label: `Height: ${filters.height === "unknown" ? "Unknown" : `${filters.height}U`}`, clear: () => update({ height: "" }) });

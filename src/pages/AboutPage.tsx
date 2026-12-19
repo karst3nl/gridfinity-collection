@@ -10,9 +10,10 @@ interface AboutPageProps {
   models: ModelRecord[];
   catalog: Catalog;
   warnings: string[];
+  gridUnitMm: number;
 }
 
-export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
+export function AboutPage({ models, catalog, warnings, gridUnitMm }: AboutPageProps) {
   const { favorites } = useFavorites();
   const stats = useMemo(() => computeStats(models, favorites), [models, favorites]);
   const online = useOnlineStatus();
@@ -52,12 +53,8 @@ export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
               <dd>{stats.formats.map(formatLabel).join(", ") || "None"}</dd>
             </div>
             <div>
-              <dt>Grid units</dt>
-              <dd>
-                {(stats.gridUnits.length > 0 ? stats.gridUnits : [catalog.gridUnitMm])
-                  .map((unit) => `${unit} mm`)
-                  .join(", ")}
-              </dd>
+              <dt>Current grid</dt>
+              <dd>{gridUnitMm} mm</dd>
             </div>
             <div>
               <dt>Catalog warnings</dt>

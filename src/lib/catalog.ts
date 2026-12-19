@@ -21,7 +21,6 @@ export const DEFAULT_FILTERS: FilterState = {
   q: "",
   type: "",
   category: "",
-  gridUnit: "",
   width: "",
   depth: "",
   height: "",
@@ -346,7 +345,6 @@ export function filtersFromSearchParams(params: URLSearchParams): FilterState {
     q: params.get("q") ?? "",
     type: params.get("type") ?? "",
     category: params.get("category") ?? "",
-    gridUnit: params.get("gridUnit") ?? "",
     width: params.get("width") ?? "",
     depth: params.get("depth") ?? "",
     height: params.get("height") ?? "",
@@ -364,7 +362,6 @@ export function filtersToSearchParams(filters: FilterState): URLSearchParams {
   if (filters.q.trim()) params.set("q", filters.q.trim());
   if (filters.type) params.set("type", filters.type);
   if (filters.category) params.set("category", filters.category);
-  if (filters.gridUnit) params.set("gridUnit", filters.gridUnit);
   if (filters.width) params.set("width", filters.width);
   if (filters.depth) params.set("depth", filters.depth);
   if (filters.height) params.set("height", filters.height);
@@ -382,7 +379,6 @@ export function countActiveFilters(filters: FilterState): number {
   if (filters.q.trim()) count += 1;
   if (filters.type) count += 1;
   if (filters.category) count += 1;
-  if (filters.gridUnit) count += 1;
   if (filters.width) count += 1;
   if (filters.depth) count += 1;
   if (filters.height) count += 1;
@@ -394,13 +390,16 @@ export function countActiveFilters(filters: FilterState): number {
   return count;
 }
 
+export function filterModelsByGridUnit(models: ModelRecord[], gridUnitMm: number): ModelRecord[] {
+  return models.filter((model) => model.gridUnitMm === gridUnitMm);
+}
+
 export function filterModels(
   models: ModelRecord[],
   filters: FilterState,
   favoriteIds: ReadonlySet<string> = new Set(),
 ): ModelRecord[] {
   const tokens = normalizeSearchText(filters.q).split(" ").filter(Boolean);
-  const gridUnitFilter = asFiniteNumber(filters.gridUnit);
   const widthFilter = filters.width === "unknown" ? null : asFiniteNumber(filters.width);
   const depthFilter = filters.depth === "unknown" ? null : asFiniteNumber(filters.depth);
   const heightFilter = filters.height === "unknown" ? null : asFiniteNumber(filters.height);
@@ -408,7 +407,6 @@ export function filterModels(
   return models.filter((model) => {
     if (filters.type && model.type !== filters.type) return false;
     if (filters.category && model.category !== filters.category) return false;
-    if (filters.gridUnit && (gridUnitFilter === null || model.gridUnitMm !== gridUnitFilter)) return false;
     if (filters.width) {
       if (filters.width === "unknown") {
         if (model.grid.width !== null) return false;
@@ -516,7 +514,6 @@ export function computeStats(
 }
 
 export function getDistinctFilterOptions(models: ModelRecord[]) {
-  const gridUnits = new Set<number>();
   const widths = new Set<number>();
   const depths = new Set<number>();
   const heights = new Set<number>();
@@ -526,7 +523,6 @@ export function getDistinctFilterOptions(models: ModelRecord[]) {
   let hasUnknownDepth = false;
   let hasUnknownHeight = false;
   for (const model of models) {
-    if (Number.isFinite(model.gridUnitMm)) gridUnits.add(model.gridUnitMm);
     if (model.grid.width === null) hasUnknownWidth = true;
     else widths.add(model.grid.width);
     if (model.grid.depth === null) hasUnknownDepth = true;
@@ -538,7 +534,6 @@ export function getDistinctFilterOptions(models: ModelRecord[]) {
   }
   const numericSort = (a: number, b: number) => a - b;
   return {
-    gridUnits: Array.from(gridUnits).sort(numericSort),
     widths: Array.from(widths).sort(numericSort),
     depths: Array.from(depths).sort(numericSort),
     heights: Array.from(heights).sort(numericSort),

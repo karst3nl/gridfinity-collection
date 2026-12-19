@@ -30,6 +30,7 @@ import { Icon } from "../components/Icon";
 interface ImportPageProps {
   catalog: Catalog;
   online: boolean;
+  defaultGridUnitMm?: number;
 }
 
 type ScanStatus = "scanning" | "ready" | "error";
@@ -104,14 +105,14 @@ function makeClientId(): string {
   return `draft-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
-function emptyMetadata(fileName: string, format: string): DraftMetadata {
+function emptyMetadata(fileName: string, format: string, defaultGridUnitMm = 42): DraftMetadata {
   return {
     name: fileName.replace(/\.[^.]+$/, ""),
     type: "bin",
     category: "standard",
     projectFolder: "",
     description: "",
-    gridUnitMm: "42",
+    gridUnitMm: String(defaultGridUnitMm),
     gridWidth: "",
     gridDepth: "",
     gridHeight: "",
@@ -128,7 +129,7 @@ function emptyMetadata(fileName: string, format: string): DraftMetadata {
   };
 }
 
-export function ImportPage({ catalog, online }: ImportPageProps) {
+export function ImportPage({ catalog, online, defaultGridUnitMm = 42 }: ImportPageProps) {
   const defaults = useMemo(() => getDefaultRepoSettings(), []);
   const storedToken = useMemo(() => readStoredToken(), []);
   const [settings, setSettings] = useState<RepoSettings>({
@@ -319,7 +320,7 @@ export function ImportPage({ catalog, online }: ImportPageProps) {
         previewBytes: null,
         previewError: null,
         previewUrl: null,
-        metadata: emptyMetadata(file.name, formatInfo.format),
+        metadata: emptyMetadata(file.name, formatInfo.format, defaultGridUnitMm),
         scanStatus: "scanning",
         scanError: null,
         previewStatus: "idle",
@@ -368,6 +369,7 @@ export function ImportPage({ catalog, online }: ImportPageProps) {
           format: formatInfo.format,
           measured,
           productNames,
+          gridUnitMm: defaultGridUnitMm,
         });
         setDrafts((prev) =>
           prev.map((draft) =>
@@ -405,7 +407,7 @@ export function ImportPage({ catalog, online }: ImportPageProps) {
         );
       }
     },
-    [generatePreview],
+    [generatePreview, defaultGridUnitMm],
   );
 
   const handleFilesSelected = (fileList: FileList | File[]) => {

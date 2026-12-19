@@ -11,11 +11,12 @@ The Gridfinity Collection Database is a mobile-first web app for browsing the Gr
 ## Navigation
 
 - **Desktop/tablet (≥1024 px):** persistent sidebar with Dashboard, All Models, Bins, Baseplates, Inserts, Accessories, Favorites and About.
-- **Smartphone/tablet (<1024 px):** top bar with search link, online indicator and dark-mode toggle; bottom bar with Home, Models, Bins, Favorites and More. **More** opens a drawer with the complete navigation list.
+- **Smartphone/tablet (<1024 px):** fixed top bar with the global 42 mm / 50 mm grid switch, plus header with search link, online indicator and dark-mode toggle; bottom bar with Home, Models, Bins, Favorites and More. **More** opens a drawer with the complete navigation list.
+- **Global grid switch:** an iOS-style toggle fixed at the top edge of the screen switches the entire app between the 42 mm and 50 mm grid collections. The selection persists locally (`gridfinity.gridUnit.v1`).
 
 ## Dashboard
 
-- Shows collection statistics computed live from `public/data/catalog.json`: total models, counts by type (bins, baseplates, inserts, accessories) and number of file formats.
+- Shows collection statistics for the currently selected grid unit, computed live from `public/data/catalog.json`: total models, counts by type (bins, baseplates, inserts, accessories) and number of file formats.
 - **Global search** searches names, IDs, descriptions, categories, tags and formats; submitting jumps to the filtered model library.
 - **Quick access by type** links to Bins, Baseplates, Inserts and Accessories.
 - **Popular categories** shows model counts per catalog category (Standard, Modular, Specialized, Custom, Other).
@@ -33,7 +34,7 @@ Filters (all combinable with AND):
 
 - **Model type:** Bins, Baseplates, Inserts, Accessories
 - **Category:** Standard, Custom, Specialized, Modular, Other (derived from catalog)
-- **Grid size:** Width, Depth, Height (including Unknown where documented values are missing)
+- **Grid size:** Width, Depth, Height (including Unknown where documented values are missing) within the globally selected 42 mm or 50 mm grid
 - **File format:** available formats (STL, STEP); unavailable formats are marked “not in collection”
 - **Origin:** Unknown, Custom construction, External model
 - **More filters:** Favorites only, With preview image, With CAD files (STEP etc.)
@@ -62,7 +63,7 @@ Click any card to open its detail view:
 ## Favorites (device-local)
 
 - Tap the heart on any model card or detail page to add/remove a favorite.
-- Favorites are stored in the browser's LocalStorage (`gridfinity.favorites.v1`), survive page reloads on the same device/browser, and can be viewed in **Favorites** or filtered in the library.
+- Favorites are stored in the browser's LocalStorage (`gridfinity.favorites.v1`), survive page reloads on the same device/browser, and can be viewed in **Favorites** or filtered in the library. The Favorites page shows favorites for the currently selected grid unit.
 - **Favorites are device-specific and are not synchronized** between phones, tablets, browsers or computers. Clearing site data removes them.
 
 ## Dark mode
@@ -85,7 +86,7 @@ Click any card to open its detail view:
 - All source/author/license fields are `Unknown`; do not assume reuse rights.
 - Some dimensions/height units are documented as `Unknown` (e.g. pen holder, 4-jaw chuck holder, round trays); measured values are provided where available.
 - Public browsing is read-only. Maintainers can add new models via the **Add Model** page (`#/import`) with a GitHub personal access token; existing models cannot be edited or deleted in the app.
-- Insert models are absent (0 entries).
+- The catalog contains both 42 mm-grid and 50 mm-grid models; the global top toggle selects which grid the page displays.
 
 ## Adding new models (maintainers)
 
@@ -93,7 +94,7 @@ Open **Add Model** in the sidebar/drawer (or dashboard quick link):
 
 1. **GitHub connection:** enter a fine-grained personal access token for this repository with **Contents: Read and write** and click **Test connection**. Owner/repo/branch are pre-filled from the GitHub Pages URL. The token is sent only to `api.github.com`; it is kept in sessionStorage by default and only saved in LocalStorage if you tick “Remember token” (clear it with **Clear token**).
 2. **Select files:** drop or choose one or more STL/STEP/CAD files (max 95 MB each).
-   - STL files are parsed locally for exact bounding-box dimensions; STEP files are scanned for approximate point extents and product names. Other supported formats get manual metadata.
+   - STL files are parsed locally for exact bounding-box dimensions; STEP files are scanned for approximate point extents and product names. Other supported formats get manual metadata. The draft grid unit defaults to the currently selected global grid (42 mm or 50 mm).
 3. **Review drafts:** each file gets a suggested standardized filename (`gf_<type>_<width>x<depth>_<height>u_<description>[_v<version>].<ext>`), target folder, next stable catalog ID, tags and a browser-rendered isometric preview. Edit name, type, category, project folder (modular baseplates), description, grid, version, tags, source/license and notes as needed.
    - Duplicate SHA-256 hashes, existing target paths, invalid grid input, invalid URLs or missing fields are shown in red and block the commit. Remove unwanted drafts with the trash button.
 4. **Commit & push:** review the commit message, confirm the checkbox, and click **Commit & Push to GitHub**. The app fetches the latest branch state, validates again, uploads model file(s), preview PNG(s) and updated `public/data/catalog.json` as one atomic commit and updates the branch without force-push. The UI shows progress and the new commit link; the GitHub Pages workflow then rebuilds the site (wait for it, then reload the app).

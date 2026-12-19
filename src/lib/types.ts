@@ -100,7 +100,6 @@ export interface FilterState {
   q: string;
   type: string;
   category: string;
-  gridUnit: string;
   width: string;
   depth: string;
   height: string;

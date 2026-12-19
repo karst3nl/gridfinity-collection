@@ -2,10 +2,11 @@ import { useEffect, useMemo, type ReactNode } from "react";
 import { Layout } from "./components/Layout";
 import { FavoritesProvider, useFavorites } from "./hooks/useFavorites";
 import { useCatalog } from "./hooks/useCatalog";
+import { useGridUnit } from "./hooks/useGridUnit";
 import { useHashRoute } from "./hooks/useHashRoute";
 import { useOnlineStatus } from "./hooks/useOnlineStatus";
 import { useTheme } from "./hooks/useTheme";
-import { computeStats, getModelById } from "./lib/catalog";
+import { computeStats, filterModelsByGridUnit, getModelById } from "./lib/catalog";
 import { AboutPage } from "./pages/AboutPage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { FavoritesPage } from "./pages/FavoritesPage";
@@ -52,10 +53,19 @@ function AppShell() {
   const online = useOnlineStatus();
   const catalogState = useCatalog();
   const { favorites } = useFavorites();
+  const availableGridUnits = useMemo(
+    () => Array.from(new Set(catalogState.models.map((model) => model.gridUnitMm))),
+    [catalogState.models],
+  );
+  const { gridUnitMm, gridUnits, setGridUnit, toggleGridUnit } = useGridUnit(availableGridUnits);
+  const visibleModels = useMemo(
+    () => filterModelsByGridUnit(catalogState.models, gridUnitMm),
+    [catalogState.models, gridUnitMm],
+  );
 
   const stats = useMemo(
-    () => computeStats(catalogState.models, favorites),
-    [catalogState.models, favorites],
+    () => computeStats(visibleModels, favorites),
+    [visibleModels, favorites],
   );
 
   useEffect(() => {
@@ -80,7 +90,8 @@ function AppShell() {
   } else if (route.path === "/") {
     content = (
       <DashboardPage
-        models={catalogState.models}
+        models={visibleModels}
+        gridUnitMm={gridUnitMm}
         catalogName={catalogState.catalog.catalogName}
         onSearch={(query) => {
           const params = new URLSearchParams();
@@ -91,17 +102,24 @@ function AppShell() {
       />
     );
   } else if (route.path === "/models") {
-    content = <ModelsPage models={catalogState.models} route={route} navigate={navigate} />;
+    content = <ModelsPage models={visibleModels} route={route} navigate={navigate} />;
   } else if (route.path === "/favorites") {
-    content = <FavoritesPage models={catalogState.models} />;
+    content = <FavoritesPage models={visibleModels} gridUnitMm={gridUnitMm} />;
   } else if (route.path === "/import") {
-    content = <ImportPage catalog={catalogState.catalog} online={online} />;
+    content = (
+      <ImportPage
+        catalog={catalogState.catalog}
+        online={online}
+        defaultGridUnitMm={gridUnitMm}
+      />
+    );
   } else if (route.path === "/about") {
     content = (
       <AboutPage
-        models={catalogState.models}
+        models={visibleModels}
         catalog={catalogState.catalog}
         warnings={catalogState.warnings}
+        gridUnitMm={gridUnitMm}
       />
     );
   } else if (route.path.startsWith("/model/")) {
@@ -112,12 +130,12 @@ function AppShell() {
     } catch {
       modelId = rawId;
     }
-    const model = getModelById(catalogState.models, modelId);
+    const model = getModelById(visibleModels, modelId);
     content = (
       <ModelDetailPage
         model={model}
         modelId={modelId}
-        models={catalogState.models}
+        models={visibleModels}
         online={online}
       />
     );
@@ -144,6 +162,10 @@ function AppShell() {
       stats={stats}
       theme={theme}
       onToggleTheme={toggleTheme}
+      gridUnitMm={gridUnitMm}
+      gridUnits={gridUnits}
+      onSelectGridUnit={setGridUnit}
+      onToggleGridUnit={toggleGridUnit}
       online={online}
     >
       {content}

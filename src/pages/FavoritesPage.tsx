@@ -7,10 +7,11 @@ import { ModelCard } from "../components/ModelCard";
 
 interface FavoritesPageProps {
   models: ModelRecord[];
+  gridUnitMm: number;
 }
 
-export function FavoritesPage({ models }: FavoritesPageProps) {
-  const { favorites, count } = useFavorites();
+export function FavoritesPage({ models, gridUnitMm }: FavoritesPageProps) {
+  const { favorites } = useFavorites();
   const favoriteModels = useMemo(
     () => sortModels(models.filter((model) => favorites.has(model.id)), "id-asc"),
     [models, favorites],
@@ -20,16 +21,18 @@ export function FavoritesPage({ models }: FavoritesPageProps) {
     <div className="page favorites-page">
       <header className="page-header">
         <div>
-          <span className="eyebrow">Personal collection</span>
+          <span className="eyebrow">Personal collection · {gridUnitMm} mm Grid</span>
           <h1>Favorites</h1>
           <p className="page-subtitle">
-            Your saved models for quick access. Favorites are stored locally in this browser and are not synced
-            between devices.
+            Your saved models in the {gridUnitMm} mm grid for quick access. Favorites are stored locally in this
+            browser and are not synced between devices.
           </p>
         </div>
         <div className="device-pill" title="Favorites are device-specific">
           <Icon name="shield" size={16} />
-          <span>Device-local · {count} saved</span>
+          <span>
+            Device-local · {favoriteModels.length} in {gridUnitMm} mm Grid
+          </span>
         </div>
       </header>
 

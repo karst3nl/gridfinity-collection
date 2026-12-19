@@ -8,6 +8,7 @@ import {
   DEFAULT_FILTERS,
   filterAndSortModels,
   filterModels,
+  filterModelsByGridUnit,
   filtersFromSearchParams,
   filtersToSearchParams,
   formatBytes,
@@ -262,9 +263,9 @@ describe("search, filters and sorting", () => {
     expect(filterModels(models, makeFilters({ type: "baseplate" })).length).toBeGreaterThanOrEqual(31);
     expect(filterModels(models, makeFilters({ type: "accessory" })).length).toBeGreaterThanOrEqual(1);
     expect(filterModels(models, makeFilters({ category: "modular" })).length).toBeGreaterThanOrEqual(29);
-    expect(filterModels(models, makeFilters({ gridUnit: "42" })).length).toBeGreaterThanOrEqual(125);
-    expect(filterModels(models, makeFilters({ gridUnit: "50" })).length).toBeGreaterThanOrEqual(55);
-    expect(filterModels(models, makeFilters({ gridUnit: "50", type: "bin" })).length).toBeGreaterThanOrEqual(36);
+    expect(filterModelsByGridUnit(models, 42).length).toBeGreaterThanOrEqual(125);
+    expect(filterModelsByGridUnit(models, 50).length).toBeGreaterThanOrEqual(55);
+    expect(filterModelsByGridUnit(models, 50).filter((m) => m.type === "bin").length).toBeGreaterThanOrEqual(36);
     expect(
       filterModels(models, makeFilters({ type: "baseplate", width: "4", depth: "5", format: "stl" })).length,
     ).toBeGreaterThanOrEqual(3);
@@ -308,7 +309,6 @@ describe("search, filters and sorting", () => {
     const options = getDistinctFilterOptions(models);
     expect(options.widths).toContain(1);
     expect(options.widths).toContain(7);
-    expect(options.gridUnits).toEqual(expect.arrayContaining([42, 50]));
     expect(options.hasUnknownWidth).toBe(true);
     expect(options.hasUnknownDepth).toBe(true);
     expect(options.hasUnknownHeight).toBe(true);
@@ -323,7 +323,6 @@ describe("search, filters and sorting", () => {
       q: "baseplate",
       type: "baseplate",
       category: "modular",
-      gridUnit: "50",
       width: "4",
       depth: "5",
       height: "unknown",
@@ -336,7 +335,7 @@ describe("search, filters and sorting", () => {
     const params = filtersToSearchParams(filters);
     const parsed = filtersFromSearchParams(params);
     expect(parsed).toEqual(filters);
-    expect(countActiveFilters(parsed)).toBe(11);
+    expect(countActiveFilters(parsed)).toBe(10);
     expect(filtersToSearchParams(DEFAULT_FILTERS).toString()).toBe("");
   });
 

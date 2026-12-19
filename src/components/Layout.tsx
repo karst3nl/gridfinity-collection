@@ -11,6 +11,10 @@ interface LayoutProps {
   };
   theme: "light" | "dark";
   onToggleTheme: () => void;
+  gridUnitMm: number;
+  gridUnits: number[];
+  onSelectGridUnit: (unit: number) => void;
+  onToggleGridUnit: () => void;
   online: boolean;
   children: ReactNode;
 }
@@ -55,8 +59,22 @@ function BrandMark({ size = 34 }: { size?: number }) {
   );
 }
 
-export function Layout({ route, stats, theme, onToggleTheme, online, children }: LayoutProps) {
+export function Layout({
+  route,
+  stats,
+  theme,
+  onToggleTheme,
+  gridUnitMm,
+  gridUnits,
+  onSelectGridUnit,
+  onToggleGridUnit,
+  online,
+  children,
+}: LayoutProps) {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const lowerUnit = gridUnits.includes(42) ? 42 : gridUnits[0] ?? 42;
+  const upperUnit = gridUnits.includes(50) ? 50 : gridUnits[gridUnits.length - 1] ?? 50;
+  const toggleChecked = gridUnitMm === upperUnit;
 
   useEffect(() => {
     setDrawerOpen(false);
@@ -98,6 +116,40 @@ export function Layout({ route, stats, theme, onToggleTheme, online, children }:
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
+
+      <header className="grid-switch-bar" data-testid="grid-switch-bar" data-grid-unit={gridUnitMm}>
+        <div className="grid-switch" role="group" aria-label="Grid size selector">
+          <button
+            type="button"
+            className={`grid-switch__label${gridUnitMm === lowerUnit ? " grid-switch__label--active" : ""}`}
+            onClick={() => onSelectGridUnit(lowerUnit)}
+            aria-pressed={gridUnitMm === lowerUnit}
+          >
+            {lowerUnit} mm Grid
+          </button>
+          <label className="ios-toggle" title={`Switch between ${lowerUnit} mm and ${upperUnit} mm grid`}>
+            <input
+              type="checkbox"
+              role="switch"
+              data-testid="grid-unit-toggle"
+              aria-label={`Grid size: switch between ${lowerUnit} mm and ${upperUnit} mm`}
+              checked={toggleChecked}
+              onChange={onToggleGridUnit}
+            />
+            <span className="ios-toggle__track" aria-hidden="true">
+              <span className="ios-toggle__thumb" />
+            </span>
+          </label>
+          <button
+            type="button"
+            className={`grid-switch__label${gridUnitMm === upperUnit ? " grid-switch__label--active" : ""}`}
+            onClick={() => onSelectGridUnit(upperUnit)}
+            aria-pressed={gridUnitMm === upperUnit}
+          >
+            {upperUnit} mm Grid
+          </button>
+        </div>
+      </header>
 
       <aside className="sidebar" aria-label="Primary navigation">
         <a className="sidebar__brand" href="#/" aria-label="Gridfinity Collection dashboard">

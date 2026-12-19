@@ -14,6 +14,7 @@ import { SearchBar } from "../components/SearchBar";
 
 interface DashboardPageProps {
   models: ModelRecord[];
+  gridUnitMm: number;
   catalogName: string;
   onSearch: (query: string) => void;
   onNavigate: (path: string, params?: URLSearchParams) => void;
@@ -40,7 +41,7 @@ const TYPE_DESCRIPTIONS: Record<string, string> = {
   accessory: "Clips, labels, magnets and other accessories.",
 };
 
-export function DashboardPage({ models, catalogName, onSearch, onNavigate }: DashboardPageProps) {
+export function DashboardPage({ models, gridUnitMm, catalogName, onSearch, onNavigate }: DashboardPageProps) {
   const { favorites } = useFavorites();
   const [query, setQuery] = useState("");
   const stats = useMemo(() => computeStats(models, favorites), [models, favorites]);
@@ -67,7 +68,7 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
     <div className="page dashboard-page">
       <section className="hero" aria-labelledby="dashboard-title">
         <div className="hero__content">
-          <span className="eyebrow">Local-first Gridfinity database</span>
+          <span className="eyebrow">Local-first Gridfinity database · {gridUnitMm} mm Grid</span>
           <h1 id="dashboard-title">{catalogName}</h1>
           <p className="hero__lead">
             Browse the complete model collection with search, filters, dimensions, source status and direct
@@ -102,7 +103,7 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
             <Icon name="grid" size={15} /> {stats.total} model files
           </span>
           <span>
-            <Icon name="grid" size={15} /> {stats.gridUnits.length > 0 ? `${stats.gridUnits.join(" / ")} mm grids` : "Grid unknown"}
+            <Icon name="grid" size={15} /> {gridUnitMm} mm Grid
           </span>
           <span>
             <Icon name="file" size={15} /> {stats.formats.map(formatLabel).join(" · ") || "No formats"}
@@ -240,7 +241,7 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
           no backend and no tracking. All source and license fields are documented as <strong>Unknown</strong>{" "}
           where no verified information exists.{" "}
           <span className="muted">
-            Grid units: {stats.gridUnits.length > 0 ? stats.gridUnits.map((unit) => `${unit} mm`).join(" / ") : "Unknown"}.
+            Current grid: {gridUnitMm} mm. Switch between 42 mm and 50 mm at the top of the screen.
           </span>
         </p>
       </section>

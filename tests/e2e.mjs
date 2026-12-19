@@ -187,27 +187,42 @@ async function main() {
   assert.ok(fs.existsSync(path.join(DIST, "index.html")), "Run npm run build before npm run test:e2e");
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "catalog.json"), "utf8"));
   verifyDistAssets(catalog);
-  const totalModels = catalog.models.length;
-  const typeCount = (type) => catalog.models.filter((model) => model.type === type).length;
-  const formatCount = new Set(catalog.models.flatMap((model) => model.formats.map((format) => format.toLowerCase()))).size;
-  const stepModelCount = catalog.models.filter((model) => model.formats.includes("step")).length;
-  const previewModelCount = catalog.models.filter((model) => model.preview).length;
+  const allModels = catalog.models;
+  const gridUnitOf = (model) => Number(model.gridUnitMm ?? catalog.gridUnitMm ?? 42);
+  const modelsForGridUnit = (unit) => allModels.filter((model) => gridUnitOf(model) === unit);
+  const summarizeGridUnit = (unit) => {
+    const models = modelsForGridUnit(unit);
+    return {
+      total: models.length,
+      bin: models.filter((model) => model.type === "bin").length,
+      baseplate: models.filter((model) => model.type === "baseplate").length,
+      insert: models.filter((model) => model.type === "insert").length,
+      accessory: models.filter((model) => model.type === "accessory").length,
+      formatCount: new Set(models.flatMap((model) => model.formats.map((format) => format.toLowerCase()))).size,
+    };
+  };
+  const activeGridUnit = 42;
+  const activeModels = modelsForGridUnit(activeGridUnit);
+  const gridUnitSummary = {
+    42: summarizeGridUnit(42),
+    50: summarizeGridUnit(50),
+  };
+  const totalModels = activeModels.length;
+  const typeCount = (type) => activeModels.filter((model) => model.type === type).length;
+  const formatCount = new Set(activeModels.flatMap((model) => model.formats.map((format) => format.toLowerCase()))).size;
+  const stepModelCount = activeModels.filter((model) => model.formats.includes("step")).length;
+  const previewModelCount = activeModels.filter((model) => model.preview).length;
   const toolPhotoCount = new Set(
-    catalog.models.flatMap((model) => (model.relatedFiles ?? []).filter((item) => item.kind === "tool-photo").map((item) => item.path)),
+    activeModels.flatMap((model) => (model.relatedFiles ?? []).filter((item) => item.kind === "tool-photo").map((item) => item.path)),
   ).size;
   const maxBinNumber = Math.max(
     0,
-    ...catalog.models
+    ...allModels
       .filter((model) => model.id.startsWith("GF-BIN-"))
       .map((model) => Number(model.id.slice("GF-BIN-".length))),
   );
   const nextBinId = `GF-BIN-${String(maxBinNumber + 1).padStart(4, "0")}`;
   const nextBinId2 = `GF-BIN-${String(maxBinNumber + 2).padStart(4, "0")}`;
-  const gridUnitCounts = {};
-  for (const model of catalog.models) {
-    const unit = String(model.gridUnitMm ?? catalog.gridUnitMm ?? 42);
-    gridUnitCounts[unit] = (gridUnitCounts[unit] ?? 0) + 1;
-  }
 
   const { server, baseUrl } = await startPagesServer();
   const executablePath = findChromiumExecutable();
@@ -272,6 +287,37 @@ async function main() {
       await page.screenshot({ path: path.join(SCREENSHOT_DIR, "dashboard-desktop.png"), fullPage: true });
     }
 
+    // Global iOS-style grid switch affects the whole page and persists
+    const gridSwitch = page.locator(".grid-switch-bar");
+    const gridToggle = page.locator(".ios-toggle");
+    const switchBox = await gridSwitch.boundingBox();
+    check(Boolean(switchBox && switchBox.y === 0), "grid switch bar is pinned to the top edge of the screen");
+    check(await gridToggle.isVisible(), "iOS-style grid toggle is visible");
+    check(!(await page.locator('[data-testid="grid-unit-toggle"]').isChecked()), "default grid switch is set to 42 mm");
+    check((await gridSwitch.getAttribute("data-grid-unit")) === "42", "grid switch exposes the active 42 mm grid");
+    await gridToggle.click();
+    await waitFor(async () => (await statValue(page, "Total models")) === String(gridUnitSummary[50].total), { message: "50 mm dashboard stats" });
+    check((await statValue(page, "Bins")) === String(gridUnitSummary[50].bin), "50 mm switch updates dashboard bins");
+    check((await statValue(page, "Baseplates")) === String(gridUnitSummary[50].baseplate), "50 mm switch updates dashboard baseplates");
+    check((await statValue(page, "Inserts")) === String(gridUnitSummary[50].insert), "50 mm switch updates dashboard inserts");
+    check((await statValue(page, "Accessories")) === String(gridUnitSummary[50].accessory), "50 mm switch updates dashboard accessories");
+    check((await page.locator('[data-testid="grid-unit-toggle"]').isChecked()), "switch is on for 50 mm grid");
+    check((await page.evaluate(() => localStorage.getItem("gridfinity.gridUnit.v1"))) === "50", "grid selection is stored locally");
+    await page.getByRole("link", { name: /All Models/ }).first().click();
+    await waitForCardCount(page, gridUnitSummary[50].total);
+    check(
+      (await page.locator(".result-count").textContent())?.includes(`of ${gridUnitSummary[50].total}`),
+      "50 mm switch filters the model library",
+    );
+    check((await page.locator('[data-testid="model-card"]').first().textContent())?.includes("50 mm Grid"), "cards show the active 50 mm grid unit");
+    check((await page.locator("#filter-grid-unit").count()) === 0, "grid unit selector is no longer a library filter");
+    await page.locator(".ios-toggle").click();
+    await waitForCardCount(page, totalModels);
+    check((await page.locator('[data-testid="model-card"]').first().textContent())?.includes("42 mm Grid"), "switching back shows 42 mm models");
+    await page.goto(baseUrl, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector(".hero h1");
+    await waitFor(async () => (await statValue(page, "Total models")) === String(totalModels), { message: "back to 42 mm dashboard" });
+
     // Global dashboard search
     await page.getByLabel("Global model search").fill("screw organizer");
     await page.getByLabel("Global model search").press("Enter");
@@ -297,21 +343,6 @@ async function main() {
     check(page.url().includes("type=baseplate") && page.url().includes("width=4") && page.url().includes("depth=5"), "filters are represented in URL query");
     check((await page.locator(".active-chip").count()) === 4, "active filter chips are rendered");
     await page.locator("#filters-reset").click();
-    await waitForCardCount(page, totalModels);
-
-    await page.locator("#filter-grid-unit").selectOption("50");
-    await waitForCardCount(page, gridUnitCounts["50"] ?? 0);
-    check(
-      (await page.locator(".result-count").textContent())?.includes(`Showing ${gridUnitCounts["50"] ?? 0} of ${totalModels}`),
-      "grid unit filter shows only 50 mm-grid models",
-    );
-    await page.locator("#filter-grid-unit").selectOption("42");
-    await waitForCardCount(page, gridUnitCounts["42"] ?? 0);
-    check(
-      (await page.locator(".result-count").textContent())?.includes(`Showing ${gridUnitCounts["42"] ?? 0} of ${totalModels}`),
-      "grid unit filter shows only 42 mm-grid models",
-    );
-    await page.locator("#filter-grid-unit").selectOption("");
     await waitForCardCount(page, totalModels);
 
     await page.locator('label[for="filter-cad"]').click();
@@ -518,6 +549,9 @@ async function main() {
     check(await mobile.locator(".bottom-nav").isVisible(), "mobile bottom navigation is visible");
     check(!(await mobile.locator(".sidebar").isVisible()), "desktop sidebar is hidden on mobile");
     check(await mobile.locator(".mobile-header").isVisible(), "mobile top header is visible");
+    check(await mobile.locator(".grid-switch-bar").isVisible(), "grid switch bar is visible on mobile");
+    const mobileSwitchBox = await mobile.locator(".grid-switch-bar").boundingBox();
+    check(Boolean(mobileSwitchBox && mobileSwitchBox.y === 0), "mobile grid switch is pinned to the top edge");
     const overflowDashboard = await mobile.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1);
     check(overflowDashboard, "dashboard has no horizontal overflow at 360px width");
     if (SCREENSHOT_DIR) {
@@ -818,7 +852,7 @@ async function main() {
     check(JSON.stringify(treePaths) === JSON.stringify(expectedPaths), "git tree contains model files, previews and catalog JSON at expected paths");
     const catalogEntry = mockRequests.tree.tree.find((entry) => entry.path === "public/data/catalog.json");
     const updatedCatalog = JSON.parse(mockBlobs.get(catalogEntry.sha).toString("utf8"));
-    check(updatedCatalog.models.length === totalModels + 2, `committed catalog contains ${totalModels + 2} models`);
+    check(updatedCatalog.models.length === allModels.length + 2, `committed catalog contains ${allModels.length + 2} models`);
     const newStlEntry = updatedCatalog.models.find((model) => model.id === nextBinId);
     const newStepEntry = updatedCatalog.models.find((model) => model.id === nextBinId2);
     check(newStlEntry?.files.stl === "bins/custom/gf_bin_2x3_6u_custom-test-box.stl" && newStlEntry?.preview === `assets/images/previews/${nextBinId}.png`, "new STL catalog entry has correct file and preview path");
