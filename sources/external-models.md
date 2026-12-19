@@ -50,8 +50,13 @@ Technical exporter strings in STEP/STL headers (Open CASCADE 8.0, Autodesk Trans
 | [gf_bin_3x1x1_round-tray.stl](../bins/custom/gf_bin_3x1x1_round-tray.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: STLB ATF (Autodesk exporter) or empty header. |
 | [gf_bin_2x1_5u_digital-angle-gauge_v1.step](../bins/specialized/gf_bin_2x1_5u_digital-angle-gauge_v1.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: ST-DEVELOPER v20.1 / Autodesk Translation Framework v15.8.0.0, author empty. Embedded product names: "digitaler-winkelmesser v1", "Gridfinity bin 2x1x5". |
 | [gf_bin_3x1_5u_laser-distance-meter_v1.step](../bins/specialized/gf_bin_3x1_5u_laser-distance-meter_v1.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: ST-DEVELOPER v20.1 / Autodesk Translation Framework v15.8.0.0, author empty. Embedded product names: "laser-entfernungsmesser v1", "Gridfinity bin 3x1x5". |
+| [gf_bin_3x4_3u_red-wire-cutters.step](../bins/specialized/gf_bin_3x4_3u_red-wire-cutters.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: Open CASCADE. Approx. coordinate extent: 125.5 × 167.5 × 21.17 mm. |
+| [gf_bin_3x5_4.5u_jokari-zange.step](../bins/specialized/gf_bin_3x5_4.5u_jokari-zange.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: Open CASCADE. Approx. coordinate extent: 125.5 × 209.5 × 31.17 mm. |
+| [gf_bin_3x6_4.5u_blue-crimping-tool.step](../bins/specialized/gf_bin_3x6_4.5u_blue-crimping-tool.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: Open CASCADE. Approx. coordinate extent: 125.5 × 251.5 × 31.17 mm. |
 | [gf_bin_4-jaw-chuck-holder.stl](../bins/specialized/gf_bin_4-jaw-chuck-holder.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: "SolidCraft STL <original-name>". |
 | [gf_bin_4x4_lathe-gears.stl](../bins/specialized/gf_bin_4x4_lathe-gears.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: "SolidCraft STL <original-name>". |
+| [gf_bin_4x6_4.5u_black-wire-stripper.step](../bins/specialized/gf_bin_4x6_4.5u_black-wire-stripper.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: Open CASCADE. Approx. coordinate extent: 167.5 × 251.5 × 31.17 mm. |
+| [gf_bin_4x6_red-pipe-cutter.step](../bins/specialized/gf_bin_4x6_red-pipe-cutter.step) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. STEP header: Open CASCADE. Approx. coordinate extent: 171.13 × 251.5 × 33.17 mm. Notes: Measured mesh footprint 167.5 × 251.5 mm maps to 4×6 grid cells; height omitted because 33.17 mm does not map cleanly to a Gridfinity height unit. |
 | [gf_bin_5x5_lathe-accessories-2.stl](../bins/specialized/gf_bin_5x5_lathe-accessories-2.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: "SolidCraft STL <original-name>". |
 | [gf_bin_5x6_lathe-accessories-1.stl](../bins/specialized/gf_bin_5x6_lathe-accessories-1.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: "SolidCraft STL <original-name>". |
 | [gf_bin_6x6_lathe-faceplate.stl](../bins/specialized/gf_bin_6x6_lathe-faceplate.stl) | Unknown | Unknown | Unknown | Unknown | No author or source recorded. Binary STL header: "SolidCraft STL <original-name>". |
@@ -105,7 +110,7 @@ Technical exporter strings in STEP/STL headers (Open CASCADE 8.0, Autodesk Trans
 
 ## Notes
 
-- **Model count:** 94 model files (51 STL, 43 STEP) are listed above.
+- **Model count:** 99 model files (51 STL, 48 STEP) are listed above.
 - **Project grouping:** modular baseplate sets (3 projects) share the Gridfinity Layout Tool generator reference; their original print guides and assembly maps are kept in the project folders.
 - **License status:** all models are `Unknown` at file level. See the root `LICENSE` notice and the License section of `README.md`. Do not assume that a license from one model applies to another.
 - **How to update:** when a source or license becomes known, replace `Unknown` with the verified information and record whether any modifications were made. Do not invent missing metadata.

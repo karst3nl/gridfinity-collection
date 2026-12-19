@@ -6,7 +6,7 @@
 
 [![Live Web App](https://img.shields.io/badge/Live_Demo-karst3nl.github.io%2Fgridfinity--collection-0f766e?style=flat-square&logo=githubpages&logoColor=white)](https://karst3nl.github.io/gridfinity-collection/)
 [![Deploy](https://github.com/karst3nl/gridfinity-collection/actions/workflows/deploy.yml/badge.svg)](https://github.com/karst3nl/gridfinity-collection/actions/workflows/deploy.yml)
-![Models](https://img.shields.io/badge/models-94-0f766e?style=flat-square)
+![Models](https://img.shields.io/badge/models-99-0f766e?style=flat-square)
 ![Formats](https://img.shields.io/badge/formats-STL%20%7C%20STEP-0f766e?style=flat-square)
 
 <a href="https://karst3nl.github.io/gridfinity-collection/">
@@ -17,9 +17,9 @@
 
 ## Overview
 
-A documented collection of **94 Gridfinity models** (51 STL, 43 STEP) organized by type, paired with a static React web app that turns the catalog into a searchable model library.
+A documented collection of **99 Gridfinity models** (51 STL, 48 STEP) organized by type, paired with a static React web app that turns the catalog into a searchable model library.
 
-- **Bins (62):** standard 6U/8U labeled and unlabeled bins, custom round trays and catch-all, specialized tool and part holders.
+- **Bins (67):** standard 6U/8U labeled and unlabeled bins, custom round trays and catch-all, specialized tool and part holders.
 - **Baseplates (31):** standard single-piece plates plus three modular, padded multi-piece sets with their original print guides and assembly maps.
 - **Inserts (0):** dividers, organizers and custom inserts (folders are prepared for future additions).
 - **Accessories (1):** desk baseplate holder. Folders for magnets, clips and labels are prepared for future additions.
@@ -31,7 +31,7 @@ All original model files are preserved byte-identical and were only renamed and 
 ## Models
 
 <!-- AUTO-GENERATED-CATALOG:START -->
-_Auto-generated from the repository files by `scripts/generate_catalog.py` — 94 models (51 STL · 43 STEP). `—` marks values not stated in the filename; measured dimensions are documented in [docs/inventory.md](docs/inventory.md)._
+_Auto-generated from the repository files by `scripts/generate_catalog.py` — 99 models (51 STL · 48 STEP). `—` marks values not stated in the filename; measured dimensions are documented in [docs/inventory.md](docs/inventory.md)._
 
 <details>
 <summary><strong>Bins / Standard</strong> · 45 files</summary>
@@ -103,14 +103,19 @@ _Auto-generated from the repository files by `scripts/generate_catalog.py` — 9
 </details>
 
 <details>
-<summary><strong>Bins / Specialized</strong> · 9 files</summary>
+<summary><strong>Bins / Specialized</strong> · 14 files</summary>
 
 | Model | Grid | Height | Format |
 | --- | --- | --- | --- |
 | [gf_bin_2x1_5u_digital-angle-gauge_v1.step](bins/specialized/gf_bin_2x1_5u_digital-angle-gauge_v1.step) | 2x1 | 5U | STEP |
 | [gf_bin_3x1_5u_laser-distance-meter_v1.step](bins/specialized/gf_bin_3x1_5u_laser-distance-meter_v1.step) | 3x1 | 5U | STEP |
+| [gf_bin_3x4_3u_red-wire-cutters.step](bins/specialized/gf_bin_3x4_3u_red-wire-cutters.step) | 3x4 | 3U | STEP |
+| [gf_bin_3x5_4.5u_jokari-zange.step](bins/specialized/gf_bin_3x5_4.5u_jokari-zange.step) | 3x5 | — | STEP |
+| [gf_bin_3x6_4.5u_blue-crimping-tool.step](bins/specialized/gf_bin_3x6_4.5u_blue-crimping-tool.step) | 3x6 | — | STEP |
 | [gf_bin_4-jaw-chuck-holder.stl](bins/specialized/gf_bin_4-jaw-chuck-holder.stl) | — | — | STL |
 | [gf_bin_4x4_lathe-gears.stl](bins/specialized/gf_bin_4x4_lathe-gears.stl) | 4x4 | — | STL |
+| [gf_bin_4x6_4.5u_black-wire-stripper.step](bins/specialized/gf_bin_4x6_4.5u_black-wire-stripper.step) | 4x6 | — | STEP |
+| [gf_bin_4x6_red-pipe-cutter.step](bins/specialized/gf_bin_4x6_red-pipe-cutter.step) | 4x6 | — | STEP |
 | [gf_bin_5x5_lathe-accessories-2.stl](bins/specialized/gf_bin_5x5_lathe-accessories-2.stl) | 5x5 | — | STL |
 | [gf_bin_5x6_lathe-accessories-1.stl](bins/specialized/gf_bin_5x6_lathe-accessories-1.stl) | 5x6 | — | STL |
 | [gf_bin_6x6_lathe-faceplate.stl](bins/specialized/gf_bin_6x6_lathe-faceplate.stl) | 6x6 | — | STL |

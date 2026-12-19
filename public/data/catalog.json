@@ -5873,6 +5873,317 @@
       ],
       "cadRole": "STL print mesh",
       "originalPath": "desk/baseplate-holder-desk.stl"
+    },
+    {
+      "id": "GF-BIN-0063",
+      "name": "Black Wire Stripper 4×6 4.5U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Black Wire Stripper.",
+      "grid": {
+        "width": 4,
+        "depth": 6,
+        "height": 4.5
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 251.5,
+        "heightMm": 31.17,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_4x6_4.5u_black-wire-stripper.step"
+      },
+      "sizeBytes": 2616863,
+      "sha256": "664ae73387dc9952b39ab9a1ae12fce4ed9344c2d149d84e5ecf916f154eaeb6",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "black-wire-stripper",
+        "wire-stripper",
+        "4-5u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0063.png",
+      "project": null,
+      "relatedFiles": [
+        {
+          "label": "Black wire stripper",
+          "path": "assets/images/tool-photos/GF-BIN-0063.jpeg",
+          "format": "jpeg",
+          "kind": "tool-photo"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Black Wire Stripper.step"
+    },
+    {
+      "id": "GF-BIN-0064",
+      "name": "Blue Crimping Tool 3×6 4.5U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Blue Crimping Tool.",
+      "grid": {
+        "width": 3,
+        "depth": 6,
+        "height": 4.5
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 251.5,
+        "heightMm": 31.17,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_3x6_4.5u_blue-crimping-tool.step"
+      },
+      "sizeBytes": 2132390,
+      "sha256": "6707091eae82e097190907f48557e12bdd9672e941106096afb7a6190338ebd2",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "blue-crimping-tool",
+        "crimping-tool",
+        "4-5u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0064.png",
+      "project": null,
+      "relatedFiles": [
+        {
+          "label": "Blue crimping tool",
+          "path": "assets/images/tool-photos/GF-BIN-0064.jpeg",
+          "format": "jpeg",
+          "kind": "tool-photo"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Blue Crimping Tool.step"
+    },
+    {
+      "id": "GF-BIN-0065",
+      "name": "Jokari Zange 3×5 4.5U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Jokari Zange.",
+      "grid": {
+        "width": 3,
+        "depth": 5,
+        "height": 4.5
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 209.5,
+        "heightMm": 31.17,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_3x5_4.5u_jokari-zange.step"
+      },
+      "sizeBytes": 1942054,
+      "sha256": "672d3b3ee746f6df698b2619aeec139e1e83e41597e66e52cbb2ee1bdc3b8dc8",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "jokari-zange",
+        "jokari",
+        "4-5u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0065.png",
+      "project": null,
+      "relatedFiles": [
+        {
+          "label": "Jokari wire stripper (Zange)",
+          "path": "assets/images/tool-photos/GF-BIN-0065.jpeg",
+          "format": "jpeg",
+          "kind": "tool-photo"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "jokari-zange.step"
+    },
+    {
+      "id": "GF-BIN-0066",
+      "name": "Red Pipe Cutter 4×6",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Red Pipe Cutter.",
+      "grid": {
+        "width": 4,
+        "depth": 6,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 171.13,
+        "depthMm": 251.5,
+        "heightMm": 33.17,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_4x6_red-pipe-cutter.step"
+      },
+      "sizeBytes": 2629706,
+      "sha256": "7fa4ba7f8a17606e9c5aea5d3c6d98292fe4d83b7e427138b39035309491d7b5",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "red-pipe-cutter",
+        "pipe-cutter",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0066.png",
+      "project": null,
+      "relatedFiles": [
+        {
+          "label": "Red pipe cutter",
+          "path": "assets/images/tool-photos/GF-BIN-0066.jpeg",
+          "format": "jpeg",
+          "kind": "tool-photo"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Measured mesh footprint 167.5 × 251.5 mm maps to 4×6 grid cells; height omitted because 33.17 mm does not map cleanly to a Gridfinity height unit."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Red Pipe Cutter.step"
+    },
+    {
+      "id": "GF-BIN-0067",
+      "name": "Red Wire Cutters 3×4 3U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Red Wire Cutters.",
+      "grid": {
+        "width": 3,
+        "depth": 4,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 167.5,
+        "heightMm": 21.17,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_3x4_3u_red-wire-cutters.step"
+      },
+      "sizeBytes": 1752275,
+      "sha256": "e3b0261b358945707922eaf7dd76c9ecbd08cd26878fbc88abec2b5dcde6943e",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "red-wire-cutters",
+        "wire-cutters",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0067.png",
+      "project": null,
+      "relatedFiles": [
+        {
+          "label": "Red wire cutters",
+          "path": "assets/images/tool-photos/GF-BIN-0067.jpeg",
+          "format": "jpeg",
+          "kind": "tool-photo"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Red Wire Cutters.step"
     }
   ]
 }
