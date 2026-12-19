@@ -52,7 +52,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/1x1x6-label.stl"
+      "originalPath": "bins/6h-label/1x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0002",
@@ -103,7 +104,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_1x1x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_1x1x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0003",
@@ -155,7 +157,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/1x1x8.step"
+      "originalPath": "bins/8h-no-label/1x1x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0004",
@@ -206,7 +209,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/1x2x6-label.stl"
+      "originalPath": "bins/6h-label/1x2x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0005",
@@ -257,7 +261,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_1x2x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_1x2x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0006",
@@ -309,7 +314,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-no-label/gridfinity_1x5x6.step"
+      "originalPath": "bins/6h-no-label/gridfinity_1x5x6.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0007",
@@ -361,7 +367,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-no-label/gridfinity_1x6x6.step"
+      "originalPath": "bins/6h-no-label/gridfinity_1x6x6.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0008",
@@ -413,7 +420,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-no-label/gridfinity_1x7x6.step"
+      "originalPath": "bins/6h-no-label/gridfinity_1x7x6.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0009",
@@ -465,7 +473,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-no-label/gridfinity_1x8x6.step"
+      "originalPath": "bins/6h-no-label/gridfinity_1x8x6.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0010",
@@ -516,7 +525,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/2x1x6-label.stl"
+      "originalPath": "bins/6h-label/2x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0011",
@@ -567,7 +577,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/2x2x6-label.stl"
+      "originalPath": "bins/6h-label/2x2x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0012",
@@ -618,7 +629,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_2x2x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_2x2x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0013",
@@ -670,7 +682,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/2x2x8.step"
+      "originalPath": "bins/8h-no-label/2x2x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0014",
@@ -721,7 +734,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_2x3x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_2x3x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0015",
@@ -772,7 +786,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/3x1x6-label.stl"
+      "originalPath": "bins/6h-label/3x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0016",
@@ -823,7 +838,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/3x2x6-label.stl"
+      "originalPath": "bins/6h-label/3x2x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0017",
@@ -877,7 +893,8 @@
         "Stored in original folder 8h-no-label; filename, embedded product name ('Gridfinity bin 3x2x6') and measured 42.0 mm height identify it as 6U. Reclassified to 6U standard bins."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/3x2x6.step"
+      "originalPath": "bins/8h-no-label/3x2x6.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0018",
@@ -929,7 +946,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/3x2x8.step"
+      "originalPath": "bins/8h-no-label/3x2x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0019",
@@ -980,7 +998,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/3x3x6-label.stl"
+      "originalPath": "bins/6h-label/3x3x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0020",
@@ -1031,7 +1050,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_3x3x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_3x3x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0021",
@@ -1083,7 +1103,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/3x3x8.step"
+      "originalPath": "bins/8h-no-label/3x3x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0022",
@@ -1134,7 +1155,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/4x1x6-label.stl"
+      "originalPath": "bins/6h-label/4x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0023",
@@ -1185,7 +1207,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/4x2x6-label.stl"
+      "originalPath": "bins/6h-label/4x2x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0024",
@@ -1237,7 +1260,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/4x2x8.step"
+      "originalPath": "bins/8h-no-label/4x2x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0025",
@@ -1288,7 +1312,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_4x3x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_4x3x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0026",
@@ -1340,7 +1365,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/4x3x8.step"
+      "originalPath": "bins/8h-no-label/4x3x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0027",
@@ -1392,7 +1418,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-label/gf_4x4x6-label.step"
+      "originalPath": "bins/6h-label/gf_4x4x6-label.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0028",
@@ -1443,7 +1470,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_4x4x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_4x4x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0029",
@@ -1494,7 +1522,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_4x5x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_4x5x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0030",
@@ -1545,7 +1574,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/5x1x6-label.stl"
+      "originalPath": "bins/6h-label/5x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0031",
@@ -1596,7 +1626,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/5x2x6-label.stl"
+      "originalPath": "bins/6h-label/5x2x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0032",
@@ -1647,7 +1678,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_5x2x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_5x2x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0033",
@@ -1699,7 +1731,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/5x2x8.step"
+      "originalPath": "bins/8h-no-label/5x2x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0034",
@@ -1751,7 +1784,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/5x3x8.step"
+      "originalPath": "bins/8h-no-label/5x3x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0035",
@@ -1802,7 +1836,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_5x5x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_5x5x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0036",
@@ -1853,7 +1888,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-label/6x1x6-label.stl"
+      "originalPath": "bins/6h-label/6x1x6-label.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0037",
@@ -1904,7 +1940,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_6x2x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_6x2x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0038",
@@ -1956,7 +1993,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/6x2x8.step"
+      "originalPath": "bins/8h-no-label/6x2x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0039",
@@ -2007,7 +2045,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_6x3x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_6x3x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0040",
@@ -2059,7 +2098,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/8h-no-label/6x3x8.step"
+      "originalPath": "bins/8h-no-label/6x3x8.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0041",
@@ -2110,7 +2150,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_6x4x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_6x4x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0042",
@@ -2162,7 +2203,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-label/gridfinity_6x5x6_label.step"
+      "originalPath": "bins/6h-label/gridfinity_6x5x6_label.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0043",
@@ -2213,7 +2255,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_6x5x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_6x5x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0044",
@@ -2265,7 +2308,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-label/gridfinity_6x6x6_label.step"
+      "originalPath": "bins/6h-label/gridfinity_6x6x6_label.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0045",
@@ -2316,7 +2360,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/6h-no-label/gridfinity_6x6x6.stl"
+      "originalPath": "bins/6h-no-label/gridfinity_6x6x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0046",
@@ -2368,7 +2413,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 1x2.stl"
+      "originalPath": "bins/rundschale/rundschale 1x2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0047",
@@ -2420,7 +2466,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 1x4.stl"
+      "originalPath": "bins/rundschale/rundschale 1x4.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0048",
@@ -2472,7 +2519,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 2x2.stl"
+      "originalPath": "bins/rundschale/rundschale 2x2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0049",
@@ -2524,7 +2572,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 2x3.stl"
+      "originalPath": "bins/rundschale/rundschale 2x3.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0050",
@@ -2578,7 +2627,8 @@
         "Original 'BETA' status kept as 'beta' in filename. Measured height is 39.836 mm and does not correspond to a whole 7 mm height unit; height unit left unknown."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "desk/BETA_2x4_Catch_All.stl"
+      "originalPath": "desk/BETA_2x4_Catch_All.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0051",
@@ -2632,7 +2682,8 @@
         "German 'geschlossen' = closed variant."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 2x4-geschlossen.stl"
+      "originalPath": "bins/rundschale/rundschale 2x4-geschlossen.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0052",
@@ -2684,7 +2735,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 2x4.stl"
+      "originalPath": "bins/rundschale/rundschale 2x4.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0053",
@@ -2738,7 +2790,8 @@
         "Original filename token '3x1x1' kept verbatim; trailing 'x1' meaning is unknown. Measured footprint is 125.5 x 41.5 mm (3 x 1 grid units)."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "bins/rundschale/rundschale 3x1x1.stl"
+      "originalPath": "bins/rundschale/rundschale 3x1x1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0054",
@@ -2794,7 +2847,8 @@
         "Grid 2x1 and version v1 taken from embedded product name \"Gridfinity bin 2x1x5\" / \"digitaler-winkelmesser v1\"; 5U matches ~35.0 mm point extent."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "tool-holders/digitaler-winkelmesser.step"
+      "originalPath": "tool-holders/digitaler-winkelmesser.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0055",
@@ -2850,7 +2904,8 @@
         "Grid 3x1 and version v1 taken from embedded product name \"Gridfinity bin 3x1x5\" / \"laser-entfernungsmesser v1\"; 5U matches ~35.0 mm point extent."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "tool-holders/laser-entfernungsmesser.step"
+      "originalPath": "tool-holders/laser-entfernungsmesser.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0056",
@@ -2904,7 +2959,8 @@
         "Measured footprint 146.5 x 146.5 mm does not match whole-number 42 mm grid cells (n*42-0.5 for integer n), so grid size is left unknown."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "tool-holders/4jaw-chuck-gridfinity.stl"
+      "originalPath": "tool-holders/4jaw-chuck-gridfinity.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0057",
@@ -2958,7 +3014,8 @@
         "Grid 4x4 from original filename and measured 167.5 x 167.5 mm footprint; measured height 50.95 mm, no height-unit token in original name."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "tool-holders/4x4-drehbank-gears.stl"
+      "originalPath": "tool-holders/4x4-drehbank-gears.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0058",
@@ -3012,7 +3069,8 @@
         "Grid 5x5 derived from measured footprint 209.5 x 209.5 mm; no grid token in original name."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "tool-holders/drehbank-zubehör-2.stl"
+      "originalPath": "tool-holders/drehbank-zubehör-2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0059",
@@ -3066,7 +3124,8 @@
         "Grid 5x6 derived from measured footprint 209.5 x 251.5 mm; no grid token in original name."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "tool-holders/drehbank-zubehör-1.stl"
+      "originalPath": "tool-holders/drehbank-zubehör-1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0060",
@@ -3120,7 +3179,8 @@
         "Grid 6x6 from original filename and measured 251.5 x 251.5 mm footprint; measured height 10.95 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "tool-holders/drehbank-faceplate-6x6.stl"
+      "originalPath": "tool-holders/drehbank-faceplate-6x6.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0061",
@@ -3175,7 +3235,8 @@
         "Filename explicitly states 7x7x6 screw organizer."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "bins/6h-no-label/gf_7x7x6-schraubenorganizer.step"
+      "originalPath": "bins/6h-no-label/gf_7x7x6-schraubenorganizer.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0062",
@@ -3230,7 +3291,8 @@
         "Conflicting metadata: component name '4x4 - stiftehalter v0' vs embedded template product 'Gridfinity bin 2x2x1'; approximate point extent 85.4 x 85.4 x 107.0 mm. Grid and height are intentionally left unknown in the filename and catalog."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "desk/4x4 - stiftehalter v0.step"
+      "originalPath": "desk/4x4 - stiftehalter v0.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0001",
@@ -3281,7 +3343,8 @@
         "Measured STL bounding box is 125.5 (X) x 167.5 (Y) mm (3 units in X, 4 in Y); original filename token '4x3' preserved."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "desk/Gridfinity baseplate 4x3.stl"
+      "originalPath": "desk/Gridfinity baseplate 4x3.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0002",
@@ -3330,7 +3393,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STL print mesh",
-      "originalPath": "desk/Gridfinity baseplate 4x4.stl"
+      "originalPath": "desk/Gridfinity baseplate 4x4.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0003",
@@ -3415,7 +3479,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/A1.step"
+      "originalPath": "amazon-metallschränke/A1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0004",
@@ -3500,7 +3565,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/A2.step"
+      "originalPath": "amazon-metallschränke/A2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0005",
@@ -3585,7 +3651,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/B1.step"
+      "originalPath": "amazon-metallschränke/B1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0006",
@@ -3670,7 +3737,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/B2.step"
+      "originalPath": "amazon-metallschränke/B2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0007",
@@ -3755,7 +3823,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/C1.step"
+      "originalPath": "amazon-metallschränke/C1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0008",
@@ -3840,7 +3909,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "amazon-metallschränke/C2.step"
+      "originalPath": "amazon-metallschränke/C2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0009",
@@ -3925,7 +3995,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/A1.step"
+      "originalPath": "boxo-14xl-links/A1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0010",
@@ -4010,7 +4081,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/A2.step"
+      "originalPath": "boxo-14xl-links/A2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0011",
@@ -4095,7 +4167,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/A3.step"
+      "originalPath": "boxo-14xl-links/A3.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0012",
@@ -4180,7 +4253,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/B1.step"
+      "originalPath": "boxo-14xl-links/B1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0013",
@@ -4265,7 +4339,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/B2.step"
+      "originalPath": "boxo-14xl-links/B2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0014",
@@ -4350,7 +4425,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/B3.step"
+      "originalPath": "boxo-14xl-links/B3.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0015",
@@ -4437,7 +4513,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/C1.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0016",
@@ -4524,7 +4601,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/C2.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0017",
@@ -4611,7 +4689,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/C3.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0018",
@@ -4698,7 +4777,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/D1.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-2). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0019",
@@ -4785,7 +4865,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/D2.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-center-2). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0020",
@@ -4872,7 +4953,8 @@
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
       "originalPath": "boxo-14xl-links/D3.step",
-      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide."
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-14xl-edge-y-4). Both positions are required per the original print guide.",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0021",
@@ -4957,7 +5039,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/E1.step"
+      "originalPath": "boxo-14xl-links/E1.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0022",
@@ -5042,7 +5125,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/E2.step"
+      "originalPath": "boxo-14xl-links/E2.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0023",
@@ -5127,7 +5211,8 @@
       "duplicateGroup": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "boxo-14xl-links/E3.step"
+      "originalPath": "boxo-14xl-links/E3.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0024",
@@ -5214,7 +5299,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A1.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0025",
@@ -5301,7 +5387,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A2.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_A2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0026",
@@ -5387,7 +5474,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B1.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0027",
@@ -5473,7 +5561,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B2.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_B2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0028",
@@ -5559,7 +5648,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C1.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0029",
@@ -5645,7 +5735,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C2.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_C2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0030",
@@ -5732,7 +5823,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D1.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D1.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BASE-0031",
@@ -5819,7 +5911,8 @@
         "Print guide states 4.7 mm height; measured STL height is 4.65 mm."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D2.stl"
+      "originalPath": "boxo-745mm-breite/gridfinity-baseplate-17x9-padded-boxo/gridfinity-baseplate-17x9-padded_D2.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-ACC-0001",
@@ -5872,7 +5965,8 @@
         "Exact function/usage is not documented; classified as accessory/other because the filename identifies a desk baseplate holder, not a baseplate or bin."
       ],
       "cadRole": "STL print mesh",
-      "originalPath": "desk/baseplate-holder-desk.stl"
+      "originalPath": "desk/baseplate-holder-desk.stl",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0063",
@@ -5934,7 +6028,8 @@
       "duplicateNote": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "Black Wire Stripper.step"
+      "originalPath": "Black Wire Stripper.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0064",
@@ -5996,7 +6091,8 @@
       "duplicateNote": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "Blue Crimping Tool.step"
+      "originalPath": "Blue Crimping Tool.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0065",
@@ -6058,7 +6154,8 @@
       "duplicateNote": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "jokari-zange.step"
+      "originalPath": "jokari-zange.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0066",
@@ -6121,7 +6218,8 @@
         "Measured mesh footprint 167.5 × 251.5 mm maps to 4×6 grid cells; height omitted because 33.17 mm does not map cleanly to a Gridfinity height unit."
       ],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "Red Pipe Cutter.step"
+      "originalPath": "Red Pipe Cutter.step",
+      "gridUnitMm": 42
     },
     {
       "id": "GF-BIN-0067",
@@ -6183,7 +6281,4958 @@
       "duplicateNote": null,
       "notes": [],
       "cadRole": "STEP CAD exchange geometry",
-      "originalPath": "Red Wire Cutters.step"
+      "originalPath": "Red Wire Cutters.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0068",
+      "name": "Custom Bin Base 5×5 2U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Custom bin base",
+      "grid": {
+        "width": 5,
+        "depth": 5,
+        "height": 2
+      },
+      "dimensions": {
+        "widthMm": 209.5,
+        "depthMm": 209.75,
+        "heightMm": 14,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_5x5_2u_custom-bin-base.step"
+      },
+      "sizeBytes": 766670,
+      "sha256": "6fb95d29dc7215578a1e647c826eb3103773cb6892970c760f4c0b904e003c3d",
+      "tags": [
+        "bin",
+        "custom",
+        "custom-bin-base",
+        "5x5",
+        "2u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0068.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bin-base/5x5x2.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "5x5x2.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0069",
+      "name": "Custom Bin Base 5×6 2U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Custom bin base",
+      "grid": {
+        "width": 5,
+        "depth": 6,
+        "height": 2
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 209.75,
+        "heightMm": 14,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_5x6_2u_custom-bin-base.step"
+      },
+      "sizeBytes": 919456,
+      "sha256": "bd7a6e3780b4fe4ee84ce5e55e366c152e29675be3fc7201f62c138610f5a1b9",
+      "tags": [
+        "bin",
+        "custom",
+        "custom-bin-base",
+        "5x6",
+        "2u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0069.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bin-base/5x6x2.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "5x6x2.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0070",
+      "name": "Custom Bin Base 3.5×3.5 2U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Custom bin base",
+      "grid": {
+        "width": 3.5,
+        "depth": 3.5,
+        "height": 2
+      },
+      "dimensions": {
+        "widthMm": 146.5,
+        "depthMm": 146.5,
+        "heightMm": 14,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_3.5x3.5_2u_custom-bin-base.step"
+      },
+      "sizeBytes": 1290014,
+      "sha256": "85d935ae15cf16342c6aefa116d13d5a1bfcb14f0169c66d5f1ebe52fa1587e3",
+      "tags": [
+        "bin",
+        "custom",
+        "custom-bin-base",
+        "3-5x3-5",
+        "2u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0070.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bin-base/gridfinity_3.5x3.5x2.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinity_3.5x3.5x2.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0071",
+      "name": "Custom Bin Base 4×4 1U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Custom bin base",
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 167.5,
+        "depthMm": 167.5,
+        "heightMm": 5.95,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_4x4_1u_custom-bin-base.step"
+      },
+      "sizeBytes": 1256654,
+      "sha256": "1ea460e422b43b27145c090135126d8781d0711fcc0b961f46f11e41a859a4e2",
+      "tags": [
+        "bin",
+        "custom",
+        "custom-bin-base",
+        "4x4",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0071.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bin-base/gridfinity_4x4x1.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinity_4x4x1.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0072",
+      "name": "Custom Bin Base 6×6 1U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Custom bin base",
+      "grid": {
+        "width": 6,
+        "depth": 6,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 251.5,
+        "heightMm": 5.95,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_6x6_1u_custom-bin-base.step"
+      },
+      "sizeBytes": 10888395,
+      "sha256": "8676a588d66d25442d6d492e5852c169042f2e9c0ae6f483f9ad3925279c9f38",
+      "tags": [
+        "bin",
+        "custom",
+        "custom-bin-base",
+        "6x6",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0072.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bin-base/gridfinity_6x6x1.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinity_6x6x1.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0073",
+      "name": "Phone 2×2 6U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Phone",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": null,
+      "formats": [
+        "3mf"
+      ],
+      "files": {
+        "3mf": "bins/specialized/gf_bin_2x2_6u_phone.3mf"
+      },
+      "sizeBytes": 97367,
+      "sha256": "8be4230f361ad207e5f4e8c2a48ab282c16b625c7c32cc3fd9d7db8bf45ad639",
+      "tags": [
+        "bin",
+        "specialized",
+        "phone",
+        "6u",
+        "3mf"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/2x2x6_Phone.3mf. 3MF title metadata: Phone; object name: 2x2x6_Filled. Preview generation is not supported for .3mf; the web app shows a placeholder."
+      ],
+      "cadRole": "3MF model file",
+      "originalPath": "2x2x6_Phone.3mf",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0074",
+      "name": "Bambu Nozzles U5 Remix 2×3 5U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Bambu nozzles U5 remix",
+      "grid": {
+        "width": 2,
+        "depth": 3,
+        "height": 5
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 125.5,
+        "heightMm": 38.8,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_2x3_5u_bambu-nozzles-u5-remix.stl"
+      },
+      "sizeBytes": 2307684,
+      "sha256": "cd1e09f40695eb9e5a94bc810afaa139d1d063d3a2d86344b71fc7d09d96016f",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "bambu",
+        "nozzles",
+        "5u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0074.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/Bambu 4x4 gridfinity nozzles U5 Remix.stl. Original name says 4x4, but measured STL footprint is 83.5 × 125.5 mm (2×3 cells); height token U5 preserved from original name (measured height 38.8 mm)."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "Bambu 4x4 gridfinity nozzles U5 Remix.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0075",
+      "name": "Caliper 6×2",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Caliper",
+      "grid": {
+        "width": 6,
+        "depth": 2,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 251.5,
+        "depthMm": 83.5,
+        "heightMm": 24.548,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_6x2_caliper.stl"
+      },
+      "sizeBytes": 6590484,
+      "sha256": "bf0c5d6dcd615c2e577093f262ac7d78a5052a0e067b2dec367ed62cfe6149d1",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "caliper",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0075.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/Caliper.stl. Measured footprint 251.5 × 83.5 mm maps to 6×2 grid cells; measured height 24.548 mm was not assigned a height unit."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "Caliper.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0076",
+      "name": "Fresadora Bloco 123 Metric 2×2 4U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Fresadora bloco 123 metrico",
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 4
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 83.5,
+        "heightMm": 28,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_2x2_4u_fresadora-bloco-123-metrico.stl"
+      },
+      "sizeBytes": 2213433,
+      "sha256": "19004fc47b38017375d068aa95340824cb8f165af26086f9512db20bf52dd2a2",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "fresadora",
+        "milling-machine",
+        "4u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/fresadora-bloco-123-metrico.stl. Measured footprint 83.5 × 83.5 mm maps to 2×2 grid cells; measured height 28 mm equals 4U."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "fresadora-bloco-123-metrico.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0077",
+      "name": "GFB DT Holder",
+      "type": "bin",
+      "category": "specialized",
+      "description": "GFB DT holder",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 47.297,
+        "heightMm": 83.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_gfb-dt-holder.stl"
+      },
+      "sizeBytes": 583684,
+      "sha256": "a91351da957230ee551048bd086793824b93ecfad97a023acde689c27e2fd115",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "gfb",
+        "dt-holder",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0077.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/GFB - DT Holder.STL. ASCII STL header: solid GFB - DTI Holder. Measured bbox 125.5 × 47.297 × 83.5 mm does not map cleanly to whole grid cells or height units, so grid and height are left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "GFB - DT Holder.STL",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0078",
+      "name": "Gridbin Micro SD Card 2×1",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Gridbin Micro SD card",
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 41.5,
+        "heightMm": 20,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_2x1_gridbin-micro-sd-card.stl"
+      },
+      "sizeBytes": 53284,
+      "sha256": "9592ba8ec5a2c77eb762cbf86a193ff92576e72c176b8667824b01bbdf0703b3",
+      "tags": [
+        "bin",
+        "specialized",
+        "gridbin",
+        "micro-sd",
+        "2x1",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0078.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/Gridbin Micro SD Card.stl. Measured footprint 83.5 × 41.5 mm maps to 2×1 grid cells; measured height 20 mm was not assigned a height unit."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "Gridbin Micro SD Card.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0079",
+      "name": "Gridbin USB 2×1",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Gridbin USB",
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 83.5,
+        "depthMm": 41.5,
+        "heightMm": 20,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_2x1_gridbin-usb.stl"
+      },
+      "sizeBytes": 38884,
+      "sha256": "22613d1d2284796a5c3bee062903a7ac713e69aee4bc844d11a18a3fac449fcf",
+      "tags": [
+        "bin",
+        "specialized",
+        "gridbin",
+        "usb",
+        "2x1",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0079.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/Gridbin USB.stl. Measured footprint 83.5 × 41.5 mm maps to 2×1 grid cells; measured height 20 mm was not assigned a height unit."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "Gridbin USB.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-INS-0001",
+      "name": "15mm Divider",
+      "type": "insert",
+      "category": "dividers",
+      "description": "15mm divider",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 33.3,
+        "depthMm": 21.48,
+        "heightMm": 12.15,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "inserts/dividers/gf_insert_15mm-divider.step"
+      },
+      "sizeBytes": 18903,
+      "sha256": "cce8ba29ec07bb35f4a6e8ce06fb1a2b78bf9fb2cc0db3baae1cc343dc4f265b",
+      "tags": [
+        "insert",
+        "dividers",
+        "drill-organizer",
+        "divider",
+        "15mm",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-INS-0001.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/gridfinity-drill-organizer-model_files/15mm-divider.step. STEP length unit is metres; extent converted to millimetres (~33.3 × 21.48 × 12.15 mm)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "15mm-divider.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-INS-0002",
+      "name": "26mm Divider",
+      "type": "insert",
+      "category": "dividers",
+      "description": "26mm divider",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 38.9,
+        "depthMm": 24.28,
+        "heightMm": 17.75,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "inserts/dividers/gf_insert_26mm-divider.step"
+      },
+      "sizeBytes": 18795,
+      "sha256": "537f5f2352a3f9ab9a2d54923ef61e45d345fcbe4d69adf4109cdf89dbbe56a8",
+      "tags": [
+        "insert",
+        "dividers",
+        "drill-organizer",
+        "divider",
+        "26mm",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-INS-0002.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/gridfinity-drill-organizer-model_files/26mm-divider.step. STEP length unit is metres; extent converted to millimetres (~38.9 × 24.28 × 17.75 mm)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "26mm-divider.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-INS-0003",
+      "name": "Cylindrical Inlay 26 mm 1×1",
+      "type": "insert",
+      "category": "organizers",
+      "description": "Cylindrical inlay 26mm",
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 66.5,
+        "depthMm": 45,
+        "heightMm": 19.5,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "inserts/organizers/gf_insert_1x1_cylindrical-inlay-26mm.step"
+      },
+      "sizeBytes": 86234,
+      "sha256": "e078f6dcd9970fb4ad2939aca2d0cf26741c1f84fddf8435ef3f99fbaf7af190",
+      "tags": [
+        "insert",
+        "organizers",
+        "drill-organizer",
+        "cylindrical-inlay",
+        "26mm",
+        "1x1",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-INS-0003.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/gridfinity-drill-organizer-model_files/gridfinitiy-cylinderical-inlay-1x1-26mm.step. Original filename spelling 'gridfinitiy-cylinderical' corrected. STEP length unit is metres; extent converted to millimetres (~66.5 × 45 × 19.5 mm)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinitiy-cylinderical-inlay-1x1-26mm.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-INS-0004",
+      "name": "Cylindrical Inlay 15 mm 1×1",
+      "type": "insert",
+      "category": "organizers",
+      "description": "Cylindrical inlay 15mm",
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 58.53,
+        "depthMm": 42,
+        "heightMm": 13.9,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "inserts/organizers/gf_insert_1x1_cylindrical-inlay-15mm.step"
+      },
+      "sizeBytes": 136703,
+      "sha256": "752454fc413cd92bcc816918a80b04c9e2f985470c0ab7fdc7506cea2e9b6b51",
+      "tags": [
+        "insert",
+        "organizers",
+        "drill-organizer",
+        "cylindrical-inlay",
+        "15mm",
+        "1x1",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-INS-0004.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/gridfinity-drill-organizer-model_files/gridfinity-cylindrical-inlay-1x1-15mm.step. STEP length unit is metres; extent converted to millimetres (~58.52 × 42 × 13.9 mm)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinity-cylindrical-inlay-1x1-15mm.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0080",
+      "name": "Zollstock Bin 1×3 5U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Zollstock bin",
+      "grid": {
+        "width": 1,
+        "depth": 3,
+        "height": 5
+      },
+      "dimensions": {
+        "widthMm": 125.5,
+        "depthMm": 41.5,
+        "heightMm": 35,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_1x3_5u_zollstock-bin.stl"
+      },
+      "sizeBytes": 219284,
+      "sha256": "c63fbcdab72673637d3c60072974b8d882280aa9e773d78f0bcbc606e999c383",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "zollstock",
+        "folding-ruler",
+        "5u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0080.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/gridfinity-zollstock-bin-1x3x5.stl. Original filename token 1x3x5 preserved; measured STL footprint 125.5 × 41.5 mm is oriented 3×1 and height 35 mm equals 5U."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "gridfinity-zollstock-bin-1x3x5.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0081",
+      "name": "Threadtool 1×2 4U",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Threadtool",
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": 4
+      },
+      "dimensions": {
+        "widthMm": 0.041,
+        "depthMm": 0.083,
+        "heightMm": 0.033,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "bins/specialized/gf_bin_1x2_4u_threadtool.stl"
+      },
+      "sizeBytes": 4059384,
+      "sha256": "7782cbfc3c3fd52715057fbcda8d2291b33554d17c4c7b222d27262ad674fff9",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "threadtool",
+        "4u",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0081.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: downloads/threadtool 1x2x4.stl. Grid and height tokens 1x2x4 preserved from filename. Raw STL coordinate extent is 0.041 × 0.083 × 0.033 (appears scaled in metres, about 41 × 83 × 33 mm)."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "threadtool 1x2x4.stl",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BASE-0032",
+      "name": "Padded Baseplate 7×7",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Padded",
+      "grid": {
+        "width": 7,
+        "depth": 7,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 299,
+        "depthMm": 299,
+        "heightMm": 4.65,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/custom/gf_baseplate_7x7_padded.step"
+      },
+      "sizeBytes": 3720614,
+      "sha256": "958975f6ee330429e26370b9af566215fafdfa3c2652eddcfc553335e786f6f3",
+      "tags": [
+        "baseplate",
+        "custom",
+        "padded",
+        "7x7",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0032.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: gridfinity-baseplate-7x7-padded.step. Single-piece padded 7×7 baseplate; categorized as custom (not a multi-piece modular project)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "gridfinity-baseplate-7x7-padded.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BASE-0033",
+      "name": "IKEA Alex Wide Baseplate A v6",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "IKEA Alex Wide A",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 592.69,
+        "depthMm": 420,
+        "heightMm": 78.97,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/custom/gf_baseplate_ikea-alex-wide-a_v6.step"
+      },
+      "sizeBytes": 847644,
+      "sha256": "9b02c41aec07e878584603e12193024322ab24154125fc2a30c1e921e3a2e76a",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ikea",
+        "alex-wide",
+        "baseplate-a",
+        "v6",
+        "step",
+        "cad"
+      ],
+      "version": "v6",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0033.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: ikea-alex-wide/ikea-alex-wide-baseplate-a.step. Embedded product names: Baseplate Ikea Alex Wide v6; Gridfinity baseplate 10x14. Measured STEP extent 592.69 × 420 × 78.97 mm."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "ikea-alex-wide-baseplate-a.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BASE-0034",
+      "name": "IKEA Alex Wide Baseplate B v6",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "IKEA Alex Wide B",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 592.69,
+        "depthMm": 210,
+        "heightMm": 56.47,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/custom/gf_baseplate_ikea-alex-wide-b_v6.step"
+      },
+      "sizeBytes": 622915,
+      "sha256": "21ac5e70ceb3b1bdc77602d3267400f7cb336f37f1388bebb42132bc7587ba80",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ikea",
+        "alex-wide",
+        "baseplate-b",
+        "v6",
+        "step",
+        "cad"
+      ],
+      "version": "v6",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0034.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: ikea-alex-wide/ikea-alex-wide-baseplate-b.step. Embedded product names: Baseplate Ikea Alex Wide v6; Gridfinity baseplate 10x14. Measured STEP extent 592.69 × 210 × 56.47 mm."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "ikea-alex-wide-baseplate-b.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BASE-0035",
+      "name": "IKEA Alex Wide Baseplate C v6",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "IKEA Alex Wide C",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 600,
+        "depthMm": 420,
+        "heightMm": 78.97,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/custom/gf_baseplate_ikea-alex-wide-c_v6.step"
+      },
+      "sizeBytes": 848929,
+      "sha256": "0930a538fddd4cd60bb73af5d9548682ab669a864dde83d64a34280be14fd386",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ikea",
+        "alex-wide",
+        "baseplate-c",
+        "v6",
+        "step",
+        "cad"
+      ],
+      "version": "v6",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0035.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: ikea-alex-wide/ikea-alex-wide-baseplate-c.step. Embedded product names: Baseplate Ikea Alex Wide v6; Gridfinity baseplate 10x14. Measured STEP extent 600 × 420 × 78.97 mm."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "ikea-alex-wide-baseplate-c.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BIN-0082",
+      "name": "Storage Box 5×4 8U",
+      "type": "bin",
+      "category": "custom",
+      "description": "Storage box",
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": 8
+      },
+      "dimensions": {
+        "widthMm": 263.5,
+        "depthMm": 204.75,
+        "heightMm": 88.94,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/custom/gf_bin_5x4_8u_storage-box.step"
+      },
+      "sizeBytes": 2850472,
+      "sha256": "a6bcd727cdcca9460b8ff7333e1cdf6503a67dd87eec39f906dbfa4f5b9cb7bd",
+      "tags": [
+        "bin",
+        "custom",
+        "storage-box",
+        "box",
+        "8u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0082.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: storage-box/5x4x8-box.step. Grid and height tokens 5x4x8 preserved from filename; STEP product name: Box."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "5x4x8-box.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-ACC-0002",
+      "name": "Storage Box Lid",
+      "type": "accessory",
+      "category": "other",
+      "description": "Storage box lid",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 263.5,
+        "depthMm": 204.75,
+        "heightMm": 95.44,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "accessories/other/gf_accessory_storage-box-lid.step"
+      },
+      "sizeBytes": 2991979,
+      "sha256": "e60133bd132c7fa7707708a76306638786b03749865663523b32753808ecc460",
+      "tags": [
+        "accessory",
+        "other",
+        "storage-box",
+        "lid",
+        "deckel",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-ACC-0002.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: storage-box/5x4x8-deckel.step. German 'Deckel' means lid; belongs with storage-box/5x4x8-box.step."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "5x4x8-deckel.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-ACC-0003",
+      "name": "Hinge M3x30",
+      "type": "accessory",
+      "category": "other",
+      "description": "Hinge M3x30",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 18.5,
+        "depthMm": 19.74,
+        "heightMm": 35.6,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "accessories/other/gf_accessory_hinge-m3x30.step"
+      },
+      "sizeBytes": 212858,
+      "sha256": "92963b9d33e483a9c9c4654d85238db49e1882eaafe8c1f2e22628cdc8743c10",
+      "tags": [
+        "accessory",
+        "other",
+        "storage-box",
+        "hinge",
+        "m3x30",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-ACC-0003.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: storage-box/Hinge_M3x30.step. Hardware hinge for the storage box; no Gridfinity grid dimensions."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Hinge_M3x30.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-ACC-0004",
+      "name": "Latch",
+      "type": "accessory",
+      "category": "other",
+      "description": "Latch",
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 23.6,
+        "depthMm": 37.91,
+        "heightMm": 7,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "accessories/other/gf_accessory_latch.step"
+      },
+      "sizeBytes": 363599,
+      "sha256": "f76b2f80973719e749abb46e70351664a52b7460860f623c98f3fe70d52b75fc",
+      "tags": [
+        "accessory",
+        "other",
+        "storage-box",
+        "latch",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-ACC-0004.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: storage-box/Latch.step. Hardware latch for the storage box; no Gridfinity grid dimensions."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "Latch.step",
+      "gridUnitMm": 42
+    },
+    {
+      "id": "GF-BASE-0036",
+      "name": "Standard Baseplate 5×10 (50 mm)",
+      "type": "baseplate",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid baseplate, 5 × 10 units.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 10,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 753.5,
+        "depthMm": 391.5,
+        "heightMm": 10,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/standard/gf_baseplate_50mm_5x10_standard.step"
+      },
+      "sizeBytes": 4363570,
+      "sha256": "90bd1f9746894cf1cd8d2fd266f52ae28f74b6282062771de5d1701d3ad37576",
+      "tags": [
+        "baseplate",
+        "standard",
+        "50mm",
+        "5x10",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0036.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/50mm-baseplate-5x10.step. Embedded product names: \"Amazon Metallschubladenschrank v6\", \"Gridfinity baseplate 5x10\". Measured STEP point extent 753.5 × 391.5 × 10 mm."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "baseplate/50mm-baseplate-5x10.step"
+    },
+    {
+      "id": "GF-BASE-0037",
+      "name": "Baseplate Prusa Print Plate (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "PrusaSlicer 3MF print plate containing the six custom 50 mm-grid baseplate pieces OL, OM, OR, UL, UM, UR.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": null,
+      "formats": [
+        "3mf"
+      ],
+      "files": {
+        "3mf": "baseplates/custom/gf_baseplate_50mm_prusa-print-plate.3mf"
+      },
+      "sizeBytes": 4235208,
+      "sha256": "4febd3153fe691815f9d67bd2947187fa2878c58a6b011a2bf0a3f1504ebeb60",
+      "tags": [
+        "baseplate",
+        "custom",
+        "print-project",
+        "prusa",
+        "50mm",
+        "3mf"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/baseplate-prusa.3mf. 3MF PrusaSlicer print plate (title \"all-prusa\") containing 6 baseplate objects corresponding to the OL/OM/OR/UL/UM/UR pieces. Preview is not supported for 3MF; placeholder shown."
+      ],
+      "cadRole": "3MF model file",
+      "originalPath": "baseplate/baseplate-prusa.3mf"
+    },
+    {
+      "id": "GF-BASE-0038",
+      "name": "Baseplate OL (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece OL; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 204,
+        "depthMm": 162.4,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_ol.stl"
+      },
+      "sizeBytes": 3702084,
+      "sha256": "770652282ce15a34f10f16240584c550c0dad658310b6e0f080bd08bee7bb5b4",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ol",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0038.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/OL.stl. Custom 50 mm-grid baseplate piece OL; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/OL.stl"
+    },
+    {
+      "id": "GF-BASE-0039",
+      "name": "Baseplate OM (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece OM; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 100,
+        "depthMm": 112.5,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_om.stl"
+      },
+      "sizeBytes": 1675884,
+      "sha256": "85ac2d896bcf35cd87a2594a495077ccc722d4335ddee4e68fbef8f62c0d8c4c",
+      "tags": [
+        "baseplate",
+        "custom",
+        "om",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0039.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/OM.stl. Custom 50 mm-grid baseplate piece OM; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/OM.stl"
+    },
+    {
+      "id": "GF-BASE-0040",
+      "name": "Baseplate OR (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece OR; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 203.9,
+        "depthMm": 162.4,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_or.stl"
+      },
+      "sizeBytes": 3878084,
+      "sha256": "06d6e036f251da3f2a51ff906b452228fae668609f59e1025c5d024d377ddc7f",
+      "tags": [
+        "baseplate",
+        "custom",
+        "or",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0040.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/OR.stl. Custom 50 mm-grid baseplate piece OR; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/OR.stl"
+    },
+    {
+      "id": "GF-BASE-0041",
+      "name": "Baseplate UL (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece UL; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 204,
+        "depthMm": 162.5,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_ul.stl"
+      },
+      "sizeBytes": 3650484,
+      "sha256": "740588784da9f9e52c30e22786dd9d434618d0ab50143c025114613ee6e79f87",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ul",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0041.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/UL.stl. Custom 50 mm-grid baseplate piece UL; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/UL.stl"
+    },
+    {
+      "id": "GF-BASE-0042",
+      "name": "Baseplate UM (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece UM; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 100,
+        "depthMm": 162.4,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_um.stl"
+      },
+      "sizeBytes": 2297484,
+      "sha256": "9f734b2ee349d1bfaee363bb92c4cc93517d13c13080762a82bc25bca2617c08",
+      "tags": [
+        "baseplate",
+        "custom",
+        "um",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0042.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/UM.stl. Custom 50 mm-grid baseplate piece UM; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/UM.stl"
+    },
+    {
+      "id": "GF-BASE-0043",
+      "name": "Baseplate UR (50 mm)",
+      "type": "baseplate",
+      "category": "custom",
+      "description": "Custom 50 mm-grid baseplate piece UR; grid cells are not documented.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 204,
+        "depthMm": 162.5,
+        "heightMm": 4.5,
+        "method": "STL mesh bounding box (measured)",
+        "source": "stl_mesh"
+      },
+      "formats": [
+        "stl"
+      ],
+      "files": {
+        "stl": "baseplates/custom/gf_baseplate_50mm_ur.stl"
+      },
+      "sizeBytes": 3826484,
+      "sha256": "51546ba115987e52c0bb4cedaaef55f6393f1a0f63df70009327b19e03c9b266",
+      "tags": [
+        "baseplate",
+        "custom",
+        "ur",
+        "50mm",
+        "stl"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BASE-0043.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: baseplate/UR.stl. Custom 50 mm-grid baseplate piece UR; grid cells are not documented, so grid is left unknown."
+      ],
+      "cadRole": "STL print mesh",
+      "originalPath": "baseplate/UR.stl"
+    },
+    {
+      "id": "GF-BIN-0083",
+      "name": "Standard Labeled Bin 1×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 49.75,
+        "heightMm": 67.33,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_1x2_6u_label.step"
+      },
+      "sizeBytes": 96846,
+      "sha256": "f094fa5f1337637d1ec7d5ba73d2adf80eeac1c63fa98d111be5b89982a17b27",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0083.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/1x2x6.step. 50 mm grid family; filename grid tokens 1x2x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/1x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0084",
+      "name": "Standard Labeled Bin 2×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 99.75,
+        "heightMm": 79.64,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_2x2_6u_label.step"
+      },
+      "sizeBytes": 157690,
+      "sha256": "a73225c9832860e857698aa761077688a8cc8bee684b9649993d883834dd644a",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0084.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/2x2x6.step. 50 mm grid family; filename grid tokens 2x2x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/2x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0085",
+      "name": "Standard Labeled Bin 3×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 149.75,
+        "heightMm": 91.95,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_3x2_6u_label.step"
+      },
+      "sizeBytes": 218742,
+      "sha256": "7837b2c9147c075844fb25b8bc98bd2a9f272a67bc5c8fc0479390f06c85b5d5",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0085.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/3x2x6.step. 50 mm grid family; filename grid tokens 3x2x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/3x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0086",
+      "name": "Standard Labeled Bin 4×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 199.75,
+        "heightMm": 102.27,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_4x2_6u_label.step"
+      },
+      "sizeBytes": 280026,
+      "sha256": "cfff1edb8264685abe6fcd9ee8729dafd6b7afe86d130d6a661c681a6ea7eb83",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0086.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/4x2x6.step. 50 mm grid family; filename grid tokens 4x2x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/4x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0087",
+      "name": "Standard Labeled Bin 4×3 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 149.5,
+        "depthMm": 199.75,
+        "heightMm": 102.27,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_4x3_6u_label.step"
+      },
+      "sizeBytes": 397124,
+      "sha256": "d509b1da0838b76acbc137f81d2d0501dcd28aa6d7e6f5711834d7be7a31c54c",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0087.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/4x3x6.step. 50 mm grid family; filename grid tokens 4x3x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/4x3x6.step"
+    },
+    {
+      "id": "GF-BIN-0088",
+      "name": "Standard Labeled Bin 5×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 249.75,
+        "heightMm": 114.02,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_5x2_6u_label.step"
+      },
+      "sizeBytes": 340701,
+      "sha256": "48e09ac702a0ea40e5ab3149b3793c752216837bb643a6321c0168bd597bba9e",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0088.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/5x2x6.step. 50 mm grid family; filename grid tokens 5x2x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/5x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0089",
+      "name": "Standard Labeled Bin 5×3 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, labeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 149.5,
+        "depthMm": 249.75,
+        "heightMm": 114.02,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_5x3_6u_label.step"
+      },
+      "sizeBytes": 489185,
+      "sha256": "4faa334fcb3467d42ab17f12c6d007e04da4f57e960eabd8167c89b7ffc55257",
+      "tags": [
+        "bin",
+        "standard",
+        "labeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0089.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-mit-label/5x3x6.step. 50 mm grid family; filename grid tokens 5x3x6 preserved."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-mit-label/5x3x6.step"
+    },
+    {
+      "id": "GF-BIN-0090",
+      "name": "Standard Unlabeled Bin 1×1 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 49.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_1x1_3u_no-label.step"
+      },
+      "sizeBytes": 57535,
+      "sha256": "95e1639631268d1bd277ef77fd233c449e69f29125ede4ae8d365a70e4d35176",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0090.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/1x1x3.step"
+    },
+    {
+      "id": "GF-BIN-0091",
+      "name": "Standard Unlabeled Bin 1×1 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 1,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 49.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_1x1_6u_no-label.step"
+      },
+      "sizeBytes": 57536,
+      "sha256": "0ba213e2f0aeb59d33a7d0286e82ebff6314cdc3cc535fa48c72db9d9c2eed46",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0091.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/1x1x6.step"
+    },
+    {
+      "id": "GF-BIN-0092",
+      "name": "Standard Unlabeled Bin 1×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 1,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 49.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_1x2_6u_no-label.step"
+      },
+      "sizeBytes": 90055,
+      "sha256": "1cda279bd6beb78167175cd8f68f942456f8d66b7acdd91ac05eeb5ae21302a5",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0092.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/1x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0093",
+      "name": "Standard Unlabeled Bin 2×1 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 99.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_2x1_3u_no-label.step"
+      },
+      "sizeBytes": 90059,
+      "sha256": "35f1cf9ec068021a154fa1b4dde5fbc91740989ecde93a3151b4114d2d4aaf0f",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0093.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/2x1x3.step"
+    },
+    {
+      "id": "GF-BIN-0094",
+      "name": "Standard Unlabeled Bin 2×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 99.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_2x2_6u_no-label.step"
+      },
+      "sizeBytes": 150765,
+      "sha256": "61795ddd602665c249d465b1479120579ebfd93ca56221644a16cb839be8481b",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0094.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/2x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0095",
+      "name": "Standard Unlabeled Bin 2×3 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 3,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 149.5,
+        "depthMm": 99.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_2x3_6u_no-label.step"
+      },
+      "sizeBytes": 212066,
+      "sha256": "1855be19d6bfd7e668d3332bd95fac6d329d082ce793057c9f9f99d9692bf6c6",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0095.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/2x3x6.step"
+    },
+    {
+      "id": "GF-BIN-0096",
+      "name": "Standard Unlabeled Bin 3×1 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 1,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 149.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_3x1_3u_no-label.step"
+      },
+      "sizeBytes": 122554,
+      "sha256": "bc847f1403efcb53a3343842d4561587af1b10f6ffe4e6228f38d430c7729b17",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0096.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/3x1x3.step"
+    },
+    {
+      "id": "GF-BIN-0097",
+      "name": "Standard Unlabeled Bin 3×2 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 149.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_3x2_3u_no-label.step"
+      },
+      "sizeBytes": 211865,
+      "sha256": "71ff47057a28104e9aaa6affe5ba6678c31da8c4e793f2e25aa9109f3b0e6cdf",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0097.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/3x2x3.step"
+    },
+    {
+      "id": "GF-BIN-0098",
+      "name": "Standard Unlabeled Bin 3×3 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 3,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 149.5,
+        "depthMm": 149.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_3x3_3u_no-label.step"
+      },
+      "sizeBytes": 301503,
+      "sha256": "76d3c2ba5b9b554fb989cadf1cc5a5435fe474c802f78c45e7c7ff797af685be",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0098.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/3x3x3.step"
+    },
+    {
+      "id": "GF-BIN-0099",
+      "name": "Standard Unlabeled Bin 4×1 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 1,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 199.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_4x1_3u_no-label.step"
+      },
+      "sizeBytes": 155471,
+      "sha256": "4278ff0a06017b29722113761ba9b42bc2376f9996adff74e8ac733bbfc02d38",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0099.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/4x1x3.step"
+    },
+    {
+      "id": "GF-BIN-0100",
+      "name": "Standard Unlabeled Bin 4×3 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 3,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 149.5,
+        "depthMm": 199.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_4x3_3u_no-label.step"
+      },
+      "sizeBytes": 390203,
+      "sha256": "1256610ebeb5d934c8651654524377fd0236b15105c628364e278ad20a8278c2",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0100.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/4x3x3.step"
+    },
+    {
+      "id": "GF-BIN-0101",
+      "name": "Standard Unlabeled Bin 5×1 3U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 3U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 1,
+        "height": 3
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 249.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_5x1_3u_no-label.step"
+      },
+      "sizeBytes": 188491,
+      "sha256": "789dea1035e45cb12d7622876e2e223e5ba77c972c1552132d540624e38a4169",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "3u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0101.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 30 mm (filename token 3U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/5x1x3.step"
+    },
+    {
+      "id": "GF-BIN-0102",
+      "name": "Standard Unlabeled Bin 5×1 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 249.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_5x1_6u_no-label.step"
+      },
+      "sizeBytes": 188481,
+      "sha256": "29fed14d142dd0d9d68141d1b5a8a7c343e1a638b42cdfe7e8a6981cb0a39d66",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0102.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/5x1x6.step"
+    },
+    {
+      "id": "GF-BIN-0103",
+      "name": "Standard Unlabeled Bin 5×2 6U (50 mm)",
+      "type": "bin",
+      "category": "standard",
+      "description": "Standard Gridfinity 50 mm-grid bin, unlabeled, 6U.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 249.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/standard/gf_bin_50mm_5x2_6u_no-label.step"
+      },
+      "sizeBytes": 333731,
+      "sha256": "49a6c3d4551bc081d6b73cf99461e888c43a63e12971faee53468f59f677bc96",
+      "tags": [
+        "bin",
+        "standard",
+        "unlabeled",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0103.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "50 mm grid family; filename grid tokens preserved; measured height 60 mm (filename token 6U)."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "bins-ohne-label/5x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0104",
+      "name": "All Bins Prusa Print Project (50 mm)",
+      "type": "bin",
+      "category": "custom",
+      "description": "PrusaSlicer 3MF print project bundling standard 50 mm-grid bins (title \"alle-bins-prusa\", 52 mesh objects).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": null,
+        "depth": null,
+        "height": null
+      },
+      "dimensions": null,
+      "formats": [
+        "3mf"
+      ],
+      "files": {
+        "3mf": "bins/custom/gf_bin_50mm_all-bins-prusa.3mf"
+      },
+      "sizeBytes": 3067024,
+      "sha256": "d8462de28183f24c629b22a1741ed664efa4cec58392224d162a7c06efa29e0a",
+      "tags": [
+        "bin",
+        "custom",
+        "print-project",
+        "all-bins-prusa",
+        "prusa",
+        "50mm",
+        "3mf"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": null,
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: bins-ohne-label/alle-bins-prusa.3mf. 3MF PrusaSlicer print project (title \"alle-bins-prusa\", 52 mesh objects) bundling standard 50 mm-grid bins. Preview is not supported for 3MF; the web app uses a placeholder."
+      ],
+      "cadRole": "3MF model file",
+      "originalPath": "bins-ohne-label/alle-bins-prusa.3mf"
+    },
+    {
+      "id": "GF-BIN-0105",
+      "name": "125mm Sandpaper Drawer v5 10×5 6U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "125mm Sandpaper Drawer v5 10×5 6U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 10,
+        "depth": 5,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 513.5,
+        "depthMm": 263.4,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_10x5_6u_125mm-sandpaper-drawer_v5.step"
+      },
+      "sizeBytes": 1843386,
+      "sha256": "792110c11419dc7b616487d9077235c2f85b96cb88cbfef404451cf8dd762537",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "sandpaper-drawer",
+        "schleifpapier",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": "v5",
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0105.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/125mm-schleifpapier-schublade-10x5x6.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/125mm-schleifpapier-schublade-10x5x6.step"
+    },
+    {
+      "id": "GF-BIN-0106",
+      "name": "25×50×75 Blocks 2×2 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "25×50×75 Blocks 2×2 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 2,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 99.75,
+        "heightMm": 30,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_2x2_1u_25x50x75-blocks.step"
+      },
+      "sizeBytes": 153332,
+      "sha256": "e6142a239641d803280c8901c82978fc7ab2d8abd4dc6f74aea026f534ef8d61",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "25x50x75-blocks",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0106.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/25x50x75-blocks-2x2x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/25x50x75-blocks-2x2x1.step"
+    },
+    {
+      "id": "GF-BIN-0107",
+      "name": "Wire Ferrule Bin 4×2 6U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Wire Ferrule Bin 4×2 6U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 199.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_4x2_6u_wire-ferrule.step"
+      },
+      "sizeBytes": 388707,
+      "sha256": "7d161d7eeb75030c966e08ff7a3712217e8561d504f86b5e422f60457736a2eb",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "wire-ferrule",
+        "aderendhuelsen",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0107.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/aderendhülsen-4x2x6.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/aderendhülsen-4x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0108",
+      "name": "Ferrule Crimper Bin 4×2 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Ferrule Crimper Bin 4×2 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 199.75,
+        "heightMm": 46,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_4x2_1u_ferrule-crimper.step"
+      },
+      "sizeBytes": 297221,
+      "sha256": "d0a8e577a4d5b3314f5e2565bf476f6ad8183b5e8879a0478dc1911099e381a2",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "ferrule-crimper",
+        "crimper",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0108.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/adernendhülsen-crimper-4x2x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/adernendhülsen-crimper-4x2x1.step"
+    },
+    {
+      "id": "GF-BIN-0109",
+      "name": "Drill Bit Bin 5×2 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Drill Bit Bin 5×2 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 249.75,
+        "heightMm": 25.88,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_5x2_1u_drill-bit.step"
+      },
+      "sizeBytes": 412470,
+      "sha256": "1bdc71d215404858a78471793e4f50af2220d6e30f8a3adab04d8320420a33c7",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "drill-bit",
+        "bohrer",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0109.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/bohrer-5x2x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/bohrer-5x2x1.step"
+    },
+    {
+      "id": "GF-BIN-0110",
+      "name": "Thread Gauge Bin 2×1 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Thread Gauge Bin 2×1 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 99.75,
+        "heightMm": 20.25,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_2x1_1u_thread-gauge.step"
+      },
+      "sizeBytes": 86421,
+      "sha256": "9fbe881ed3cc218c479f42b26934117c05feb766613f338b9815a862886ddf52",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "thread-gauge",
+        "gewindelehre",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0110.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/gewindelehre-2x1x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/gewindelehre-2x1x1.step"
+    },
+    {
+      "id": "GF-BIN-0111",
+      "name": "15-Compartment Bin 4×2 5U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "15-Compartment Bin 4×2 5U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 2,
+        "height": 5
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 199.75,
+        "heightMm": 55,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_4x2_5u_15-compartment.step"
+      },
+      "sizeBytes": 549744,
+      "sha256": "8806f5d7e58945f5995b797d89845742850469e79c0e0f8e0faba5e2fda0387b",
+      "tags": [
+        "bin",
+        "specialized",
+        "organizer",
+        "15-compartment",
+        "50mm",
+        "5u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0111.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/Gridfinity bin 4x2x5 - 15-abteile.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/Gridfinity bin 4x2x5 - 15-abteile.step"
+    },
+    {
+      "id": "GF-BIN-0112",
+      "name": "Cable Lug Bin 5×2 6U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Cable Lug Bin 5×2 6U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 249.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_5x2_6u_cable-lug.step"
+      },
+      "sizeBytes": 590951,
+      "sha256": "829e21d34b10a299b00181c1290c00b4fecd11bcc5f3d898fbd515bc464268b3",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "cable-lug",
+        "kabelschuhe",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0112.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/kabelschuhe-5x2x6.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/kabelschuhe-5x2x6.step"
+    },
+    {
+      "id": "GF-BIN-0113",
+      "name": "Knipex Side Cutter Bin 4×1 6U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Knipex Side Cutter Bin 4×1 6U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 1,
+        "height": 6
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 199.75,
+        "heightMm": 70,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_4x1_6u_knipex-side-cutter.step"
+      },
+      "sizeBytes": 192701,
+      "sha256": "9517a3d771fc91e1f8a6cab9d5353bad3a66f405064d97903a87eeaa535f9b9d",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "knipex",
+        "side-cutter",
+        "50mm",
+        "6u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0113.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/knipex-seitenschneider-4x1x6.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/knipex-seitenschneider-4x1x6.step"
+    },
+    {
+      "id": "GF-BIN-0114",
+      "name": "Laser Distance Meter Bin 3×1 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Laser Distance Meter Bin 3×1 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 1,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 149.75,
+        "heightMm": 25,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_3x1_1u_laser-distance-meter.step"
+      },
+      "sizeBytes": 166999,
+      "sha256": "a12557d95bcf79399f22584ef0881e9e595fe280e0ccdd127a83941513fab2f9",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "laser-distance-meter",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0114.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/laserentfernung-3x1x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/laserentfernung-3x1x1.step"
+    },
+    {
+      "id": "GF-BIN-0115",
+      "name": "Caliper Bin 5×2 (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Caliper Bin 5×2 (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 2,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 249.75,
+        "heightMm": 18,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_5x2_caliper.step"
+      },
+      "sizeBytes": 378903,
+      "sha256": "6be9980887bbd2233ec3dd236acb84f438f1538705157feb5987972e3f640422",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "caliper",
+        "messschieber",
+        "50mm",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0115.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/messschieber-5x2.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/messschieber-5x2.step"
+    },
+    {
+      "id": "GF-BIN-0116",
+      "name": "Dial Indicator Bin 3×2 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Dial Indicator Bin 3×2 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 2,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 99.5,
+        "depthMm": 149.75,
+        "heightMm": 22,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_3x2_1u_dial-indicator.step"
+      },
+      "sizeBytes": 235215,
+      "sha256": "9776d561fa5208dce88fa1c8ea04375100862776f34103aa47e6b0654a83c928",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "dial-indicator",
+        "messuhr",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0116.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/messuhr-3x2x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/messuhr-3x2x1.step"
+    },
+    {
+      "id": "GF-BIN-0117",
+      "name": "Angle Gauge Bin 2×1 1U (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Angle Gauge Bin 2×1 1U (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 2,
+        "depth": 1,
+        "height": 1
+      },
+      "dimensions": {
+        "widthMm": 49.5,
+        "depthMm": 99.75,
+        "heightMm": 46,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_2x1_1u_angle-gauge.step"
+      },
+      "sizeBytes": 129213,
+      "sha256": "bf475af474d06b99de249bf01dfecbdaa56d2b560ca0999e4fb552e4f932d24d",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "angle-gauge",
+        "winkelmesser",
+        "50mm",
+        "1u",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0117.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/winkelmesser-2x1x1.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/winkelmesser-2x1x1.step"
+    },
+    {
+      "id": "GF-BIN-0118",
+      "name": "Folding Ruler Bin 1×5 (50 mm)",
+      "type": "bin",
+      "category": "specialized",
+      "description": "Folding Ruler Bin 1×5 (50 mm).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 1,
+        "depth": 5,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 249.5,
+        "depthMm": 49.75,
+        "heightMm": 60,
+        "method": "Approximate STEP point extent",
+        "source": "step_points"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "bins/specialized/gf_bin_50mm_1x5_folding-ruler.step"
+      },
+      "sizeBytes": 181234,
+      "sha256": "b1c38e546f6a27cda27ff49a8b2bee6b807883c0883af260dd17e86475ccc155",
+      "tags": [
+        "bin",
+        "specialized",
+        "tool-holder",
+        "folding-ruler",
+        "zollstock",
+        "50mm",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import."
+      },
+      "preview": "assets/images/previews/GF-BIN-0118.png",
+      "project": null,
+      "relatedFiles": [],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Original NAS path: custom-bins/zollstock-1x5.step. 50 mm grid family; translated from original German filename."
+      ],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "custom-bins/zollstock-1x5.step"
+    },
+    {
+      "id": "GF-BASE-0044",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece A1 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece A1 (corner-1) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_a1.step"
+      },
+      "sizeBytes": 704337,
+      "sha256": "6b605a76a3cc1f3bea973d5f671af3267372255f0d7ba73bf4d1aef3c24dccf8",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "corner-1",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0044.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "A1",
+        "pieceType": "corner-1",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_A1.step"
+    },
+    {
+      "id": "GF-BASE-0045",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece A2 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece A2 (corner-3) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_a2.step"
+      },
+      "sizeBytes": 704349,
+      "sha256": "b659f3612991f1979f243f233eae30d14900509c17c2ac71f5b8b9cd16483342",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "corner-3",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0045.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "A2",
+        "pieceType": "corner-3",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_A2.step"
+    },
+    {
+      "id": "GF-BASE-0046",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece B1 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece B1 (edge-y) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_b1.step"
+      },
+      "sizeBytes": 696627,
+      "sha256": "ca27eb1b269f3d9af8f5e96c65e42b8a6ba173167a0825fb05322fb5690cf863",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "edge-y",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0046.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "B1",
+        "pieceType": "edge-y",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": "boxo-42xl-15x8-edge-y",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-42xl-15x8-edge-y). Both positions B1 and B2 are required per the original print guide.",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_B1.step"
+    },
+    {
+      "id": "GF-BASE-0047",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece C1 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece C1 (corner-2) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_c1.step"
+      },
+      "sizeBytes": 704334,
+      "sha256": "20b4bc87599c39430e6b20542659fdbc632d35afee3d1c0b3460d1c7af644aa0",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "corner-2",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0047.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "C1",
+        "pieceType": "corner-2",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_C1.step"
+    },
+    {
+      "id": "GF-BASE-0048",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece C2 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece C2 (corner-4) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_c2.step"
+      },
+      "sizeBytes": 704314,
+      "sha256": "8e9c4263fa9defaf981c4c46fd833c1e5ee45c3a4a885f24c732f0843e87a07a",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "corner-4",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0048.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "C2",
+        "pieceType": "corner-4",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_C2.step"
+    },
+    {
+      "id": "GF-BASE-0049",
+      "name": "Boxo 42XL 7×8 Padded Print Project (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "PrusaSlicer 3MF project containing the four 7 × 8 padded baseplate pieces (A1, A2, B1, B2) for the 50 mm grid.",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 7,
+        "depth": 8,
+        "height": null
+      },
+      "dimensions": null,
+      "formats": [
+        "3mf"
+      ],
+      "files": {
+        "3mf": "baseplates/modular/boxo-42xl-7x8-padded-50mm/gf_baseplate_50mm_7x8_padded_print-project.3mf"
+      },
+      "sizeBytes": 5433618,
+      "sha256": "002a19e1416250d0d72318b1c6e083f876aee8a62184713b63b975509bdc6f75",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "7x8",
+        "50mm",
+        "print-project",
+        "prusa",
+        "padded",
+        "3mf"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": null,
+      "project": {
+        "id": "boxo-42xl-7x8-padded-50mm",
+        "name": "Boxo 42XL 7×8 Padded (50 mm)",
+        "assemblyGrid": {
+          "width": 7,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": null,
+        "pieceType": "print-project",
+        "features": "PrusaSlicer 3MF project containing pieces A1, A2, B1 and B2"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [
+        "Preview generation is not supported for 3MF; the web app shows a placeholder."
+      ],
+      "cadRole": "3MF print project",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-7x8-padded.3mf"
+    },
+    {
+      "id": "GF-BASE-0050",
+      "name": "Boxo 42XL 7×8 Padded Baseplate · Piece A1 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A1 (corner-1; padding 12.5 mm left) for the 7 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 212.5,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-7x8-padded-50mm/gf_baseplate_50mm_7x8_padded_a1.step"
+      },
+      "sizeBytes": 563886,
+      "sha256": "4f7ebe305edafcbb34b3cb582434ff39fe7aaf2ca7e2f9e345ef159bf3b697b8",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "7x8",
+        "50mm",
+        "piece",
+        "corner-1",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0050.png",
+      "project": {
+        "id": "boxo-42xl-7x8-padded-50mm",
+        "name": "Boxo 42XL 7×8 Padded (50 mm)",
+        "assemblyGrid": {
+          "width": 7,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "A1",
+        "pieceType": "corner-1",
+        "features": "padding 12.5 mm left"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-7x8-padded/gridfinity-baseplate-7x8-padded_A1.step"
+    },
+    {
+      "id": "GF-BASE-0051",
+      "name": "Boxo 42XL 7×8 Padded Baseplate · Piece A2 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece A2 (corner-3; padding 12.5 mm left) for the 7 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 4,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 212.5,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-7x8-padded-50mm/gf_baseplate_50mm_7x8_padded_a2.step"
+      },
+      "sizeBytes": 563980,
+      "sha256": "ea5f361430e09b3f36d02d00201c98987a0103ff5be80a5580331f17a0e064f7",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "7x8",
+        "50mm",
+        "piece",
+        "corner-3",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0051.png",
+      "project": {
+        "id": "boxo-42xl-7x8-padded-50mm",
+        "name": "Boxo 42XL 7×8 Padded (50 mm)",
+        "assemblyGrid": {
+          "width": 7,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "A2",
+        "pieceType": "corner-3",
+        "features": "padding 12.5 mm left"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-7x8-padded/gridfinity-baseplate-7x8-padded_A2.step"
+    },
+    {
+      "id": "GF-BASE-0052",
+      "name": "Boxo 42XL 7×8 Padded Baseplate · Piece B1 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B1 (corner-2; padding 12.5 mm right) for the 7 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 162.5,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-7x8-padded-50mm/gf_baseplate_50mm_7x8_padded_b1.step"
+      },
+      "sizeBytes": 427567,
+      "sha256": "92b88574c640b77185ed306fede919bd4ae76382e406e87a348779211c52e3e4",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "7x8",
+        "50mm",
+        "piece",
+        "corner-2",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0052.png",
+      "project": {
+        "id": "boxo-42xl-7x8-padded-50mm",
+        "name": "Boxo 42XL 7×8 Padded (50 mm)",
+        "assemblyGrid": {
+          "width": 7,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "B1",
+        "pieceType": "corner-2",
+        "features": "padding 12.5 mm right"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-7x8-padded/gridfinity-baseplate-7x8-padded_B1.step"
+    },
+    {
+      "id": "GF-BASE-0053",
+      "name": "Boxo 42XL 7×8 Padded Baseplate · Piece B2 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Padded modular baseplate piece B2 (corner-4; padding 12.5 mm right) for the 7 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 3,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 162.5,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-7x8-padded-50mm/gf_baseplate_50mm_7x8_padded_b2.step"
+      },
+      "sizeBytes": 427563,
+      "sha256": "6cbb6c5453776d50350d498f500e13f3654628cb33bd27a99c9e53803adf46fb",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "7x8",
+        "50mm",
+        "piece",
+        "corner-4",
+        "padded",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0053.png",
+      "project": {
+        "id": "boxo-42xl-7x8-padded-50mm",
+        "name": "Boxo 42XL 7×8 Padded (50 mm)",
+        "assemblyGrid": {
+          "width": 7,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "B2",
+        "pieceType": "corner-4",
+        "features": "padding 12.5 mm right"
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-7x8-padded-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": null,
+      "duplicateGroup": null,
+      "duplicateNote": null,
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-7x8-padded/gridfinity-baseplate-7x8-padded_B2.step"
+    },
+    {
+      "id": "GF-BASE-0054",
+      "name": "Boxo 42XL 15×8 Baseplate · Piece B2 (50 mm)",
+      "type": "baseplate",
+      "category": "modular",
+      "description": "Standard modular baseplate piece B2 (edge-y) for the 15 × 8 assembly (50 mm grid).",
+      "gridUnitMm": 50,
+      "grid": {
+        "width": 5,
+        "depth": 4,
+        "height": null
+      },
+      "dimensions": {
+        "widthMm": 250.0,
+        "depthMm": 200.0,
+        "heightMm": 5.0,
+        "method": "Print guide documented piece size",
+        "source": "print_guide"
+      },
+      "formats": [
+        "step"
+      ],
+      "files": {
+        "step": "baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_b2.step"
+      },
+      "sizeBytes": 696627,
+      "sha256": "ca27eb1b269f3d9af8f5e96c65e42b8a6ba173167a0825fb05322fb5690cf863",
+      "tags": [
+        "baseplate",
+        "modular",
+        "boxo-42xl",
+        "15x8",
+        "50mm",
+        "piece",
+        "edge-y",
+        "standard",
+        "step",
+        "cad"
+      ],
+      "version": null,
+      "source": {
+        "type": "unknown",
+        "author": "Unknown",
+        "platform": "Unknown",
+        "url": null,
+        "license": "Unknown",
+        "changes": "None — file content unmodified; standardized filename applied on import.",
+        "note": "No author or original model URL recorded. Print guide/layout generated with Gridfinity Layout Tool (https://gridfinitylayouttool.com)."
+      },
+      "preview": "assets/images/previews/GF-BASE-0054.png",
+      "project": {
+        "id": "boxo-42xl-15x8-50mm",
+        "name": "Boxo 42XL 15×8 (50 mm)",
+        "assemblyGrid": {
+          "width": 15,
+          "depth": 8
+        },
+        "gridUnitMm": 50,
+        "position": "B2",
+        "pieceType": "edge-y",
+        "features": null
+      },
+      "relatedFiles": [
+        {
+          "label": "Print guide",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/print-guide.txt",
+          "format": "txt",
+          "kind": "document"
+        },
+        {
+          "label": "Assembly map",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/assembly-map.png",
+          "format": "png",
+          "kind": "image"
+        },
+        {
+          "label": "Project README",
+          "path": "baseplates/modular/boxo-42xl-15x8-50mm/README.md",
+          "format": "md",
+          "kind": "document"
+        }
+      ],
+      "duplicateOf": "GF-BASE-0046",
+      "duplicateGroup": "boxo-42xl-15x8-edge-y",
+      "duplicateNote": "Byte-identical SHA-256 duplicate pair (boxo-42xl-15x8-edge-y). Both positions B1 and B2 are required per the original print guide.",
+      "notes": [],
+      "cadRole": "STEP CAD exchange geometry",
+      "originalPath": "für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_B2.step"
     }
   ]
 }

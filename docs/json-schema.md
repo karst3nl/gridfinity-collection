@@ -19,8 +19,8 @@ Schema version: **1.0.0**
 |---|---|---|---|
 | `schemaVersion` | string | yes | Schema version, currently `"1.0.0"` |
 | `catalogName` | string | yes | Display name on the dashboard |
-| `gridUnitMm` | number | yes | Grid unit from the repository print guides (`42`) |
-| `models` | array | yes | Array of model records (99 entries currently) |
+| `gridUnitMm` | number | yes | Default grid unit in millimetres (`42`); individual records may override it (for example `50`) |
+| `models` | array | yes | Array of model records (180 entries currently) |
 
 ## Model record
 
@@ -31,6 +31,7 @@ Schema version: **1.0.0**
   "type": "bin",
   "category": "specialized",
   "description": "Screw organizer bin (Schraubenorganizer).",
+  "gridUnitMm": 42,
   "grid": { "width": 7, "depth": 7, "height": 6 },
   "dimensions": {
     "widthMm": 293.5,
@@ -74,6 +75,7 @@ Schema version: **1.0.0**
 | `type` | `"bin" \| "baseplate" \| "insert" \| "accessory"` | yes | Main model type; drives type navigation/filter |
 | `category` | string | yes | Subcategory (`standard`, `custom`, `specialized`, `modular`, `other`, or future categories) |
 | `description` | string | yes | Short factual description |
+| `gridUnitMm` | number | optional (defaults to catalog `gridUnitMm`) | Grid unit in millimetres for this model (`42` or `50` in the current collection) |
 | `grid` | object | yes | `{ width: number \| null, depth: number \| null, height: number \| null }`; `height` is in height units (U, 7 mm per unit where verified). `null` means Unknown — never guessed. |
 | `dimensions` | object \| null | optional | `widthMm`, `depthMm`, `heightMm` (numbers or null), `method` (measurement source string), optional `source` code (`stl_mesh`, `step_points`, `print_guide`) |
 | `formats` | string[] | yes | Lowercase format identifiers; must match keys of `files` (`stl`, `step`, future `3mf`, `scad`, `obj`, …) |
@@ -102,7 +104,8 @@ Schema version: **1.0.0**
 - **Unknown means Unknown:** do not invent dimensions, origin, license, preview images, or version data. Use `null` / `"Unknown"`.
 - **Preview images:** only reference files that actually exist. Previews are isometric renders derived from the real STL/STEP geometry, generated with `npm run generate:previews` (`scripts/generate_previews.mjs`), stored in `assets/images/previews/<ID>.png` (640×400 transparent PNG). Do not add external or fabricated preview images; if no preview exists, use `null` and the UI shows a neutral schematic placeholder based on grid dimensions.
 - **Tool photos:** photos of the matching physical tool are stored as `relatedFiles` entries with `kind: "tool-photo"` and `format` set to the image extension, under `assets/images/tool-photos/<ID>.<ext>`. They are shown as a small thumbnail on model cards and as a "Matching tool" section on the detail page; they never replace the generated isometric model preview.
-- **Related files:** used for real project assets (currently the three modular baseplate print guides, assembly maps and READMEs). They are copied to `dist/` and exposed on detail pages.
+- **Related files:** used for real project assets (modular baseplate print guides, assembly maps and READMEs). They are copied to `dist/` and exposed on detail pages.
+- **Grid units:** the collection contains 42 mm-grid models and a 50 mm-grid family. Names for non-default grid units include a token such as `50mm` (for example `gf_bin_50mm_1x1_6u_no-label.step`). The web app exposes a dedicated grid-unit filter (`?gridUnit=42` / `?gridUnit=50`).
 
 ## Adding a model to the catalog
 

@@ -3,6 +3,7 @@ import {
   formatLabel,
   formatNumber,
   gridDimensionsLabel,
+  gridUnitLabel,
   heightLabel,
   resolveAssetUrl,
 } from "../lib/catalog";
@@ -57,6 +58,10 @@ export function ModelCard({ model }: ModelCardProps) {
             <span className="spec-chip">
               <Icon name="grid" size={14} />
               {gridDimensionsLabel(model)}
+            </span>
+            <span className="spec-chip">
+              <Icon name="grid" size={14} />
+              {gridUnitLabel(model.gridUnitMm)}
             </span>
             <span className="spec-chip">
               <Icon name="ruler" size={14} />

@@ -52,8 +52,12 @@ export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
               <dd>{stats.formats.map(formatLabel).join(", ") || "None"}</dd>
             </div>
             <div>
-              <dt>Grid unit</dt>
-              <dd>{catalog.gridUnitMm} mm</dd>
+              <dt>Grid units</dt>
+              <dd>
+                {(stats.gridUnits.length > 0 ? stats.gridUnits : [catalog.gridUnitMm])
+                  .map((unit) => `${unit} mm`)
+                  .join(", ")}
+              </dd>
             </div>
             <div>
               <dt>Catalog warnings</dt>
@@ -141,9 +145,10 @@ export function AboutPage({ models, catalog, warnings }: AboutPageProps) {
             <code>docs/inventory.md</code> for evidence and measured dimensions.
           </p>
           <p>
-            No model preview images exist yet; model cards show a neutral schematic placeholder instead. The
-            three existing modular baseplate assembly maps are available as project resources on the
-            corresponding model detail pages. All model files are preserved unmodified.
+            Generated isometric preview images are shown for STL and STEP models; 3MF and ASCII STL
+            models use a neutral schematic placeholder. Modular baseplate assembly maps and print guides are
+            available as project resources on the corresponding model detail pages. All model files are
+            preserved unmodified.
           </p>
         </section>
 

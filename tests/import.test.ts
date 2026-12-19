@@ -105,6 +105,9 @@ describe("filename scanning and translation", () => {
     expect(versioned.version).toBe("v2");
     expect(versioned.height).toBe(3);
     expect(versioned.descriptionSlug).toBe("lathe-holder");
+
+    const fifty = parseFilenameHints("gf_bin_50mm_1x2_6u_label.step");
+    expect(fifty).toMatchObject({ gridUnitMm: 50, width: 1, depth: 2, height: 6 });
   });
 
   it("ignores millimetre dimensions as grid tokens", () => {
@@ -169,11 +172,29 @@ ENDSEC;`;
     expect(scan.productNames).toContain("Gridfinity bin 2x1x5");
   });
 
+  it("converts STEP point extents from metres to millimetres", () => {
+    const text = `ISO-10303-21;
+DATA;
+#353=(
+LENGTH_UNIT()
+NAMED_UNIT(*)
+SI_UNIT($,.METRE.)
+);
+#1=CARTESIAN_POINT('',(0.,0.,0.));
+#2=CARTESIAN_POINT('',(0.0333,0.021475,0.01215));
+ENDSEC;`;
+    const scan = scanStepText(text);
+    expect(scan.bbox).toEqual({ widthMm: 33.3, depthMm: 21.48, heightMm: 12.15 });
+  });
+
   it("derives grid cells and height units from measured millimetres", () => {
     expect(cellsFromFootprintMm(41.5)).toBe(1);
     expect(cellsFromFootprintMm(83.5)).toBe(2);
     expect(cellsFromFootprintMm(146.5)).toBe(3.5);
     expect(cellsFromFootprintMm(100)).toBeNull();
+    expect(cellsFromFootprintMm(49.5, 50)).toBe(1);
+    expect(cellsFromFootprintMm(99.5, 50)).toBe(2);
+    expect(cellsFromFootprintMm(149.5, 50)).toBe(3);
     expect(heightUnitsFromMm(42)).toBe(6);
     expect(heightUnitsFromMm(56)).toBe(8);
     expect(heightUnitsFromMm(35)).toBe(5);
@@ -213,6 +234,15 @@ describe("standardized names, paths and validation", () => {
       "Description is required to build the filename.",
     );
     expect(buildModelFilename({ ...meta, version: "V1" }, "stl").filename).toContain("_v1.stl");
+    expect(
+      buildModelFilename({ ...meta, gridUnitMm: "50", gridWidth: "1", gridDepth: "2", gridHeight: "6", description: "label" }, "step").filename,
+    ).toBe("gf_bin_50mm_1x2_6u_label.step");
+    expect(
+      buildModelFilename(
+        { ...meta, type: "baseplate", gridUnitMm: "50", gridWidth: "15", gridDepth: "8", gridHeight: "", description: "standard", position: "A1" },
+        "step",
+      ).filename,
+    ).toBe("gf_baseplate_50mm_15x8_standard_a1.step");
   });
 
   it("maps types/categories to repository folders", () => {

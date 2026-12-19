@@ -52,6 +52,7 @@ export interface ModelRecord {
   type: ModelType;
   category: string;
   description: string;
+  gridUnitMm: number;
   grid: GridSize;
   dimensions: Dimensions | null;
   formats: string[];
@@ -93,10 +94,13 @@ export type SortOption =
   | "grid-desc"
   | "height-desc";
 
+export const DEFAULT_GRID_UNIT_MM = 42;
+
 export interface FilterState {
   q: string;
   type: string;
   category: string;
+  gridUnit: string;
   width: string;
   depth: string;
   height: string;

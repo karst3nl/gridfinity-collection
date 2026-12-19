@@ -111,9 +111,11 @@ function emptyMetadata(fileName: string, format: string): DraftMetadata {
     category: "standard",
     projectFolder: "",
     description: "",
+    gridUnitMm: "42",
     gridWidth: "",
     gridDepth: "",
     gridHeight: "",
+    position: "",
     version: "",
     tags: format,
     sourceType: "unknown",
@@ -913,6 +915,20 @@ export function ImportPage({ catalog, online }: ImportPageProps) {
                           />
                         </div>
                         <div className="field">
+                          <label htmlFor={`${draft.clientId}-gu`}>Grid unit (mm)</label>
+                          <input
+                            id={`${draft.clientId}-gu`}
+                            data-testid="draft-grid-unit"
+                            type="number"
+                            min="1"
+                            step="1"
+                            value={meta.gridUnitMm}
+                            onChange={(event) =>
+                              updateMetadata(draft.clientId, { gridUnitMm: event.target.value })
+                            }
+                          />
+                        </div>
+                        <div className="field">
                           <label htmlFor={`${draft.clientId}-gw`}>Grid width</label>
                           <input
                             id={`${draft.clientId}-gw`}
@@ -951,6 +967,18 @@ export function ImportPage({ catalog, online }: ImportPageProps) {
                             value={meta.gridHeight}
                             onChange={(event) =>
                               updateMetadata(draft.clientId, { gridHeight: event.target.value })
+                            }
+                          />
+                        </div>
+                        <div className="field">
+                          <label htmlFor={`${draft.clientId}-position`}>Position (optional)</label>
+                          <input
+                            id={`${draft.clientId}-position`}
+                            data-testid="draft-position"
+                            value={meta.position}
+                            placeholder="e.g. a1"
+                            onChange={(event) =>
+                              updateMetadata(draft.clientId, { position: event.target.value })
                             }
                           />
                         </div>

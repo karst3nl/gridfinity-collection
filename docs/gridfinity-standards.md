@@ -4,7 +4,7 @@ This document summarizes only conventions and dimensions that could be verified 
 
 ## Grid unit
 
-- All three original modular baseplate print guides state: **Grid unit: 42 mm**.
+- The three original 42 mm modular baseplate print guides state **Grid unit: 42 mm**; two later modular project guides state **Grid unit: 50 mm**. Each catalog model records its grid unit in `gridUnitMm`.
 
 ## Observed footprints (STL mesh measurements)
 
@@ -44,8 +44,10 @@ Several custom or tool-holder models have heights that do not map cleanly to a w
 Preferred schema:
 
 ```text
-gf_<type>_<width>x<depth>_<height>_<description>[_v<version>].<extension>
+gf_<type>[_50mm]_<width>x<depth>_<height>_<description>[_<position>][_v<version>].<extension>
 ```
+
+The `50mm` token is added only for the non-default 50 mm grid family; 42 mm models omit it. Modular baseplate pieces carry their assembly position token such as `a1`.
 
 Applied rules:
 

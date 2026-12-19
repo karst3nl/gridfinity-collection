@@ -20,7 +20,7 @@ The print guides were normalized into the modular project folders and their cont
 
 ## Verified geometric information (not a print profile)
 
-- Grid unit stated in the modular baseplate print guides: **42 mm**.
+- Grid units stated in the modular baseplate print guides: **42 mm** (three original projects) and **50 mm** (two Boxo 42XL projects).
 - Measured STL piece heights: modular STL baseplate set `boxo-745mm-17x9` = **4.65 mm** (guide states 4.7 mm); standard baseplates `4x3` and `4x4` = **4.5 mm**.
 - See `docs/inventory.md` for measured bounding boxes of every model file.
 

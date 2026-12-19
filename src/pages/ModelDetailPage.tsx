@@ -7,6 +7,7 @@ import {
   formatLabel,
   formatNumber,
   getModelById,
+  gridUnitLabel,
   resolveAssetUrl,
   typeLabel,
 } from "../lib/catalog";
@@ -322,6 +323,11 @@ export function ModelDetailPage({ model, modelId, models, online }: ModelDetailP
               <Icon name="ruler" size={18} /> Dimensions
             </h2>
             <div className="dimension-grid">
+              <div className="dimension-box">
+                <span className="dimension-box__label">Grid unit</span>
+                <strong>{formatNumber(model.gridUnitMm)}</strong>
+                <span className="dimension-box__unit">mm · {gridUnitLabel(model.gridUnitMm)}</span>
+              </div>
               <div className="dimension-box">
                 <span className="dimension-box__label">Grid width</span>
                 <strong>{formatNumber(model.grid.width)}</strong>

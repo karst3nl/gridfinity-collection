@@ -70,7 +70,7 @@ src/
     ├── ImportPage.tsx         Maintainer Add Model workflow (scan, normalize, preview, commit/push)
     └── AboutPage.tsx          Data source, privacy, PWA/install info, adding models
 
-assets/images/previews/        99 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
+assets/images/previews/        175 generated isometric PNG previews (<MODEL_ID>.png, 640×400)
 assets/images/tool-photos/     5 matching tool photos referenced as relatedFiles (kind: "tool-photo")
 public/
 ├── data/catalog.json          Canonical structured model database (schema 1.0.0)
@@ -85,8 +85,8 @@ public/
 
 1. `useCatalog` fetches `data/catalog.json` relative to `document.baseURI` (`loadCatalog`).
 2. `validateCatalog` validates the raw JSON at runtime. Invalid individual records, duplicate IDs or missing fields are skipped with warnings rather than crashing the app; missing optional fields are normalized to safe defaults.
-3. Filters are represented in the URL hash query (`#/models?type=bin&width=4&format=step&q=screw`), so search/filter states are shareable and the back/forward history works. Filtering is synchronous client-side over 99 records.
-4. Search runs over name, ID, type, category, description, tags, formats, version, source/license fields, notes, project metadata and grid tokens. Multiple words are combined with AND semantics after diacritic normalization.
+3. Filters are represented in the URL hash query (`#/models?type=bin&gridUnit=50&width=4&format=step&q=screw`), so search/filter states are shareable and the back/forward history works. This includes a dedicated 42 mm / 50 mm grid-unit filter. Filtering is synchronous client-side over 180 records.
+4. Search runs over name, ID, type, category, description, tags, formats, version, source/license fields, notes, project metadata, grid tokens and grid units (42 mm / 50 mm). Multiple words are combined with AND semantics after diacritic normalization.
 5. Download URLs are built with `resolveAssetUrl(relativePath)`, which resolves each repository-relative path against `document.baseURI` (working at `/` and below `/gridfinity-collection/`). Model files are never fetched by the app itself — only when the user clicks a download link.
 6. Favorites are persisted in `LocalStorage` (`gridfinity.favorites.v1`); theme preference uses `gridfinity.theme.v1`. Both are local-only and guarded against storage errors.
 

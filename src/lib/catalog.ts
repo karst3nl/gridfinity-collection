@@ -1,3 +1,4 @@
+import { DEFAULT_GRID_UNIT_MM } from "./types";
 import type {
   CatalogLoadResult,
   Dimensions,
@@ -20,6 +21,7 @@ export const DEFAULT_FILTERS: FilterState = {
   q: "",
   type: "",
   category: "",
+  gridUnit: "",
   width: "",
   depth: "",
   height: "",
@@ -169,7 +171,7 @@ function normalizeRelatedFiles(value: unknown): RelatedFile[] {
   return result;
 }
 
-function normalizeModel(raw: unknown, warnings: string[]): ModelRecord | null {
+function normalizeModel(raw: unknown, warnings: string[], defaultGridUnitMm = DEFAULT_GRID_UNIT_MM): ModelRecord | null {
   if (!isRecord(raw)) {
     warnings.push("Skipped a catalog entry that is not an object.");
     return null;
@@ -211,12 +213,15 @@ function normalizeModel(raw: unknown, warnings: string[]): ModelRecord | null {
     : [];
   const preview = normalizePath(raw.preview);
 
+  const rawGridUnit = asFiniteNumber(raw.gridUnitMm);
+  const gridUnitMm = rawGridUnit !== null && rawGridUnit > 0 ? rawGridUnit : defaultGridUnitMm;
   return {
     id,
     name,
     type: raw.type as ModelType,
     category: asString(raw.category, "other").toLowerCase() || "other",
     description: asString(raw.description),
+    gridUnitMm,
     grid: normalizeGrid(raw.grid),
     dimensions: normalizeDimensions(raw.dimensions),
     formats,
@@ -246,7 +251,12 @@ export function validateCatalog(raw: unknown): CatalogLoadResult {
   const warnings: string[] = [];
   if (!isRecord(raw)) {
     return {
-      catalog: { schemaVersion: "unknown", catalogName: "Gridfinity Collection", gridUnitMm: 42, models: [] },
+      catalog: {
+        schemaVersion: "unknown",
+        catalogName: "Gridfinity Collection",
+        gridUnitMm: DEFAULT_GRID_UNIT_MM,
+        models: [],
+      },
       warnings: ["Catalog data is not a JSON object."],
       skipped: 0,
     };
@@ -254,11 +264,13 @@ export function validateCatalog(raw: unknown): CatalogLoadResult {
   const rawModels = Array.isArray(raw.models) ? raw.models : [];
   if (!Array.isArray(raw.models)) warnings.push("Catalog has no models array.");
 
+  const rootGridUnit = asFiniteNumber(raw.gridUnitMm);
+  const defaultGridUnitMm = rootGridUnit !== null && rootGridUnit > 0 ? rootGridUnit : DEFAULT_GRID_UNIT_MM;
   const models: ModelRecord[] = [];
   const seenIds = new Set<string>();
   let skipped = 0;
   for (const entry of rawModels) {
-    const model = normalizeModel(entry, warnings);
+    const model = normalizeModel(entry, warnings, defaultGridUnitMm);
     if (!model) {
       skipped += 1;
       continue;
@@ -276,7 +288,7 @@ export function validateCatalog(raw: unknown): CatalogLoadResult {
     catalog: {
       schemaVersion: asString(raw.schemaVersion, "1.0.0"),
       catalogName: asString(raw.catalogName, "Gridfinity Collection") || "Gridfinity Collection",
-      gridUnitMm: asFiniteNumber(raw.gridUnitMm) ?? 42,
+      gridUnitMm: defaultGridUnitMm,
       models,
     },
     warnings,
@@ -308,6 +320,7 @@ export function modelSearchText(model: ModelRecord): string {
     model.source.license,
     model.source.note ?? "",
     model.notes.join(" "),
+    `${model.gridUnitMm}mm ${model.gridUnitMm} mm grid`,
     model.project ? `${model.project.name} ${model.project.position ?? ""} ${model.project.pieceType ?? ""} ${model.project.features ?? ""}` : "",
     model.grid.width !== null && model.grid.depth !== null
       ? `${model.grid.width}x${model.grid.depth} ${model.grid.width}×${model.grid.depth}`
@@ -333,6 +346,7 @@ export function filtersFromSearchParams(params: URLSearchParams): FilterState {
     q: params.get("q") ?? "",
     type: params.get("type") ?? "",
     category: params.get("category") ?? "",
+    gridUnit: params.get("gridUnit") ?? "",
     width: params.get("width") ?? "",
     depth: params.get("depth") ?? "",
     height: params.get("height") ?? "",
@@ -350,6 +364,7 @@ export function filtersToSearchParams(filters: FilterState): URLSearchParams {
   if (filters.q.trim()) params.set("q", filters.q.trim());
   if (filters.type) params.set("type", filters.type);
   if (filters.category) params.set("category", filters.category);
+  if (filters.gridUnit) params.set("gridUnit", filters.gridUnit);
   if (filters.width) params.set("width", filters.width);
   if (filters.depth) params.set("depth", filters.depth);
   if (filters.height) params.set("height", filters.height);
@@ -367,6 +382,7 @@ export function countActiveFilters(filters: FilterState): number {
   if (filters.q.trim()) count += 1;
   if (filters.type) count += 1;
   if (filters.category) count += 1;
+  if (filters.gridUnit) count += 1;
   if (filters.width) count += 1;
   if (filters.depth) count += 1;
   if (filters.height) count += 1;
@@ -384,6 +400,7 @@ export function filterModels(
   favoriteIds: ReadonlySet<string> = new Set(),
 ): ModelRecord[] {
   const tokens = normalizeSearchText(filters.q).split(" ").filter(Boolean);
+  const gridUnitFilter = asFiniteNumber(filters.gridUnit);
   const widthFilter = filters.width === "unknown" ? null : asFiniteNumber(filters.width);
   const depthFilter = filters.depth === "unknown" ? null : asFiniteNumber(filters.depth);
   const heightFilter = filters.height === "unknown" ? null : asFiniteNumber(filters.height);
@@ -391,6 +408,7 @@ export function filterModels(
   return models.filter((model) => {
     if (filters.type && model.type !== filters.type) return false;
     if (filters.category && model.category !== filters.category) return false;
+    if (filters.gridUnit && (gridUnitFilter === null || model.gridUnitMm !== gridUnitFilter)) return false;
     if (filters.width) {
       if (filters.width === "unknown") {
         if (model.grid.width !== null) return false;
@@ -458,6 +476,8 @@ export interface CatalogStats {
   total: number;
   typeCounts: Record<string, number>;
   categoryCounts: Record<string, number>;
+  gridUnits: number[];
+  gridUnitCounts: Record<string, number>;
   formats: string[];
   formatCount: number;
   favoritesCount: number;
@@ -469,18 +489,26 @@ export function computeStats(
 ): CatalogStats {
   const typeCounts: Record<string, number> = { bin: 0, baseplate: 0, insert: 0, accessory: 0 };
   const categoryCounts: Record<string, number> = {};
+  const gridUnitCounts: Record<string, number> = {};
   const formatSet = new Set<string>();
   for (const model of models) {
     typeCounts[model.type] = (typeCounts[model.type] ?? 0) + 1;
     categoryCounts[model.category] = (categoryCounts[model.category] ?? 0) + 1;
+    gridUnitCounts[String(model.gridUnitMm)] = (gridUnitCounts[String(model.gridUnitMm)] ?? 0) + 1;
     for (const format of model.formats) formatSet.add(format.toUpperCase());
   }
+  const gridUnits = Object.keys(gridUnitCounts)
+    .map(Number)
+    .filter((unit) => Number.isFinite(unit))
+    .sort((a, b) => a - b);
   const formats = Array.from(formatSet).sort();
   const favoritesCount = models.filter((m) => favoriteIds.has(m.id)).length;
   return {
     total: models.length,
     typeCounts,
     categoryCounts,
+    gridUnits,
+    gridUnitCounts,
     formats,
     formatCount: formats.length,
     favoritesCount,
@@ -488,6 +516,7 @@ export function computeStats(
 }
 
 export function getDistinctFilterOptions(models: ModelRecord[]) {
+  const gridUnits = new Set<number>();
   const widths = new Set<number>();
   const depths = new Set<number>();
   const heights = new Set<number>();
@@ -497,6 +526,7 @@ export function getDistinctFilterOptions(models: ModelRecord[]) {
   let hasUnknownDepth = false;
   let hasUnknownHeight = false;
   for (const model of models) {
+    if (Number.isFinite(model.gridUnitMm)) gridUnits.add(model.gridUnitMm);
     if (model.grid.width === null) hasUnknownWidth = true;
     else widths.add(model.grid.width);
     if (model.grid.depth === null) hasUnknownDepth = true;
@@ -508,6 +538,7 @@ export function getDistinctFilterOptions(models: ModelRecord[]) {
   }
   const numericSort = (a: number, b: number) => a - b;
   return {
+    gridUnits: Array.from(gridUnits).sort(numericSort),
     widths: Array.from(widths).sort(numericSort),
     depths: Array.from(depths).sort(numericSort),
     heights: Array.from(heights).sort(numericSort),
@@ -536,6 +567,10 @@ export function formatNumber(value: number | null | undefined, suffix = ""): str
 export function gridDimensionsLabel(model: ModelRecord): string {
   if (model.grid.width === null || model.grid.depth === null) return "Unknown grid";
   return `${model.grid.width} × ${model.grid.depth} Grid`;
+}
+
+export function gridUnitLabel(gridUnitMm: number): string {
+  return `${formatNumber(gridUnitMm)} mm Grid`;
 }
 
 export function heightLabel(model: ModelRecord): string {

@@ -169,12 +169,12 @@ describe("catalog data integrity", () => {
     expect(accessory?.files.stl).toBe("accessories/other/gf_accessory_baseplate-holder-desk.stl");
   });
 
-  it("records the three exact duplicate pairs by ID", () => {
+  it("records the four exact duplicate pairs by ID", () => {
     const { catalog } = loadValidated();
     const duplicates = catalog.models.filter((m) => m.duplicateGroup !== null);
-    expect(duplicates).toHaveLength(6);
+    expect(duplicates).toHaveLength(8);
     const linked = catalog.models.filter((m) => m.duplicateOf !== null);
-    expect(linked).toHaveLength(3);
+    expect(linked).toHaveLength(4);
     for (const model of linked) {
       const original = getModelById(catalog.models, model.duplicateOf!);
       expect(original?.sha256).toBe(model.sha256);
@@ -262,6 +262,9 @@ describe("search, filters and sorting", () => {
     expect(filterModels(models, makeFilters({ type: "baseplate" })).length).toBeGreaterThanOrEqual(31);
     expect(filterModels(models, makeFilters({ type: "accessory" })).length).toBeGreaterThanOrEqual(1);
     expect(filterModels(models, makeFilters({ category: "modular" })).length).toBeGreaterThanOrEqual(29);
+    expect(filterModels(models, makeFilters({ gridUnit: "42" })).length).toBeGreaterThanOrEqual(125);
+    expect(filterModels(models, makeFilters({ gridUnit: "50" })).length).toBeGreaterThanOrEqual(55);
+    expect(filterModels(models, makeFilters({ gridUnit: "50", type: "bin" })).length).toBeGreaterThanOrEqual(36);
     expect(
       filterModels(models, makeFilters({ type: "baseplate", width: "4", depth: "5", format: "stl" })).length,
     ).toBeGreaterThanOrEqual(3);
@@ -305,6 +308,7 @@ describe("search, filters and sorting", () => {
     const options = getDistinctFilterOptions(models);
     expect(options.widths).toContain(1);
     expect(options.widths).toContain(7);
+    expect(options.gridUnits).toEqual(expect.arrayContaining([42, 50]));
     expect(options.hasUnknownWidth).toBe(true);
     expect(options.hasUnknownDepth).toBe(true);
     expect(options.hasUnknownHeight).toBe(true);
@@ -319,6 +323,7 @@ describe("search, filters and sorting", () => {
       q: "baseplate",
       type: "baseplate",
       category: "modular",
+      gridUnit: "50",
       width: "4",
       depth: "5",
       height: "unknown",
@@ -331,7 +336,7 @@ describe("search, filters and sorting", () => {
     const params = filtersToSearchParams(filters);
     const parsed = filtersFromSearchParams(params);
     expect(parsed).toEqual(filters);
-    expect(countActiveFilters(parsed)).toBe(10);
+    expect(countActiveFilters(parsed)).toBe(11);
     expect(filtersToSearchParams(DEFAULT_FILTERS).toString()).toBe("");
   });
 

@@ -5,7 +5,6 @@ import {
   computeStats,
   formatLabel,
   getRecentModels,
-  typeLabel,
   TYPE_LABELS,
 } from "../lib/catalog";
 import { useFavorites } from "../hooks/useFavorites";
@@ -37,7 +36,7 @@ const STAT_DEFS: {
 const TYPE_DESCRIPTIONS: Record<string, string> = {
   bin: "Standard, custom and specialized Gridfinity bins.",
   baseplate: "Standard single-piece and modular multi-piece baseplates.",
-  insert: "Dividers and organizer inserts (none cataloged yet).",
+  insert: "Dividers and organizer inserts.",
   accessory: "Clips, labels, magnets and other accessories.",
 };
 
@@ -101,6 +100,9 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
         <div className="hero__meta">
           <span>
             <Icon name="grid" size={15} /> {stats.total} model files
+          </span>
+          <span>
+            <Icon name="grid" size={15} /> {stats.gridUnits.length > 0 ? `${stats.gridUnits.join(" / ")} mm grids` : "Grid unknown"}
           </span>
           <span>
             <Icon name="file" size={15} /> {stats.formats.map(formatLabel).join(" · ") || "No formats"}
@@ -238,7 +240,7 @@ export function DashboardPage({ models, catalogName, onSearch, onNavigate }: Das
           no backend and no tracking. All source and license fields are documented as <strong>Unknown</strong>{" "}
           where no verified information exists.{" "}
           <span className="muted">
-            Note: {typeLabel("insert")} filter is available, but the collection currently contains no insert models.
+            Grid units: {stats.gridUnits.length > 0 ? stats.gridUnits.map((unit) => `${unit} mm`).join(" / ") : "Unknown"}.
           </span>
         </p>
       </section>

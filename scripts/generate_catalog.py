@@ -65,6 +65,7 @@ def parse_filename(stem: str) -> dict[str, str]:
     info = {
         "type": "Unknown",
         "grid": "Unknown",
+        "gridUnit": "42mm",
         "height": "Unknown",
         "description": "Unknown",
         "version": "—",
@@ -80,6 +81,8 @@ def parse_filename(stem: str) -> dict[str, str]:
 
     info["type"] = tokens[1]
     rest = tokens[2:]
+    if rest and re.fullmatch(r"\d+mm", rest[0]):
+        info["gridUnit"] = rest.pop(0)
 
     if rest and DIM_RE.match(rest[0]):
         info["grid"] = rest.pop(0)
@@ -213,14 +216,15 @@ def generate_block(entries: list[dict[str, str]]) -> str:
             f"<summary><strong>{category}</strong> · {len(group_entries)} {file_word}</summary>"
         )
         lines.append("")
-        lines.append("| Model | Grid | Height | Format |")
-        lines.append("| --- | --- | --- | --- |")
+        lines.append("| Model | Grid | Grid unit | Height | Format |")
+        lines.append("| --- | --- | --- | --- | --- |")
         for entry in group_entries:
             model_link = f"[{escape_cell(entry['name'])}]({entry['path']})"
             grid = "—" if entry["grid"] == "Unknown" else entry["grid"]
+            grid_unit = entry["gridUnit"].replace("mm", " mm")
             height = "—" if entry["height"] == "Unknown" else entry["height"]
             lines.append(
-                f"| {model_link} | {escape_cell(grid)} | {escape_cell(height)} | {entry['format']} |"
+                f"| {model_link} | {escape_cell(grid)} | {escape_cell(grid_unit)} | {escape_cell(height)} | {entry['format']} |"
             )
         lines.append("")
         lines.append("</details>")

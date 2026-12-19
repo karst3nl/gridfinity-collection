@@ -54,3 +54,13 @@ Both have a 2 × 3 cell footprint (different axis naming order) and 6U height, b
 - Kept all copies, including the three exact duplicate pairs, to preserve the complete modular assembly set exactly as exported.
 - Documented duplicates here and in `docs/inventory.md`.
 - No automatic deletion.
+
+## Additional duplicate pair in the 50 mm-grid import
+
+The later `/mnt/3d-files/03-50mm-gridfinty` import adds one more exact duplicate pair in the `für-boxo-42xl/gridfinity-baseplate-15x8` modular project:
+
+| SHA-256 | Original files | New paths | Size (bytes) | Assessment |
+|---|---|---|---:|---|
+| `ca27eb1b269f3d9af8f5e96c65e42b8a6ba173167a0825fb05322fb5690cf863` | `für-boxo-42xl/gridfinity-baseplate-15x8/gridfinity-baseplate-15x8_B1.step`, `..._B2.step` | `baseplates/modular/boxo-42xl-15x8-50mm/gf_baseplate_50mm_15x8_standard_b1.step`, `..._b2.step` | 696627 | **Exact duplicate pair.** The 50 mm-grid print guide groups B1 and B2 under one `edge-y` piece and asks for both to be printed. Both catalog positions are retained and linked via `duplicateGroup`. |
+
+Total exact duplicates in the catalog: **4 pairs (8 files, 4 redundant copies)**, all retained without deletion.

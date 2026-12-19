@@ -58,9 +58,11 @@ const METADATA_FIELDS = [
   "category",
   "projectFolder",
   "description",
+  "gridUnitMm",
   "gridWidth",
   "gridDepth",
   "gridHeight",
+  "position",
   "version",
   "tags",
   "sourceType",
@@ -703,7 +705,7 @@ function applyMetadataOverrides(baseMeta, overrides) {
 
   const deriveTags =
     !overrideKeys.has("tags") &&
-    ["description", "type", "category", "gridHeight", "version"].some((k) => overrideKeys.has(k));
+    ["description", "type", "category", "gridUnitMm", "gridHeight", "version"].some((k) => overrideKeys.has(k));
   if (deriveTags) {
     merged.tags = defaultTags(merged, merged.formatForTags ?? baseMeta.formatForTags ?? "stl");
   }
@@ -1670,7 +1672,7 @@ function printScanReport(plan, planFile) {
         const grid = m.gridWidth && m.gridDepth ? `${m.gridWidth}x${m.gridDepth}` : "—";
         console.log(`   name: ${m.name}`);
         console.log(
-          `   metadata: type=${m.type} · category=${m.category}${m.projectFolder ? ` · projectFolder=${m.projectFolder}` : ""} · grid=${grid} · height=${m.gridHeight ? `${m.gridHeight}U` : "—"} · description="${m.description}" · version=${m.version || "—"}`,
+          `   metadata: type=${m.type} · category=${m.category}${m.projectFolder ? ` · projectFolder=${m.projectFolder}` : ""} · grid=${grid} · gridUnit=${m.gridUnitMm || "42"}mm · height=${m.gridHeight ? `${m.gridHeight}U` : "—"} · description="${m.description}" · version=${m.version || "—"}`,
         );
         console.log(`   tags: ${m.tags || "—"}`);
       }

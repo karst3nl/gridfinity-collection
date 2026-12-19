@@ -1,5 +1,7 @@
 import type { Catalog, ModelRecord, ModelType, SourceType } from "./types";
 
+const DEFAULT_GRID_UNIT_MM = 42;
+
 export const CATEGORY_OPTIONS: Record<ModelType, string[]> = {
   bin: ["standard", "custom", "specialized"],
   baseplate: ["standard", "custom", "modular"],
@@ -42,9 +44,11 @@ export interface DraftMetadata {
   category: string;
   projectFolder: string;
   description: string;
+  gridUnitMm: string;
   gridWidth: string;
   gridDepth: string;
   gridHeight: string;
+  position: string;
   version: string;
   tags: string;
   sourceType: SourceType;
@@ -76,6 +80,7 @@ export interface FilenameHints {
   width: number | null;
   depth: number | null;
   height: number | null;
+  gridUnitMm: number | null;
   version: string | null;
   descriptionSlug: string;
   productNames: string[];
@@ -178,6 +183,8 @@ export function parseFilenameHints(fileName: string): FilenameHints {
   let depth: number | null = null;
   let height: number | null = null;
   let version: string | null = null;
+  const gridUnitMatch = lower.match(/(?:^|[\s_-])(42|50)mm(?=$|[\s_-])/i);
+  const gridUnitMm = gridUnitMatch ? Number(gridUnitMatch[1]) : null;
 
   const versionMatch = lower.match(/(?:^|[\s-])(v\d+)(?=$|[\s-])/i);
   if (versionMatch) version = versionMatch[1].toLowerCase();
@@ -190,7 +197,7 @@ export function parseFilenameHints(fileName: string): FilenameHints {
     const after = lower.slice(match.index + match[0].length);
     const before = lower.slice(0, match.index);
     const hasMmAfter = /^\s*mm\b/.test(after);
-    const hasMmBefore = /mm\s*$/.test(before);
+    const hasMmBefore = /\d+(?:\.\d+)?mm$/.test(before);
     const nums = [match[1], match[2], match[3]].filter((v): v is string => Boolean(v)).map(Number);
     if (hasMmAfter || hasMmBefore) continue;
     if (nums.some((n) => !Number.isFinite(n) || n <= 0 || n > 30)) continue;
@@ -216,12 +223,13 @@ export function parseFilenameHints(fileName: string): FilenameHints {
   descRaw = descRaw
     .replace(/(?:^|[\s-])v\d+(?=$|[\s-])/gi, " ")
     .replace(/(?:^|[\s-])\d+(?:\.\d+)?\s*(?:u|h)(?=$|[\s-])/gi, " ")
+    .replace(/(?:^|[\s-])(?:42|50)mm(?=$|[\s-])/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
   const translated = translateDescription(descRaw);
   const descriptionSlug = slugify(translated) || "model";
 
-  return { width, depth, height, version, descriptionSlug, productNames: [] };
+  return { width, depth, height, gridUnitMm, version, descriptionSlug, productNames: [] };
 }
 
 export function detectTypeAndCategory(fileName: string, descriptionSlug: string): { type: ModelType; category: string } {
@@ -373,9 +381,17 @@ export function scanStepText(text: string): { bbox: { widthMm: number; depthMm: 
     }
   }
   if (xs.length === 0) return { bbox: null, productNames };
-  const width = Math.max(...xs) - Math.min(...xs);
-  const depth = Math.max(...ys) - Math.min(...ys);
-  const height = Math.max(...zs) - Math.min(...zs);
+  // STEP files are usually in millimetres, but some CAD exports store raw
+  // coordinates in metres (SI_UNIT($,.METRE.) without a MILLI prefix).
+  // Convert such files to millimetres so measured extents stay comparable.
+  const hasMillimetreLengthUnit =
+    /LENGTH_UNIT\(\)\s*NAMED_UNIT\(\*\)\s*SI_UNIT\(\s*\.MILLI\.\s*,\s*\.METRE\.\s*\)/.test(text);
+  const hasMetreLengthUnit =
+    /LENGTH_UNIT\(\)\s*NAMED_UNIT\(\*\)\s*SI_UNIT\(\s*\$\s*,\s*\.METRE\.\s*\)/.test(text);
+  const lengthScale = !hasMillimetreLengthUnit && hasMetreLengthUnit ? 1000 : 1;
+  const width = (Math.max(...xs) - Math.min(...xs)) * lengthScale;
+  const depth = (Math.max(...ys) - Math.min(...ys)) * lengthScale;
+  const height = (Math.max(...zs) - Math.min(...zs)) * lengthScale;
   return {
     bbox: {
       widthMm: Math.round(width * 100) / 100,
@@ -386,9 +402,9 @@ export function scanStepText(text: string): { bbox: { widthMm: number; depthMm: 
   };
 }
 
-export function cellsFromFootprintMm(mm: number): number | null {
-  if (!Number.isFinite(mm) || mm <= 0) return null;
-  const units = (mm + 0.5) / 42;
+export function cellsFromFootprintMm(mm: number, gridUnitMm = DEFAULT_GRID_UNIT_MM): number | null {
+  if (!Number.isFinite(mm) || mm <= 0 || !Number.isFinite(gridUnitMm) || gridUnitMm <= 0) return null;
+  const units = (mm + 0.5) / gridUnitMm;
   const rounded = Math.round(units * 2) / 2;
   if (rounded < 0.5 || rounded > 30) return null;
   return Math.abs(units - rounded) <= 0.07 ? rounded : null;
@@ -436,13 +452,18 @@ export function encodeUtf8Base64(text: string): string {
   return bytesToBase64(new TextEncoder().encode(text));
 }
 
-export function defaultTags(meta: Pick<DraftMetadata, "type" | "category" | "description" | "gridHeight" | "version">, format: string): string {
+export function defaultTags(
+  meta: Pick<DraftMetadata, "type" | "category" | "description" | "gridUnitMm" | "gridHeight" | "version">,
+  format: string,
+): string {
   const words = slugify(meta.description).split("-").filter((word) => word.length > 1);
   const height = meta.gridHeight.trim();
+  const gridUnit = meta.gridUnitMm?.trim() || String(DEFAULT_GRID_UNIT_MM);
   const tags = [
     meta.type,
     meta.category,
     ...words.slice(0, 4),
+    ...(gridUnit !== String(DEFAULT_GRID_UNIT_MM) ? [`${gridUnit}mm`] : []),
     ...(height ? [`${height}u`] : []),
     ...(meta.version.trim() ? [slugify(meta.version)] : []),
     format,
@@ -501,20 +522,33 @@ export function categoryFolder(type: ModelType, category: string, projectFolder 
 }
 
 export function buildModelFilename(
-  meta: Pick<DraftMetadata, "type" | "description" | "gridWidth" | "gridDepth" | "gridHeight" | "version">,
+  meta: Pick<DraftMetadata, "type" | "description" | "gridWidth" | "gridDepth" | "gridHeight" | "version"> &
+    Partial<Pick<DraftMetadata, "gridUnitMm" | "position">>,
   extension: string,
 ): { filename: string; errors: string[] } {
   const errors: string[] = [];
   const grid = gridValuesFromInput(meta);
   errors.push(...grid.errors);
+  const gridUnitRaw = (meta.gridUnitMm ?? String(DEFAULT_GRID_UNIT_MM)).trim();
+  const gridUnitMm = gridUnitRaw ? parseOptionalNumber(gridUnitRaw) : DEFAULT_GRID_UNIT_MM;
+  if (gridUnitMm === null || gridUnitMm <= 0) errors.push("Grid unit must be a positive number of millimetres.");
   const descriptionSlug = slugify(meta.description);
   if (!descriptionSlug) errors.push("Description is required to build the filename.");
   const parts = ["gf", meta.type];
+  if (gridUnitMm !== null && gridUnitMm > 0 && gridUnitMm !== DEFAULT_GRID_UNIT_MM) {
+    parts.push(`${formatModelNumber(gridUnitMm)}mm`);
+  }
   if (grid.width !== null && grid.depth !== null) {
     parts.push(`${formatModelNumber(grid.width)}x${formatModelNumber(grid.depth)}`);
   }
   if (grid.height !== null) parts.push(`${formatModelNumber(grid.height)}u`);
   if (descriptionSlug) parts.push(descriptionSlug);
+  const positionRaw = (meta.position ?? "").trim();
+  if (positionRaw) {
+    const positionSlug = slugify(positionRaw);
+    if (positionSlug) parts.push(positionSlug);
+    else errors.push("Position may only contain letters, digits and hyphens.");
+  }
   const versionRaw = meta.version.trim().toLowerCase();
   if (versionRaw) {
     if (!/^[a-z0-9][a-z0-9-]*$/.test(versionRaw)) errors.push("Version may only contain lowercase letters, digits and hyphens.");
@@ -551,18 +585,20 @@ export function suggestMetadataFromScan(args: {
   format: string;
   measured: MeasuredDimensions | null;
   productNames?: string[];
+  gridUnitMm?: number;
 }): DraftMetadata {
   const hints = parseFilenameHints(args.fileName);
   const detected = detectTypeAndCategory(args.fileName, hints.descriptionSlug);
   const measured = args.measured;
+  const gridUnitMm = hints.gridUnitMm ?? args.gridUnitMm ?? DEFAULT_GRID_UNIT_MM;
   let width = hints.width;
   let depth = hints.depth;
   let height = hints.height;
   if ((width === null || depth === null) && measured) {
-    width = width ?? cellsFromFootprintMm(measured.widthMm);
-    depth = depth ?? cellsFromFootprintMm(measured.depthMm);
+    width = width ?? cellsFromFootprintMm(measured.widthMm, gridUnitMm);
+    depth = depth ?? cellsFromFootprintMm(measured.depthMm, gridUnitMm);
   }
-  if (height === null && measured) {
+  if (height === null && measured && gridUnitMm === DEFAULT_GRID_UNIT_MM) {
     height = heightUnitsFromMm(measured.heightMm);
   }
   let description = hints.descriptionSlug;
@@ -584,9 +620,11 @@ export function suggestMetadataFromScan(args: {
     category: detected.category,
     projectFolder: "",
     description: `${baseName}.`,
+    gridUnitMm: formatModelNumber(gridUnitMm),
     gridWidth: widthStr,
     gridDepth: depthStr,
     gridHeight: heightStr,
+    position: "",
     version,
     tags: "",
     sourceType: "unknown",
@@ -610,6 +648,7 @@ export function buildCatalogEntry(args: {
   const { id, draft, filePath, previewPath } = args;
   const meta = draft.metadata;
   const grid = gridValuesFromInput(meta);
+  const gridUnitMm = parseOptionalNumber(meta.gridUnitMm) ?? DEFAULT_GRID_UNIT_MM;
   const sourceUrl = meta.url.trim() || null;
   const sourceType: SourceType = ["custom", "external", "unknown"].includes(meta.sourceType) ? meta.sourceType : "unknown";
   const cadRole =
@@ -628,6 +667,7 @@ export function buildCatalogEntry(args: {
     type: meta.type,
     category: meta.category,
     description: meta.description.trim(),
+    gridUnitMm: gridUnitMm > 0 ? gridUnitMm : DEFAULT_GRID_UNIT_MM,
     grid: { width: grid.width, depth: grid.depth, height: grid.height },
     dimensions: draft.measured
       ? {
@@ -680,6 +720,8 @@ export function validateDraft(args: {
   errors.push(...filenameResult.errors);
   if (!meta.name.trim()) errors.push("Model name is required.");
   if (!meta.description.trim()) errors.push("Description is required.");
+  const gridUnitMm = parseOptionalNumber(meta.gridUnitMm);
+  if (gridUnitMm === null || gridUnitMm <= 0) errors.push("Grid unit must be a positive number of millimetres.");
   if (meta.url.trim() && !/^https?:\/\/\S+$/i.test(meta.url.trim())) {
     errors.push("Original URL must start with http:// or https:// or be empty.");
   }

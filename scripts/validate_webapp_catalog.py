@@ -92,6 +92,7 @@ def main() -> int:
     catalog_model_paths: set[str] = set()
     type_counter: Counter[str] = Counter()
     format_counter: Counter[str] = Counter()
+    grid_unit_counter: Counter[float] = Counter()
 
     for index, model in enumerate(models):
         label = f"models[{index}]"
@@ -123,6 +124,12 @@ def main() -> int:
             for axis in ["width", "depth", "height"]:
                 if axis not in grid or not is_number_or_none(grid[axis]):
                     fail(f"{label}: grid.{axis} must be number or null")
+
+        grid_unit = model.get("gridUnitMm", catalog.get("gridUnitMm"))
+        if not isinstance(grid_unit, (int, float)) or isinstance(grid_unit, bool) or grid_unit <= 0:
+            fail(f"{label}: gridUnitMm must be a positive number")
+        else:
+            grid_unit_counter[grid_unit] += 1
 
         formats = model.get("formats")
         files = model.get("files")
@@ -225,6 +232,7 @@ def main() -> int:
             f"Catalog OK: {len(models)} models "
             f"({', '.join(f'{k}: {v}' for k, v in sorted(type_counter.items()))}); "
             f"formats: {', '.join(f'{k}: {v}' for k, v in sorted(format_counter.items()))}; "
+            f"grid units: {', '.join(f'{k:g}mm: {v}' for k, v in sorted(grid_unit_counter.items()))}; "
             f"{len(seen_paths)} unique model files verified with sizes and SHA-256."
         )
     else:
